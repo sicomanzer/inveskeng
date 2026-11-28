@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-28T21:29:00.647590+07:00"
+    "fetchedAt": "2026-11-28T21:39:50.884009+07:00"
   },
   {
     "id": "986147",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-28T21:29:00.647590+07:00"
+    "fetchedAt": "2026-11-28T21:39:50.884009+07:00"
   },
   {
     "id": "102451",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-28T21:29:00.647590+07:00"
+    "fetchedAt": "2026-11-28T21:39:50.884009+07:00"
   },
   {
     "id": "1165537",
@@ -117,7 +117,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-28T21:29:00.647590+07:00"
+    "fetchedAt": "2026-11-28T21:39:50.884009+07:00"
+  },
+  {
+    "id": "103855",
+    "symbol": "KGENm",
+    "name": "King Gen PCL",
+    "shortName": "King Gen PCL",
+    "link": "https://www.investing.com/equities/nation-broadca",
+    "price": 2.12,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 1.7000999450683594,
+    "fairValueUpside": -19.81000006198883,
+    "peRatio": 46.70000076293945,
+    "evEbitda": -154.83180236816406,
+    "marketCap": 5140000000,
+    "marketCapFormatted": "5.14B",
+    "epsGrowth5y": -3.2852001190185547,
+    "changeOneDayPercent": -2.75,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "FAIR",
+    "financialGrowthHealth": "GREAT",
+    "financialProfitabilityHealth": "FAIR",
+    "analystRatings": "-",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-11-27T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
+    "fetchedAt": "2026-11-28T21:39:50.884009+07:00"
   },
   {
     "id": "102561",
@@ -147,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-28T21:29:00.647590+07:00"
+    "fetchedAt": "2026-11-28T21:39:50.884009+07:00"
   },
   {
     "id": "102683",
@@ -177,7 +207,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-28T21:29:00.647590+07:00"
+    "fetchedAt": "2026-11-28T21:39:50.884009+07:00"
+  },
+  {
+    "id": "102567",
+    "symbol": "KKP",
+    "name": "Kiatnakin Phatra Bank Public Company Limited",
+    "shortName": "Kiatnakin",
+    "link": "https://www.investing.com/equities/kiatnakin-bank",
+    "price": 104.5,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 88.59259796142578,
+    "fairValueUpside": -15.219999849796295,
+    "peRatio": 10.699999809265137,
+    "evEbitda": null,
+    "marketCap": 89930000000,
+    "marketCapFormatted": "89.93B",
+    "epsGrowth5y": 0.11424321681261063,
+    "changeOneDayPercent": -0.48,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "FAIR",
+    "financialGrowthHealth": "GOOD",
+    "financialProfitabilityHealth": "GREAT",
+    "analystRatings": "BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-11-27T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
+    "fetchedAt": "2026-11-28T21:39:50.884009+07:00"
   },
   {
     "id": "102751",
@@ -207,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-28T21:29:00.647590+07:00"
+    "fetchedAt": "2026-11-28T21:39:50.884009+07:00"
   },
   {
     "id": "102560",
@@ -237,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-28T21:29:00.647590+07:00"
+    "fetchedAt": "2026-11-28T21:39:50.884009+07:00"
   },
   {
     "id": "1130942",
@@ -267,7 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-28T21:29:00.647590+07:00"
+    "fetchedAt": "2026-11-28T21:39:50.884009+07:00"
   },
   {
     "id": "102714",
@@ -297,7 +357,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-28T21:29:00.647590+07:00"
+    "fetchedAt": "2026-11-28T21:39:50.884009+07:00"
   },
   {
     "id": "102869",
@@ -327,7 +387,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-28T21:29:00.647590+07:00"
+    "fetchedAt": "2026-11-28T21:39:50.884009+07:00"
   },
   {
     "id": "1199621",
@@ -357,6 +417,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-28T21:29:00.647590+07:00"
+    "fetchedAt": "2026-11-28T21:39:50.884009+07:00"
   }
 ]
