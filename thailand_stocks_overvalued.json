@@ -8,10 +8,10 @@
     "price": 6.3,
     "currency": "THB",
     "currencySymbol": "฿",
-    "fairValue": 4.591100215911865,
-    "fairValueUpside": -27.12000012397766,
+    "fairValue": 4.591800212860107,
+    "fairValueUpside": -27.11000144481659,
     "peRatio": 20.729999542236328,
-    "evEbitda": 5.993183612823486,
+    "evEbitda": 6.3114776611328125,
     "marketCap": 10390000000,
     "marketCapFormatted": "10.39B",
     "epsGrowth5y": 0.3331032395362854,
@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-29T21:54:37.176241+07:00"
+    "fetchedAt": "2026-11-30T01:20:06.413909+07:00"
   },
   {
     "id": "102683",
@@ -41,7 +41,7 @@
     "fairValue": 26.873899459838867,
     "fairValueUpside": -23.649999499320984,
     "peRatio": 13.600000381469727,
-    "evEbitda": 32.4140625,
+    "evEbitda": 31.686321258544922,
     "marketCap": 76560000000,
     "marketCapFormatted": "76.56B",
     "epsGrowth5y": -0.0839277133345604,
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-29T21:54:37.176241+07:00"
+    "fetchedAt": "2026-11-30T01:20:06.413909+07:00"
   },
   {
     "id": "102451",
@@ -71,7 +71,7 @@
     "fairValue": 4.781599998474121,
     "fairValueUpside": -21.870000660419464,
     "peRatio": 27.040000915527344,
-    "evEbitda": 15.155673027038574,
+    "evEbitda": 15.192631721496582,
     "marketCap": 63950000000,
     "marketCapFormatted": "63.95B",
     "epsGrowth5y": 0.5412642359733582,
@@ -87,7 +87,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-29T21:54:37.176241+07:00"
+    "fetchedAt": "2026-11-30T01:20:06.413909+07:00"
+  },
+  {
+    "id": "1165537",
+    "symbol": "PROSPECTu",
+    "name": "Prospect Logistics and Industrial Freehold and Leasehold Real Estate Investment",
+    "shortName": "Prospect",
+    "link": "https://www.investing.com/equities/prospect-logistics-and-industrial",
+    "price": 8.48,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 6.628799915313721,
+    "fairValueUpside": -21.8299999833107,
+    "peRatio": 15.050000190734863,
+    "evEbitda": null,
+    "marketCap": 8510000000,
+    "marketCapFormatted": "8.51B",
+    "epsGrowth5y": 0.0514681413769722,
+    "changeOneDayPercent": 0.24,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "WEAK",
+    "financialGrowthHealth": "GREAT",
+    "financialProfitabilityHealth": "GREAT",
+    "analystRatings": "NEUTRAL",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-11-27T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
+    "fetchedAt": "2026-11-30T01:20:06.413909+07:00"
   },
   {
     "id": "986147",
@@ -101,7 +131,7 @@
     "fairValue": 5.393799781799316,
     "fairValueUpside": -18.52000057697296,
     "peRatio": 26.200000762939453,
-    "evEbitda": 21.752586364746094,
+    "evEbitda": 21.785615921020508,
     "marketCap": 99150000000,
     "marketCapFormatted": "99.15B",
     "epsGrowth5y": 0.2806616425514221,
@@ -117,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-29T21:54:37.176241+07:00"
+    "fetchedAt": "2026-11-30T01:20:06.413909+07:00"
   },
   {
     "id": "102561",
@@ -131,12 +161,12 @@
     "fairValue": 45.959800720214844,
     "fairValueUpside": -17.190000414848328,
     "peRatio": 58.66999816894531,
-    "evEbitda": 29.846559524536133,
+    "evEbitda": 32.781410217285156,
     "marketCap": 65610000000,
     "marketCapFormatted": "65.61B",
     "epsGrowth5y": -0.009749066084623337,
     "changeOneDayPercent": 7.25,
-    "financialHealth": "FAIR",
+    "financialHealth": "GOOD",
     "financialCashFlowHealth": "GREAT",
     "financialGrowthHealth": "FAIR",
     "financialProfitabilityHealth": "GOOD",
@@ -147,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-29T21:54:37.176241+07:00"
+    "fetchedAt": "2026-11-30T01:20:06.413909+07:00"
   },
   {
     "id": "102567",
@@ -177,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-29T21:54:37.176241+07:00"
+    "fetchedAt": "2026-11-30T01:20:06.413909+07:00"
   },
   {
     "id": "102751",
@@ -191,7 +221,7 @@
     "fairValue": 14.59119987487793,
     "fairValueUpside": -15.170000493526459,
     "peRatio": 15.369999885559082,
-    "evEbitda": 9.08460807800293,
+    "evEbitda": 9.006616592407227,
     "marketCap": 26420000000,
     "marketCapFormatted": "26.42B",
     "epsGrowth5y": 0.9898490309715271,
@@ -207,7 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-29T21:54:37.176241+07:00"
+    "fetchedAt": "2026-11-30T01:20:06.413909+07:00"
   },
   {
     "id": "102560",
@@ -237,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-29T21:54:37.176241+07:00"
+    "fetchedAt": "2026-11-30T01:20:06.413909+07:00"
   },
   {
     "id": "1130942",
@@ -267,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-29T21:54:37.176241+07:00"
+    "fetchedAt": "2026-11-30T01:20:06.413909+07:00"
   },
   {
     "id": "102714",
@@ -281,12 +311,12 @@
     "fairValue": 1.1973999738693237,
     "fairValueUpside": -13.860000669956207,
     "peRatio": 5.630000114440918,
-    "evEbitda": 19.07825469970703,
+    "evEbitda": 19.043052673339844,
     "marketCap": 24430000000,
     "marketCapFormatted": "24.43B",
     "epsGrowth5y": 0.3030032515525818,
     "changeOneDayPercent": 1.46,
-    "financialHealth": "GOOD",
+    "financialHealth": "FAIR",
     "financialCashFlowHealth": "FAIR",
     "financialGrowthHealth": "FAIR",
     "financialProfitabilityHealth": "GOOD",
@@ -297,37 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-29T21:54:37.176241+07:00"
-  },
-  {
-    "id": "102869",
-    "symbol": "WHA",
-    "name": "WHA Corporation PCL",
-    "shortName": "WHA Corp",
-    "link": "https://www.investing.com/equities/wha-corporatio",
-    "price": 4.22,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 3.6863999366760254,
-    "fairValueUpside": -12.639999389648438,
-    "peRatio": 14.4399995803833,
-    "evEbitda": 17.30242156982422,
-    "marketCap": 63080000000,
-    "marketCapFormatted": "63.08B",
-    "epsGrowth5y": 0.16825425624847412,
-    "changeOneDayPercent": 1.93,
-    "financialHealth": "FAIR",
-    "financialCashFlowHealth": "FAIR",
-    "financialGrowthHealth": "WEAK",
-    "financialProfitabilityHealth": "GREAT",
-    "analystRatings": "BUY",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-11-27T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-29T21:54:37.176241+07:00"
+    "fetchedAt": "2026-11-30T01:20:06.413909+07:00"
   },
   {
     "id": "1199621",
@@ -357,6 +357,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-29T21:54:37.176241+07:00"
+    "fetchedAt": "2026-11-30T01:20:06.413909+07:00"
   }
 ]
