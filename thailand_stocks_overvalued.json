@@ -15,7 +15,7 @@
     "marketCap": 10390000000,
     "marketCapFormatted": "10.39B",
     "epsGrowth5y": 0.3331032395362854,
-    "changeOneDayPercent": 6.78,
+    "changeOneDayPercent": 0.0,
     "financialHealth": "GOOD",
     "financialCashFlowHealth": "GOOD",
     "financialGrowthHealth": "FAIR",
@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-30T09:55:48.124145+07:00"
+    "fetchedAt": "2026-11-30T10:06:36.353700+07:00"
   },
   {
     "id": "102683",
@@ -45,7 +45,7 @@
     "marketCap": 76560000000,
     "marketCapFormatted": "76.56B",
     "epsGrowth5y": -0.0839277133345604,
-    "changeOneDayPercent": 0.86,
+    "changeOneDayPercent": 0.0,
     "financialHealth": "GOOD",
     "financialCashFlowHealth": "GOOD",
     "financialGrowthHealth": "FAIR",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-30T09:55:48.124145+07:00"
+    "fetchedAt": "2026-11-30T10:06:36.353700+07:00"
   },
   {
     "id": "102451",
@@ -75,7 +75,7 @@
     "marketCap": 63950000000,
     "marketCapFormatted": "63.95B",
     "epsGrowth5y": 0.5412642359733582,
-    "changeOneDayPercent": 2.68,
+    "changeOneDayPercent": 0.0,
     "financialHealth": "FAIR",
     "financialCashFlowHealth": "WEAK",
     "financialGrowthHealth": "FAIR",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-30T09:55:48.124145+07:00"
+    "fetchedAt": "2026-11-30T10:06:36.353700+07:00"
   },
   {
     "id": "1165537",
@@ -105,7 +105,7 @@
     "marketCap": 8510000000,
     "marketCapFormatted": "8.51B",
     "epsGrowth5y": 0.0514681413769722,
-    "changeOneDayPercent": 0.24,
+    "changeOneDayPercent": 0.0,
     "financialHealth": "GOOD",
     "financialCashFlowHealth": "WEAK",
     "financialGrowthHealth": "GREAT",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-30T09:55:48.124145+07:00"
+    "fetchedAt": "2026-11-30T10:06:36.353700+07:00"
   },
   {
     "id": "986147",
@@ -135,7 +135,7 @@
     "marketCap": 99150000000,
     "marketCapFormatted": "99.15B",
     "epsGrowth5y": 0.2806616425514221,
-    "changeOneDayPercent": 1.53,
+    "changeOneDayPercent": 0.0,
     "financialHealth": "FAIR",
     "financialCashFlowHealth": "FAIR",
     "financialGrowthHealth": "FAIR",
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-30T09:55:48.124145+07:00"
+    "fetchedAt": "2026-11-30T10:06:36.353700+07:00"
   },
   {
     "id": "102561",
@@ -165,7 +165,7 @@
     "marketCap": 65610000000,
     "marketCapFormatted": "65.61B",
     "epsGrowth5y": -0.009749066084623337,
-    "changeOneDayPercent": 7.25,
+    "changeOneDayPercent": 0.0,
     "financialHealth": "GOOD",
     "financialCashFlowHealth": "GREAT",
     "financialGrowthHealth": "FAIR",
@@ -177,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-30T09:55:48.124145+07:00"
+    "fetchedAt": "2026-11-30T10:06:36.353700+07:00"
   },
   {
     "id": "102567",
@@ -195,7 +195,7 @@
     "marketCap": 89930000000,
     "marketCapFormatted": "89.93B",
     "epsGrowth5y": 0.11424321681261063,
-    "changeOneDayPercent": -0.48,
+    "changeOneDayPercent": 0.0,
     "financialHealth": "GOOD",
     "financialCashFlowHealth": "FAIR",
     "financialGrowthHealth": "GOOD",
@@ -207,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-30T09:55:48.124145+07:00"
+    "fetchedAt": "2026-11-30T10:06:36.353700+07:00"
   },
   {
     "id": "102751",
@@ -222,10 +222,10 @@
     "fairValueUpside": -15.170000493526459,
     "peRatio": 14.350000381469727,
     "evEbitda": 9.006616592407227,
-    "marketCap": 24650000000,
-    "marketCapFormatted": "24.65B",
+    "marketCap": 25850000000,
+    "marketCapFormatted": "25.85B",
     "epsGrowth5y": 0.9898490309715271,
-    "changeOneDayPercent": 3.61,
+    "changeOneDayPercent": 0.0,
     "financialHealth": "FAIR",
     "financialCashFlowHealth": "FAIR",
     "financialGrowthHealth": "FAIR",
@@ -237,37 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-30T09:55:48.124145+07:00"
-  },
-  {
-    "id": "102560",
-    "symbol": "KBANK",
-    "name": "Kasikornbank PCL",
-    "shortName": "Kasikornbank",
-    "link": "https://www.investing.com/equities/kasikornbank",
-    "price": 246.0,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 208.69869995117188,
-    "fairValueUpside": -15.160000324249268,
-    "peRatio": 11.380000114440918,
-    "evEbitda": null,
-    "marketCap": 578350000000,
-    "marketCapFormatted": "578.35B",
-    "epsGrowth5y": 0.0825149193406105,
-    "changeOneDayPercent": 1.23,
-    "financialHealth": "GOOD",
-    "financialCashFlowHealth": "FAIR",
-    "financialGrowthHealth": "GOOD",
-    "financialProfitabilityHealth": "GOOD",
-    "analystRatings": "BUY",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-11-27T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-30T09:55:48.124145+07:00"
+    "fetchedAt": "2026-11-30T10:06:36.353700+07:00"
   },
   {
     "id": "1130942",
@@ -297,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-30T09:55:48.124145+07:00"
+    "fetchedAt": "2026-11-30T10:06:36.353700+07:00"
   },
   {
     "id": "102714",
@@ -315,7 +285,7 @@
     "marketCap": 24430000000,
     "marketCapFormatted": "24.43B",
     "epsGrowth5y": 0.3030032515525818,
-    "changeOneDayPercent": 1.46,
+    "changeOneDayPercent": 0.0,
     "financialHealth": "FAIR",
     "financialCashFlowHealth": "FAIR",
     "financialGrowthHealth": "FAIR",
@@ -327,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-30T09:55:48.124145+07:00"
+    "fetchedAt": "2026-11-30T10:06:36.353700+07:00"
   },
   {
     "id": "102869",
@@ -345,7 +315,7 @@
     "marketCap": 63080000000,
     "marketCapFormatted": "63.08B",
     "epsGrowth5y": 0.16825425624847412,
-    "changeOneDayPercent": 1.93,
+    "changeOneDayPercent": 0.0,
     "financialHealth": "FAIR",
     "financialCashFlowHealth": "FAIR",
     "financialGrowthHealth": "WEAK",
@@ -357,7 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-30T09:55:48.124145+07:00"
+    "fetchedAt": "2026-11-30T10:06:36.353700+07:00"
   },
   {
     "id": "1199621",
@@ -375,7 +345,7 @@
     "marketCap": 9360000000,
     "marketCapFormatted": "9.36B",
     "epsGrowth5y": -0.6093659400939941,
-    "changeOneDayPercent": 1.35,
+    "changeOneDayPercent": 0.0,
     "financialHealth": "GOOD",
     "financialCashFlowHealth": "GREAT",
     "financialGrowthHealth": "EXCELLENT",
@@ -387,6 +357,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-11-27T10:49:59.000Z",
     "sourceUpdatedTime": "2026-11-27T10:49:59.000Z",
-    "fetchedAt": "2026-11-30T09:55:48.124145+07:00"
+    "fetchedAt": "2026-11-30T10:06:36.353700+07:00"
   }
 ]
