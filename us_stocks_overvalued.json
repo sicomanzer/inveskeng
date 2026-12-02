@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
+    "fetchedAt": "2026-12-02T18:56:25.729580+07:00"
   },
   {
     "id": "1169889",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
+    "fetchedAt": "2026-12-02T18:56:25.729580+07:00"
   },
   {
     "id": "1131557",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
+    "fetchedAt": "2026-12-02T18:56:25.729580+07:00"
   },
   {
     "id": "41268",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
+    "fetchedAt": "2026-12-02T18:56:25.729580+07:00"
   },
   {
     "id": "13994",
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
+    "fetchedAt": "2026-12-02T18:56:25.729580+07:00"
   },
   {
     "id": "261",
@@ -177,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
+    "fetchedAt": "2026-12-02T18:56:25.729580+07:00"
   },
   {
     "id": "13852",
@@ -207,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
+    "fetchedAt": "2026-12-02T18:56:25.729580+07:00"
   },
   {
     "id": "13848",
@@ -237,7 +237,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
+    "fetchedAt": "2026-12-02T18:56:25.729580+07:00"
+  },
+  {
+    "id": "8193",
+    "symbol": "GE",
+    "name": "GE Aerospace",
+    "shortName": "GE Aerospace",
+    "link": "https://www.investing.com/equities/general-electric",
+    "price": 337.01,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "fairValue": 252.04,
+    "fairValueUpside": -25.21,
+    "peRatio": 38.46,
+    "evEbitda": 26.49,
+    "marketCap": 348250000000,
+    "marketCapFormatted": "348.25 พันล้าน",
+    "epsGrowth5y": -1.27,
+    "changeOneDayPercent": 1.6,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "มูลค่าตามจริง",
+    "financialGrowthHealth": "ดีมาก",
+    "financialProfitabilityHealth": "ดีเยี่ยม",
+    "analystRatings": "ซื้อ",
+    "flagCode": "US",
+    "flagName": "United States",
+    "market": "US",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-01T20:59:59.000Z",
+    "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
+    "fetchedAt": "2026-12-02T18:56:25.729580+07:00"
   },
   {
     "id": "7997",
@@ -267,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
+    "fetchedAt": "2026-12-02T18:56:25.729580+07:00"
   },
   {
     "id": "19695",
@@ -297,37 +327,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
+    "fetchedAt": "2026-12-02T18:56:25.729580+07:00"
   },
   {
-    "id": "20299",
-    "symbol": "MLM",
-    "name": "Martin Marietta Materials Inc",
-    "shortName": "Martin Marietta Materials",
-    "link": "https://www.investing.com/equities/martin-marietta-materials-inc",
-    "price": 540.03,
+    "id": "13067",
+    "symbol": "EQIX",
+    "name": "Equinix Inc",
+    "shortName": "Equinix",
+    "link": "https://www.investing.com/equities/equinix,-inc.",
+    "price": 1009.92,
     "currency": "USD",
     "currencySymbol": "$",
-    "fairValue": 416.53,
-    "fairValueUpside": -22.87,
-    "peRatio": 40.47,
-    "evEbitda": 23.17,
-    "marketCap": 38410000000,
-    "marketCapFormatted": "38.41 พันล้าน",
-    "epsGrowth5y": 0.16,
-    "changeOneDayPercent": -0.75,
+    "fairValue": 768.88,
+    "fairValueUpside": -23.87,
+    "peRatio": 60.22,
+    "evEbitda": 25.35,
+    "marketCap": 99970000000,
+    "marketCapFormatted": "99.97 พันล้าน",
+    "epsGrowth5y": 0.31,
+    "changeOneDayPercent": 2.71,
     "financialHealth": "ดี",
     "financialCashFlowHealth": "ดี",
-    "financialGrowthHealth": "มูลค่าตามจริง",
+    "financialGrowthHealth": "ดีมาก",
     "financialProfitabilityHealth": "ดีมาก",
-    "analystRatings": "ซื้อ",
+    "analystRatings": "ซื้อทันที",
     "flagCode": "US",
     "flagName": "United States",
     "market": "US",
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
+    "fetchedAt": "2026-12-02T18:56:25.729580+07:00"
   },
   {
     "id": "238",
@@ -357,7 +387,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
+    "fetchedAt": "2026-12-02T18:56:25.729580+07:00"
   },
   {
     "id": "7881",
@@ -387,7 +417,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
+    "fetchedAt": "2026-12-02T18:56:25.729580+07:00"
   },
   {
     "id": "29723",
@@ -417,7 +447,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
+    "fetchedAt": "2026-12-02T18:56:25.729580+07:00"
   },
   {
     "id": "20486",
@@ -447,7 +477,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
+    "fetchedAt": "2026-12-02T18:56:25.729580+07:00"
   },
   {
     "id": "8158",
@@ -477,7 +507,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
+    "fetchedAt": "2026-12-02T18:56:25.729580+07:00"
   },
   {
     "id": "239",
@@ -507,7 +537,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
+    "fetchedAt": "2026-12-02T18:56:25.729580+07:00"
   },
   {
     "id": "7976",
@@ -537,7 +567,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
+    "fetchedAt": "2026-12-02T18:56:25.729580+07:00"
   },
   {
     "id": "255",
@@ -567,7 +597,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
+    "fetchedAt": "2026-12-02T18:56:25.729580+07:00"
   },
   {
     "id": "20164",
@@ -597,7 +627,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
+    "fetchedAt": "2026-12-02T18:56:25.729580+07:00"
   },
   {
     "id": "8136",
@@ -627,7 +657,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
+    "fetchedAt": "2026-12-02T18:56:25.729580+07:00"
   },
   {
     "id": "13866",
@@ -657,7 +687,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
+    "fetchedAt": "2026-12-02T18:56:25.729580+07:00"
   },
   {
     "id": "13995",
@@ -687,7 +717,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
+    "fetchedAt": "2026-12-02T18:56:25.729580+07:00"
   },
   {
     "id": "6500",
@@ -717,7 +747,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
+    "fetchedAt": "2026-12-02T18:56:25.729580+07:00"
   },
   {
     "id": "8016",
@@ -728,8 +758,8 @@
     "price": 70.53,
     "currency": "USD",
     "currencySymbol": "$",
-    "fairValue": 58.32,
-    "fairValueUpside": -17.31,
+    "fairValue": 58.34,
+    "fairValueUpside": -17.29,
     "peRatio": 25.22,
     "evEbitda": 13.8,
     "marketCap": 22120000000,
@@ -747,7 +777,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
+    "fetchedAt": "2026-12-02T18:56:25.729580+07:00"
   },
   {
     "id": "39219",
@@ -777,7 +807,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
+    "fetchedAt": "2026-12-02T18:56:25.729580+07:00"
   },
   {
     "id": "44408",
@@ -807,7 +837,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
+    "fetchedAt": "2026-12-02T18:56:25.729580+07:00"
   },
   {
     "id": "7906",
@@ -837,59 +867,29 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
+    "fetchedAt": "2026-12-02T18:56:25.729580+07:00"
   },
   {
-    "id": "8122",
-    "symbol": "WMB",
-    "name": "The Williams Companies, Inc",
-    "shortName": "Williams",
-    "link": "https://www.investing.com/equities/williams-cos",
-    "price": 70.44,
+    "id": "7943",
+    "symbol": "PNW",
+    "name": "Pinnacle West Capital Corp",
+    "shortName": "Pinnacle West",
+    "link": "https://www.investing.com/equities/pinnacle-west",
+    "price": 103.05,
     "currency": "USD",
     "currencySymbol": "$",
-    "fairValue": 58.93,
-    "fairValueUpside": -16.35,
-    "peRatio": 27.91,
-    "evEbitda": 16.69,
-    "marketCap": 88060000000,
-    "marketCapFormatted": "88.06 พันล้าน",
-    "epsGrowth5y": 0.55,
-    "changeOneDayPercent": 4.11,
+    "fairValue": 85.79,
+    "fairValueUpside": -16.75,
+    "peRatio": 19.24,
+    "evEbitda": 13.33,
+    "marketCap": 12490000000,
+    "marketCapFormatted": "12.49 พันล้าน",
+    "epsGrowth5y": 0.02,
+    "changeOneDayPercent": -0.15,
     "financialHealth": "มูลค่าตามจริง",
     "financialCashFlowHealth": "มูลค่าตามจริง",
-    "financialGrowthHealth": "มูลค่าตามจริง",
-    "financialProfitabilityHealth": "ดีมาก",
-    "analystRatings": "ซื้อทันที",
-    "flagCode": "US",
-    "flagName": "United States",
-    "market": "US",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-01T20:59:59.000Z",
-    "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
-  },
-  {
-    "id": "276",
-    "symbol": "MSI",
-    "name": "Motorola Solutions Inc",
-    "shortName": "Motorola",
-    "link": "https://www.investing.com/equities/motorola-inc",
-    "price": 546.17,
-    "currency": "USD",
-    "currencySymbol": "$",
-    "fairValue": 457.22,
-    "fairValueUpside": -16.29,
-    "peRatio": 44.22,
-    "evEbitda": 27.3,
-    "marketCap": 90300000000,
-    "marketCapFormatted": "90.3 พันล้าน",
-    "epsGrowth5y": 0.17,
-    "changeOneDayPercent": -0.11,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "มูลค่าตามจริง",
     "financialGrowthHealth": "ดี",
-    "financialProfitabilityHealth": "ดีเยี่ยม",
+    "financialProfitabilityHealth": "มูลค่าตามจริง",
     "analystRatings": "ซื้อ",
     "flagCode": "US",
     "flagName": "United States",
@@ -897,6 +897,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
+    "fetchedAt": "2026-12-02T18:56:25.729580+07:00"
   }
 ]
