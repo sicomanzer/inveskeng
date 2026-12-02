@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T15:47:00.810213+07:00"
+    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
   },
   {
     "id": "1169889",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T15:47:00.810213+07:00"
+    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
   },
   {
     "id": "1131557",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T15:47:00.810213+07:00"
+    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
   },
   {
     "id": "41268",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T15:47:00.810213+07:00"
+    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
   },
   {
     "id": "13994",
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T15:47:00.810213+07:00"
+    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
   },
   {
     "id": "261",
@@ -177,29 +177,29 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T15:47:00.810213+07:00"
+    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
   },
   {
-    "id": "8193",
-    "symbol": "GE",
-    "name": "GE Aerospace",
-    "shortName": "GE Aerospace",
-    "link": "https://www.investing.com/equities/general-electric",
-    "price": 337.01,
+    "id": "13852",
+    "symbol": "IRM",
+    "name": "Iron Mountain Incorporated",
+    "shortName": "Iron Mountain",
+    "link": "https://www.investing.com/equities/iron-mountain-inc",
+    "price": 106.74,
     "currency": "USD",
     "currencySymbol": "$",
-    "fairValue": 252.0,
-    "fairValueUpside": -25.22,
-    "peRatio": 38.46,
-    "evEbitda": 26.49,
-    "marketCap": 348250000000,
-    "marketCapFormatted": "348.25 พันล้าน",
-    "epsGrowth5y": -1.27,
-    "changeOneDayPercent": 1.6,
+    "fairValue": 72.49,
+    "fairValueUpside": -32.08,
+    "peRatio": 69.55,
+    "evEbitda": 19.62,
+    "marketCap": 31790000000,
+    "marketCapFormatted": "31.79 พันล้าน",
+    "epsGrowth5y": 0.45,
+    "changeOneDayPercent": 1.53,
     "financialHealth": "ดี",
     "financialCashFlowHealth": "มูลค่าตามจริง",
-    "financialGrowthHealth": "ดีมาก",
-    "financialProfitabilityHealth": "ดีเยี่ยม",
+    "financialGrowthHealth": "ดี",
+    "financialProfitabilityHealth": "ดีมาก",
     "analystRatings": "ซื้อ",
     "flagCode": "US",
     "flagName": "United States",
@@ -207,7 +207,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T15:47:00.810213+07:00"
+    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
+  },
+  {
+    "id": "13848",
+    "symbol": "WELL",
+    "name": "Welltower Inc",
+    "shortName": "Welltower",
+    "link": "https://www.investing.com/equities/health-care-reit",
+    "price": 241.99,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "fairValue": 178.27,
+    "fairValueUpside": -26.33,
+    "peRatio": 103.96,
+    "evEbitda": 54.49,
+    "marketCap": 177530000000,
+    "marketCapFormatted": "177.53 พันล้าน",
+    "epsGrowth5y": 0.46,
+    "changeOneDayPercent": -1.37,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "ดีมาก",
+    "financialGrowthHealth": "ดีมาก",
+    "financialProfitabilityHealth": "มูลค่าตามจริง",
+    "analystRatings": "ซื้อ",
+    "flagCode": "US",
+    "flagName": "United States",
+    "market": "US",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-01T20:59:59.000Z",
+    "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
+    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
   },
   {
     "id": "7997",
@@ -237,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T15:47:00.810213+07:00"
+    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
   },
   {
     "id": "19695",
@@ -267,37 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T15:47:00.810213+07:00"
-  },
-  {
-    "id": "13067",
-    "symbol": "EQIX",
-    "name": "Equinix Inc",
-    "shortName": "Equinix",
-    "link": "https://www.investing.com/equities/equinix,-inc.",
-    "price": 1009.92,
-    "currency": "USD",
-    "currencySymbol": "$",
-    "fairValue": 768.88,
-    "fairValueUpside": -23.87,
-    "peRatio": 60.22,
-    "evEbitda": 25.35,
-    "marketCap": 99970000000,
-    "marketCapFormatted": "99.97 พันล้าน",
-    "epsGrowth5y": 0.31,
-    "changeOneDayPercent": 2.71,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "ดี",
-    "financialGrowthHealth": "ดีมาก",
-    "financialProfitabilityHealth": "ดีมาก",
-    "analystRatings": "ซื้อทันที",
-    "flagCode": "US",
-    "flagName": "United States",
-    "market": "US",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-01T20:59:59.000Z",
-    "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T15:47:00.810213+07:00"
+    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
   },
   {
     "id": "20299",
@@ -327,7 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T15:47:00.810213+07:00"
+    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
   },
   {
     "id": "238",
@@ -338,8 +338,8 @@
     "price": 173.57,
     "currency": "USD",
     "currencySymbol": "$",
-    "fairValue": 134.09,
-    "fairValueUpside": -22.74,
+    "fairValue": 134.12,
+    "fairValueUpside": -22.73,
     "peRatio": 18.64,
     "evEbitda": 79.69,
     "marketCap": 137550000000,
@@ -357,7 +357,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T15:47:00.810213+07:00"
+    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
   },
   {
     "id": "7881",
@@ -368,8 +368,8 @@
     "price": 469.71,
     "currency": "USD",
     "currencySymbol": "$",
-    "fairValue": 364.82,
-    "fairValueUpside": -22.33,
+    "fairValue": 364.86,
+    "fairValueUpside": -22.32,
     "peRatio": 421.11,
     "evEbitda": 28.57,
     "marketCap": 46170000000,
@@ -387,7 +387,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T15:47:00.810213+07:00"
+    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
   },
   {
     "id": "29723",
@@ -417,7 +417,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T15:47:00.810213+07:00"
+    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
   },
   {
     "id": "20486",
@@ -447,7 +447,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T15:47:00.810213+07:00"
+    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
   },
   {
     "id": "8158",
@@ -477,7 +477,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T15:47:00.810213+07:00"
+    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
+  },
+  {
+    "id": "239",
+    "symbol": "GM",
+    "name": "General Motors Company",
+    "shortName": "General Motors",
+    "link": "https://www.investing.com/equities/gen-motors",
+    "price": 85.62,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "fairValue": 67.0,
+    "fairValueUpside": -21.75,
+    "peRatio": 20.17,
+    "evEbitda": 9.15,
+    "marketCap": 72220000000,
+    "marketCapFormatted": "72.22 พันล้าน",
+    "epsGrowth5y": -0.08,
+    "changeOneDayPercent": 1.41,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "มูลค่าตามจริง",
+    "financialGrowthHealth": "มูลค่าตามจริง",
+    "financialProfitabilityHealth": "มูลค่าตามจริง",
+    "analystRatings": "ซื้อ",
+    "flagCode": "US",
+    "flagName": "United States",
+    "market": "US",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-01T20:59:59.000Z",
+    "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
+    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
   },
   {
     "id": "7976",
@@ -507,7 +537,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T15:47:00.810213+07:00"
+    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
+  },
+  {
+    "id": "255",
+    "symbol": "F",
+    "name": "Ford Motor Company",
+    "shortName": "Ford Motor",
+    "link": "https://www.investing.com/equities/ford-motor-co",
+    "price": 12.32,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "fairValue": 9.77,
+    "fairValueUpside": -20.71,
+    "peRatio": -6.22,
+    "evEbitda": 23.85,
+    "marketCap": 49200000000,
+    "marketCapFormatted": "49.2 พันล้าน",
+    "epsGrowth5y": 0.58,
+    "changeOneDayPercent": 0.08,
+    "financialHealth": "มูลค่าตามจริง",
+    "financialCashFlowHealth": "แย่",
+    "financialGrowthHealth": "แย่",
+    "financialProfitabilityHealth": "แย่",
+    "analystRatings": "ซื้อ",
+    "flagCode": "US",
+    "flagName": "United States",
+    "market": "US",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-01T20:59:59.000Z",
+    "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
+    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
   },
   {
     "id": "20164",
@@ -537,7 +597,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T15:47:00.810213+07:00"
+    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
   },
   {
     "id": "8136",
@@ -567,7 +627,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T15:47:00.810213+07:00"
+    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
   },
   {
     "id": "13866",
@@ -597,7 +657,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T15:47:00.810213+07:00"
+    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
   },
   {
     "id": "13995",
@@ -627,7 +687,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T15:47:00.810213+07:00"
+    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
   },
   {
     "id": "6500",
@@ -657,7 +717,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T15:47:00.810213+07:00"
+    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
   },
   {
     "id": "8016",
@@ -687,7 +747,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T15:47:00.810213+07:00"
+    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
   },
   {
     "id": "39219",
@@ -717,7 +777,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T15:47:00.810213+07:00"
+    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
   },
   {
     "id": "44408",
@@ -747,7 +807,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T15:47:00.810213+07:00"
+    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
   },
   {
     "id": "7906",
@@ -777,37 +837,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T15:47:00.810213+07:00"
-  },
-  {
-    "id": "7943",
-    "symbol": "PNW",
-    "name": "Pinnacle West Capital Corp",
-    "shortName": "Pinnacle West",
-    "link": "https://www.investing.com/equities/pinnacle-west",
-    "price": 103.05,
-    "currency": "USD",
-    "currencySymbol": "$",
-    "fairValue": 85.79,
-    "fairValueUpside": -16.75,
-    "peRatio": 19.24,
-    "evEbitda": 13.33,
-    "marketCap": 12490000000,
-    "marketCapFormatted": "12.49 พันล้าน",
-    "epsGrowth5y": 0.02,
-    "changeOneDayPercent": -0.15,
-    "financialHealth": "มูลค่าตามจริง",
-    "financialCashFlowHealth": "มูลค่าตามจริง",
-    "financialGrowthHealth": "ดี",
-    "financialProfitabilityHealth": "มูลค่าตามจริง",
-    "analystRatings": "ซื้อ",
-    "flagCode": "US",
-    "flagName": "United States",
-    "market": "US",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-01T20:59:59.000Z",
-    "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T15:47:00.810213+07:00"
+    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
   },
   {
     "id": "8122",
@@ -837,37 +867,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T15:47:00.810213+07:00"
-  },
-  {
-    "id": "8339",
-    "symbol": "ECL",
-    "name": "Ecolab Inc",
-    "shortName": "Ecolab",
-    "link": "https://www.investing.com/equities/ecolab-inc",
-    "price": 307.72,
-    "currency": "USD",
-    "currencySymbol": "$",
-    "fairValue": 257.44,
-    "fairValueUpside": -16.34,
-    "peRatio": 41.88,
-    "evEbitda": 23.5,
-    "marketCap": 86310000000,
-    "marketCapFormatted": "86.31 พันล้าน",
-    "epsGrowth5y": 0.18,
-    "changeOneDayPercent": -0.65,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "ดี",
-    "financialGrowthHealth": "ดี",
-    "financialProfitabilityHealth": "ดีเยี่ยม",
-    "analystRatings": "ซื้อทันที",
-    "flagCode": "US",
-    "flagName": "United States",
-    "market": "US",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-01T20:59:59.000Z",
-    "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T15:47:00.810213+07:00"
+    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
   },
   {
     "id": "276",
@@ -897,6 +897,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-01T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-01T20:59:59.000Z",
-    "fetchedAt": "2026-12-02T15:47:00.810213+07:00"
+    "fetchedAt": "2026-12-02T17:51:20.477788+07:00"
   }
 ]
