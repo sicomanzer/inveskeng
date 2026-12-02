@@ -1,22 +1,22 @@
 {
-  "lastSync": "2026-12-02T16:18:08.377440+07:00",
+  "lastSync": "2026-12-02T16:28:54.710065+07:00",
   "dataFreshness": {
-    "SET_undervalued": "2026-12-02T08:34:46.000Z",
-    "SET_overvalued": "2026-12-02T08:55:57.000Z",
+    "SET_undervalued": "2026-12-02T09:05:37.000Z",
+    "SET_overvalued": "2026-12-02T09:05:52.000Z",
     "US_undervalued": "2026-12-01T20:59:59.000Z",
     "US_overvalued": "2026-12-01T20:59:59.000Z"
   },
   "results": {
-    "SET_undervalued": null,
-    "SET_overvalued": 14,
-    "US_undervalued": 30,
+    "SET_undervalued": 30,
+    "SET_overvalued": 13,
+    "US_undervalued": null,
     "US_overvalued": null
   },
   "lastRun": {
     "results": {
-      "SET_undervalued": null,
-      "SET_overvalued": 14,
-      "US_undervalued": 30,
+      "SET_undervalued": 30,
+      "SET_overvalued": 13,
+      "US_undervalued": null,
       "US_overvalued": null
     },
     "status": "partial"
