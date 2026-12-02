@@ -25,9 +25,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-02T09:36:06.000Z",
-    "sourceUpdatedTime": "2026-12-02T09:36:06.000Z",
-    "fetchedAt": "2026-12-02T19:53:07.170328+07:00"
+    "lastUpdateTime": "2026-12-02T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-02T10:49:59.000Z",
+    "fetchedAt": "2026-12-02T20:03:59.806704+07:00"
   },
   {
     "id": "102683",
@@ -55,9 +55,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-02T09:36:06.000Z",
-    "sourceUpdatedTime": "2026-12-02T09:36:06.000Z",
-    "fetchedAt": "2026-12-02T19:53:07.170328+07:00"
+    "lastUpdateTime": "2026-12-02T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-02T10:49:59.000Z",
+    "fetchedAt": "2026-12-02T20:03:59.806704+07:00"
   },
   {
     "id": "1165537",
@@ -85,9 +85,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-02T09:36:06.000Z",
-    "sourceUpdatedTime": "2026-12-02T09:36:06.000Z",
-    "fetchedAt": "2026-12-02T19:53:07.170328+07:00"
+    "lastUpdateTime": "2026-12-02T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-02T10:49:59.000Z",
+    "fetchedAt": "2026-12-02T20:03:59.806704+07:00"
   },
   {
     "id": "102451",
@@ -102,8 +102,8 @@
     "fairValueUpside": -21.330000460147858,
     "peRatio": 26.780000686645508,
     "evEbitda": 15.192631721496582,
-    "marketCap": 53340000000,
-    "marketCapFormatted": "53.34B",
+    "marketCap": 53330000000,
+    "marketCapFormatted": "53.33B",
     "epsGrowth5y": 0.5412642359733582,
     "changeOneDayPercent": -2.26,
     "financialHealth": "FAIR",
@@ -115,9 +115,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-02T09:36:06.000Z",
-    "sourceUpdatedTime": "2026-12-02T09:36:06.000Z",
-    "fetchedAt": "2026-12-02T19:53:07.170328+07:00"
+    "lastUpdateTime": "2026-12-02T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-02T10:49:59.000Z",
+    "fetchedAt": "2026-12-02T20:03:59.806704+07:00"
   },
   {
     "id": "1130942",
@@ -145,9 +145,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-02T09:36:06.000Z",
-    "sourceUpdatedTime": "2026-12-02T09:36:06.000Z",
-    "fetchedAt": "2026-12-02T19:53:07.170328+07:00"
+    "lastUpdateTime": "2026-12-02T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-02T10:49:59.000Z",
+    "fetchedAt": "2026-12-02T20:03:59.806704+07:00"
   },
   {
     "id": "986147",
@@ -175,9 +175,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-02T09:36:06.000Z",
-    "sourceUpdatedTime": "2026-12-02T09:36:06.000Z",
-    "fetchedAt": "2026-12-02T19:53:07.170328+07:00"
+    "lastUpdateTime": "2026-12-02T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-02T10:49:59.000Z",
+    "fetchedAt": "2026-12-02T20:03:59.806704+07:00"
   },
   {
     "id": "1199621",
@@ -205,9 +205,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-02T09:36:06.000Z",
-    "sourceUpdatedTime": "2026-12-02T09:36:06.000Z",
-    "fetchedAt": "2026-12-02T19:53:07.170328+07:00"
+    "lastUpdateTime": "2026-12-02T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-02T10:49:59.000Z",
+    "fetchedAt": "2026-12-02T20:03:59.806704+07:00"
   },
   {
     "id": "102560",
@@ -235,9 +235,39 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-02T09:36:06.000Z",
-    "sourceUpdatedTime": "2026-12-02T09:36:06.000Z",
-    "fetchedAt": "2026-12-02T19:53:07.170328+07:00"
+    "lastUpdateTime": "2026-12-02T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-02T10:49:59.000Z",
+    "fetchedAt": "2026-12-02T20:03:59.806704+07:00"
+  },
+  {
+    "id": "102567",
+    "symbol": "KKP",
+    "name": "Kiatnakin Phatra Bank Public Company Limited",
+    "shortName": "Kiatnakin",
+    "link": "https://www.investing.com/equities/kiatnakin-bank",
+    "price": 105.5,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 88.67160034179688,
+    "fairValueUpside": -15.950000286102295,
+    "peRatio": 10.880000114440918,
+    "evEbitda": null,
+    "marketCap": 92280000000,
+    "marketCapFormatted": "92.28B",
+    "epsGrowth5y": 0.11424321681261063,
+    "changeOneDayPercent": -3.65,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "FAIR",
+    "financialGrowthHealth": "GOOD",
+    "financialProfitabilityHealth": "GREAT",
+    "analystRatings": "BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-02T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-02T10:49:59.000Z",
+    "fetchedAt": "2026-12-02T20:03:59.806704+07:00"
   },
   {
     "id": "102561",
@@ -265,9 +295,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-02T09:36:06.000Z",
-    "sourceUpdatedTime": "2026-12-02T09:36:06.000Z",
-    "fetchedAt": "2026-12-02T19:53:07.170328+07:00"
+    "lastUpdateTime": "2026-12-02T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-02T10:49:59.000Z",
+    "fetchedAt": "2026-12-02T20:03:59.806704+07:00"
   },
   {
     "id": "102714",
@@ -295,9 +325,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-02T09:36:06.000Z",
-    "sourceUpdatedTime": "2026-12-02T09:36:06.000Z",
-    "fetchedAt": "2026-12-02T19:53:07.170328+07:00"
+    "lastUpdateTime": "2026-12-02T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-02T10:49:59.000Z",
+    "fetchedAt": "2026-12-02T20:03:59.806704+07:00"
   },
   {
     "id": "1008691",
@@ -325,9 +355,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-02T09:36:06.000Z",
-    "sourceUpdatedTime": "2026-12-02T09:36:06.000Z",
-    "fetchedAt": "2026-12-02T19:53:07.170328+07:00"
+    "lastUpdateTime": "2026-12-02T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-02T10:49:59.000Z",
+    "fetchedAt": "2026-12-02T20:03:59.806704+07:00"
   },
   {
     "id": "102869",
@@ -355,9 +385,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-02T09:36:06.000Z",
-    "sourceUpdatedTime": "2026-12-02T09:36:06.000Z",
-    "fetchedAt": "2026-12-02T19:53:07.170328+07:00"
+    "lastUpdateTime": "2026-12-02T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-02T10:49:59.000Z",
+    "fetchedAt": "2026-12-02T20:03:59.806704+07:00"
   },
   {
     "id": "102751",
@@ -385,8 +415,8 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-02T09:36:06.000Z",
-    "sourceUpdatedTime": "2026-12-02T09:36:06.000Z",
-    "fetchedAt": "2026-12-02T19:53:07.170328+07:00"
+    "lastUpdateTime": "2026-12-02T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-02T10:49:59.000Z",
+    "fetchedAt": "2026-12-02T20:03:59.806704+07:00"
   }
 ]
