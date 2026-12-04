@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T02:44:17.042761+07:00"
+    "fetchedAt": "2026-12-05T02:55:11.745183+07:00"
   },
   {
     "id": "102683",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T02:44:17.042761+07:00"
+    "fetchedAt": "2026-12-05T02:55:11.745183+07:00"
   },
   {
     "id": "102451",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T02:44:17.042761+07:00"
+    "fetchedAt": "2026-12-05T02:55:11.745183+07:00"
   },
   {
     "id": "1165537",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T02:44:17.042761+07:00"
+    "fetchedAt": "2026-12-05T02:55:11.745183+07:00"
   },
   {
     "id": "986147",
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T02:44:17.042761+07:00"
+    "fetchedAt": "2026-12-05T02:55:11.745183+07:00"
   },
   {
     "id": "102567",
@@ -177,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T02:44:17.042761+07:00"
+    "fetchedAt": "2026-12-05T02:55:11.745183+07:00"
   },
   {
     "id": "1130942",
@@ -207,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T02:44:17.042761+07:00"
+    "fetchedAt": "2026-12-05T02:55:11.745183+07:00"
   },
   {
     "id": "102561",
@@ -237,7 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T02:44:17.042761+07:00"
+    "fetchedAt": "2026-12-05T02:55:11.745183+07:00"
   },
   {
     "id": "102714",
@@ -267,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T02:44:17.042761+07:00"
+    "fetchedAt": "2026-12-05T02:55:11.745183+07:00"
   },
   {
     "id": "102560",
@@ -297,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T02:44:17.042761+07:00"
+    "fetchedAt": "2026-12-05T02:55:11.745183+07:00"
   },
   {
     "id": "1008691",
@@ -327,7 +327,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T02:44:17.042761+07:00"
+    "fetchedAt": "2026-12-05T02:55:11.745183+07:00"
+  },
+  {
+    "id": "1199621",
+    "symbol": "SGC",
+    "name": "SG Capital PCL",
+    "shortName": "SG Capital PCL",
+    "link": "https://www.investing.com/equities/sg-capital-pcl",
+    "price": 1.58,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 1.3787000179290771,
+    "fairValueUpside": -12.73999959230423,
+    "peRatio": 0.0,
+    "evEbitda": null,
+    "marketCap": 9860000000,
+    "marketCapFormatted": "9.86B",
+    "epsGrowth5y": -0.6093659400939941,
+    "changeOneDayPercent": -2.47,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "GREAT",
+    "financialGrowthHealth": "EXCELLENT",
+    "financialProfitabilityHealth": "GREAT",
+    "analystRatings": "-",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-04T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
+    "fetchedAt": "2026-12-05T02:55:11.745183+07:00"
   },
   {
     "id": "986220",
@@ -357,7 +387,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T02:44:17.042761+07:00"
+    "fetchedAt": "2026-12-05T02:55:11.745183+07:00"
   },
   {
     "id": "102869",
@@ -387,6 +417,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T02:44:17.042761+07:00"
+    "fetchedAt": "2026-12-05T02:55:11.745183+07:00"
   }
 ]
