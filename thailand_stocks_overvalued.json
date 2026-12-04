@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T19:34:40.111643+07:00"
+    "fetchedAt": "2026-12-04T19:45:31.586815+07:00"
   },
   {
     "id": "102683",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T19:34:40.111643+07:00"
+    "fetchedAt": "2026-12-04T19:45:31.586815+07:00"
   },
   {
     "id": "102451",
@@ -72,8 +72,8 @@
     "fairValueUpside": -24.060000479221344,
     "peRatio": 27.75,
     "evEbitda": 15.192631721496582,
-    "marketCap": 53050000000,
-    "marketCapFormatted": "53.05B",
+    "marketCap": 53030000000,
+    "marketCapFormatted": "53.03B",
     "epsGrowth5y": 0.5412642359733582,
     "changeOneDayPercent": 0.32,
     "financialHealth": "FAIR",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T19:34:40.111643+07:00"
+    "fetchedAt": "2026-12-04T19:45:31.586815+07:00"
   },
   {
     "id": "1165537",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T19:34:40.111643+07:00"
+    "fetchedAt": "2026-12-04T19:45:31.586815+07:00"
   },
   {
     "id": "986147",
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T19:34:40.111643+07:00"
+    "fetchedAt": "2026-12-04T19:45:31.586815+07:00"
   },
   {
     "id": "102567",
@@ -162,8 +162,8 @@
     "fairValueUpside": -17.52000004053116,
     "peRatio": 10.819999694824219,
     "evEbitda": null,
-    "marketCap": 91810000000,
-    "marketCapFormatted": "91.81B",
+    "marketCap": 91770000000,
+    "marketCapFormatted": "91.77B",
     "epsGrowth5y": 0.11424321681261063,
     "changeOneDayPercent": -0.93,
     "financialHealth": "GOOD",
@@ -177,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T19:34:40.111643+07:00"
+    "fetchedAt": "2026-12-04T19:45:31.586815+07:00"
   },
   {
     "id": "1130942",
@@ -207,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T19:34:40.111643+07:00"
+    "fetchedAt": "2026-12-04T19:45:31.586815+07:00"
   },
   {
     "id": "102561",
@@ -237,7 +237,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T19:34:40.111643+07:00"
+    "fetchedAt": "2026-12-04T19:45:31.586815+07:00"
+  },
+  {
+    "id": "102714",
+    "symbol": "SIRI",
+    "name": "Sansiri PCL",
+    "shortName": "Sansiri",
+    "link": "https://www.investing.com/equities/sansiri",
+    "price": 1.41,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 1.19760000705719,
+    "fairValueUpside": -15.060000121593475,
+    "peRatio": 5.710000038146973,
+    "evEbitda": 19.043052673339844,
+    "marketCap": 24790000000,
+    "marketCapFormatted": "24.79B",
+    "epsGrowth5y": 0.3030032515525818,
+    "changeOneDayPercent": 0.71,
+    "financialHealth": "FAIR",
+    "financialCashFlowHealth": "FAIR",
+    "financialGrowthHealth": "FAIR",
+    "financialProfitabilityHealth": "GOOD",
+    "analystRatings": "STRONG_BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-04T09:39:15.000Z",
+    "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
+    "fetchedAt": "2026-12-04T19:45:31.586815+07:00"
   },
   {
     "id": "102560",
@@ -267,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T19:34:40.111643+07:00"
+    "fetchedAt": "2026-12-04T19:45:31.586815+07:00"
   },
   {
     "id": "102869",
@@ -297,7 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T19:34:40.111643+07:00"
+    "fetchedAt": "2026-12-04T19:45:31.586815+07:00"
   },
   {
     "id": "1008691",
@@ -327,7 +357,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T19:34:40.111643+07:00"
+    "fetchedAt": "2026-12-04T19:45:31.586815+07:00"
   },
   {
     "id": "1199621",
@@ -357,7 +387,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T19:34:40.111643+07:00"
+    "fetchedAt": "2026-12-04T19:45:31.586815+07:00"
   },
   {
     "id": "986220",
@@ -387,6 +417,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T19:34:40.111643+07:00"
+    "fetchedAt": "2026-12-04T19:45:31.586815+07:00"
   }
 ]
