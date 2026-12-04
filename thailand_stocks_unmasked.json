@@ -27,7 +27,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:17:10.959506+07:00"
+    "fetchedAt": "2026-12-04T17:27:44.050858+07:00"
   },
   {
     "id": "102863",
@@ -40,7 +40,7 @@
     "currencySymbol": "฿",
     "fairValue": 1.388,
     "fairValueUpside": 59.48,
-    "peRatio": -22.75,
+    "peRatio": -23.02,
     "evEbitda": -33.7,
     "marketCap": 18360000000,
     "marketCapFormatted": "18.36 พันล้าน",
@@ -57,7 +57,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:17:10.959506+07:00"
+    "fetchedAt": "2026-12-04T17:27:44.050858+07:00"
   },
   {
     "id": "1056157",
@@ -70,7 +70,7 @@
     "currencySymbol": "฿",
     "fairValue": 7.65,
     "fairValueUpside": 58.72,
-    "peRatio": 12.39,
+    "peRatio": 12.34,
     "evEbitda": 6.92,
     "marketCap": 4030000000,
     "marketCapFormatted": "4.03 พันล้าน",
@@ -87,7 +87,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:17:10.959506+07:00"
+    "fetchedAt": "2026-12-04T17:27:44.050858+07:00"
   },
   {
     "id": "102554",
@@ -117,7 +117,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:17:10.959506+07:00"
+    "fetchedAt": "2026-12-04T17:27:44.050858+07:00"
   },
   {
     "id": "1043086",
@@ -129,11 +129,11 @@
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 6.87,
-    "fairValueUpside": 58.37,
-    "peRatio": 7.29,
+    "fairValueUpside": 56.93,
+    "peRatio": 7.36,
     "evEbitda": 37.07,
-    "marketCap": 3330000000,
-    "marketCapFormatted": "3.33 พันล้าน",
+    "marketCap": 3370000000,
+    "marketCapFormatted": "3.37 พันล้าน",
     "epsGrowth5y": 0.19,
     "changeOneDayPercent": 0.46,
     "financialHealth": "ดี",
@@ -147,7 +147,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:17:10.959506+07:00"
+    "fetchedAt": "2026-12-04T17:27:44.050858+07:00"
   },
   {
     "id": "102498",
@@ -160,7 +160,7 @@
     "currencySymbol": "฿",
     "fairValue": 1.46,
     "fairValueUpside": 53.75,
-    "peRatio": 6.74,
+    "peRatio": 6.81,
     "evEbitda": 3.37,
     "marketCap": 1400000000,
     "marketCapFormatted": "1.4 พันล้าน",
@@ -177,7 +177,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:17:10.959506+07:00"
+    "fetchedAt": "2026-12-04T17:27:44.050858+07:00"
   },
   {
     "id": "1115209",
@@ -207,7 +207,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:17:10.959506+07:00"
+    "fetchedAt": "2026-12-04T17:27:44.050858+07:00"
   },
   {
     "id": "102518",
@@ -220,7 +220,7 @@
     "currencySymbol": "฿",
     "fairValue": 14.45,
     "fairValueUpside": 50.52,
-    "peRatio": 5.13,
+    "peRatio": 5.16,
     "evEbitda": 1.81,
     "marketCap": 12040000000,
     "marketCapFormatted": "12.04 พันล้าน",
@@ -237,37 +237,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:17:10.959506+07:00"
-  },
-  {
-    "id": "102430",
-    "symbol": "SCAP",
-    "name": "Srisawad Capital 1969 PCL",
-    "shortName": "Srisawad Capital",
-    "link": "https://www.investing.com/equities/bangkok-first",
-    "price": 1.47,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 2.18,
-    "fairValueUpside": 49.53,
-    "peRatio": 5.78,
-    "evEbitda": 0.0,
-    "marketCap": 9880000000,
-    "marketCapFormatted": "9.88 พันล้าน",
-    "epsGrowth5y": -0.03,
-    "changeOneDayPercent": -2.0,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "ดีมาก",
-    "financialGrowthHealth": "ดี",
-    "financialProfitabilityHealth": "ดีมาก",
-    "analystRatings": "ซื้อทันที",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "undervalued",
-    "lastUpdateTime": "2026-12-04T09:39:15.000Z",
-    "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:17:10.959506+07:00"
+    "fetchedAt": "2026-12-04T17:27:44.050858+07:00"
   },
   {
     "id": "1177382",
@@ -297,7 +267,37 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:17:10.959506+07:00"
+    "fetchedAt": "2026-12-04T17:27:44.050858+07:00"
+  },
+  {
+    "id": "102430",
+    "symbol": "SCAP",
+    "name": "Srisawad Capital 1969 PCL",
+    "shortName": "Srisawad Capital",
+    "link": "https://www.investing.com/equities/bangkok-first",
+    "price": 1.47,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 2.18,
+    "fairValueUpside": 48.51,
+    "peRatio": 5.82,
+    "evEbitda": 0.0,
+    "marketCap": 9950000000,
+    "marketCapFormatted": "9.95 พันล้าน",
+    "epsGrowth5y": -0.03,
+    "changeOneDayPercent": -2.0,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "ดีมาก",
+    "financialGrowthHealth": "ดี",
+    "financialProfitabilityHealth": "ดีมาก",
+    "analystRatings": "ซื้อทันที",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "undervalued",
+    "lastUpdateTime": "2026-12-04T09:39:15.000Z",
+    "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
+    "fetchedAt": "2026-12-04T17:27:44.050858+07:00"
   },
   {
     "id": "1052357",
@@ -310,7 +310,7 @@
     "currencySymbol": "฿",
     "fairValue": 22.62,
     "fairValueUpside": 45.91,
-    "peRatio": 9.41,
+    "peRatio": 9.47,
     "evEbitda": 4.92,
     "marketCap": 30050000000,
     "marketCapFormatted": "30.05 พันล้าน",
@@ -327,7 +327,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:17:10.959506+07:00"
+    "fetchedAt": "2026-12-04T17:27:44.050858+07:00"
   },
   {
     "id": "943699",
@@ -340,7 +340,7 @@
     "currencySymbol": "฿",
     "fairValue": 7.84,
     "fairValueUpside": 45.81,
-    "peRatio": 9.53,
+    "peRatio": 9.5,
     "evEbitda": 6.14,
     "marketCap": 15060000000,
     "marketCapFormatted": "15.06 พันล้าน",
@@ -357,7 +357,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:17:10.959506+07:00"
+    "fetchedAt": "2026-12-04T17:27:44.050858+07:00"
   },
   {
     "id": "102743",
@@ -369,11 +369,11 @@
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 33.0,
-    "fairValueUpside": 45.68,
-    "peRatio": 7.28,
+    "fairValueUpside": 44.72,
+    "peRatio": 7.32,
     "evEbitda": 8.14,
-    "marketCap": 7930000000,
-    "marketCapFormatted": "7.93 พันล้าน",
+    "marketCap": 7980000000,
+    "marketCapFormatted": "7.98 พันล้าน",
     "epsGrowth5y": 0.09,
     "changeOneDayPercent": 0.0,
     "financialHealth": "ดี",
@@ -387,37 +387,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:17:10.959506+07:00"
-  },
-  {
-    "id": "102829",
-    "symbol": "TTA",
-    "name": "Thoresen Thai Agencies PCL",
-    "shortName": "Thoresen Thai Agencies",
-    "link": "https://www.investing.com/equities/thoresen-thai",
-    "price": 4.88,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 7.1,
-    "fairValueUpside": 45.57,
-    "peRatio": 5.89,
-    "evEbitda": 1.6,
-    "marketCap": 8810000000,
-    "marketCapFormatted": "8.81 พันล้าน",
-    "epsGrowth5y": 0.98,
-    "changeOneDayPercent": -2.01,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "ดีมาก",
-    "financialGrowthHealth": "ดี",
-    "financialProfitabilityHealth": "ดี",
-    "analystRatings": "ซื้อทันที",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "undervalued",
-    "lastUpdateTime": "2026-12-04T09:39:15.000Z",
-    "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:17:10.959506+07:00"
+    "fetchedAt": "2026-12-04T17:27:44.050858+07:00"
   },
   {
     "id": "102740",
@@ -430,7 +400,7 @@
     "currencySymbol": "฿",
     "fairValue": 15.45,
     "fairValueUpside": 44.43,
-    "peRatio": 15.63,
+    "peRatio": 15.7,
     "evEbitda": 7.8,
     "marketCap": 8720000000,
     "marketCapFormatted": "8.72 พันล้าน",
@@ -447,7 +417,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:17:10.959506+07:00"
+    "fetchedAt": "2026-12-04T17:27:44.050858+07:00"
   },
   {
     "id": "1173246",
@@ -477,7 +447,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:17:10.959506+07:00"
+    "fetchedAt": "2026-12-04T17:27:44.050858+07:00"
   },
   {
     "id": "1187007",
@@ -507,7 +477,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:17:10.959506+07:00"
+    "fetchedAt": "2026-12-04T17:27:44.050858+07:00"
   },
   {
     "id": "1198524",
@@ -537,7 +507,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:17:10.959506+07:00"
+    "fetchedAt": "2026-12-04T17:27:44.050858+07:00"
   },
   {
     "id": "1202516",
@@ -567,7 +537,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:17:10.959506+07:00"
+    "fetchedAt": "2026-12-04T17:27:44.050858+07:00"
   },
   {
     "id": "102602",
@@ -597,27 +567,27 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:17:10.959506+07:00"
+    "fetchedAt": "2026-12-04T17:27:44.050858+07:00"
   },
   {
-    "id": "1167326",
-    "symbol": "NCAP",
-    "name": "Next Capital&#160;Plc",
-    "shortName": "Next Capital",
-    "link": "https://www.investing.com/equities/next-capital-plc",
-    "price": 2.82,
+    "id": "102726",
+    "symbol": "SCCC",
+    "name": "Siam City Cement PCL",
+    "shortName": "Siam City Cement",
+    "link": "https://www.investing.com/equities/siam-city",
+    "price": 152.0,
     "currency": "THB",
     "currencySymbol": "฿",
-    "fairValue": 3.99,
-    "fairValueUpside": 41.64,
-    "peRatio": 5.54,
-    "evEbitda": 0.0,
-    "marketCap": 3890000000,
-    "marketCapFormatted": "3.89 พันล้าน",
-    "epsGrowth5y": 0.27,
-    "changeOneDayPercent": -2.08,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "มูลค่าตามจริง",
+    "fairValue": 215.14,
+    "fairValueUpside": 41.54,
+    "peRatio": 10.84,
+    "evEbitda": 5.73,
+    "marketCap": 45300000000,
+    "marketCapFormatted": "45.3 พันล้าน",
+    "epsGrowth5y": 0.26,
+    "changeOneDayPercent": -0.33,
+    "financialHealth": "ดีมาก",
+    "financialCashFlowHealth": "ดี",
     "financialGrowthHealth": "ดีมาก",
     "financialProfitabilityHealth": "ดีมาก",
     "analystRatings": "ซื้อทันที",
@@ -627,37 +597,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:17:10.959506+07:00"
-  },
-  {
-    "id": "102674",
-    "symbol": "PTTGC",
-    "name": "PTT Global Chemical PCL",
-    "shortName": "PTT Global Chemical",
-    "link": "https://www.investing.com/equities/ptt-global-che",
-    "price": 39.7,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 55.88,
-    "fairValueUpside": 40.75,
-    "peRatio": 11.13,
-    "evEbitda": 3.6,
-    "marketCap": 179000000000,
-    "marketCapFormatted": "179 พันล้าน",
-    "epsGrowth5y": 4.11,
-    "changeOneDayPercent": -0.25,
-    "financialHealth": "ดีมาก",
-    "financialCashFlowHealth": "ดี",
-    "financialGrowthHealth": "ดีมาก",
-    "financialProfitabilityHealth": "มูลค่าตามจริง",
-    "analystRatings": "ซื้อ",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "undervalued",
-    "lastUpdateTime": "2026-12-04T09:39:15.000Z",
-    "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:17:10.959506+07:00"
+    "fetchedAt": "2026-12-04T17:27:44.050858+07:00"
   },
   {
     "id": "102412",
@@ -687,7 +627,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:17:10.959506+07:00"
+    "fetchedAt": "2026-12-04T17:27:44.050858+07:00"
   },
   {
     "id": "102753",
@@ -700,7 +640,7 @@
     "currencySymbol": "฿",
     "fairValue": 28.92,
     "fairValueUpside": 39.39,
-    "peRatio": 6.23,
+    "peRatio": 6.26,
     "evEbitda": 0.0,
     "marketCap": 34480000000,
     "marketCapFormatted": "34.48 พันล้าน",
@@ -717,7 +657,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:17:10.959506+07:00"
+    "fetchedAt": "2026-12-04T17:27:44.050858+07:00"
   },
   {
     "id": "102457",
@@ -730,7 +670,7 @@
     "currencySymbol": "฿",
     "fairValue": 24.01,
     "fairValueUpside": 39.19,
-    "peRatio": 10.08,
+    "peRatio": 10.11,
     "evEbitda": 1.62,
     "marketCap": 28990000000,
     "marketCapFormatted": "28.99 พันล้าน",
@@ -747,7 +687,67 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:17:10.959506+07:00"
+    "fetchedAt": "2026-12-04T17:27:44.050858+07:00"
+  },
+  {
+    "id": "102398",
+    "symbol": "AEONTS",
+    "name": "Aeon Thana Sinsap Thailand PCL",
+    "shortName": "Aeon Thana Sinsap",
+    "link": "https://www.investing.com/equities/aeon-thana-sin",
+    "price": 88.75,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 123.47,
+    "fairValueUpside": 39.12,
+    "peRatio": 7.41,
+    "evEbitda": 0.0,
+    "marketCap": 21860000000,
+    "marketCapFormatted": "21.86 พันล้าน",
+    "epsGrowth5y": -0.04,
+    "changeOneDayPercent": -0.28,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "ดี",
+    "financialGrowthHealth": "มูลค่าตามจริง",
+    "financialProfitabilityHealth": "ดี",
+    "analystRatings": "ถือหุ้นไว้",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "undervalued",
+    "lastUpdateTime": "2026-12-04T09:39:15.000Z",
+    "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
+    "fetchedAt": "2026-12-04T17:27:44.050858+07:00"
+  },
+  {
+    "id": "986211",
+    "symbol": "TKN",
+    "name": "Taokaenoi Food & Marketing PCL",
+    "shortName": "Taokaenoi Food",
+    "link": "https://www.investing.com/equities/taokaenoi-food-marketing-pcl",
+    "price": 5.6,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 7.79,
+    "fairValueUpside": 39.11,
+    "peRatio": 13.84,
+    "evEbitda": 10.31,
+    "marketCap": 7670000000,
+    "marketCapFormatted": "7.67 พันล้าน",
+    "epsGrowth5y": 0.52,
+    "changeOneDayPercent": 0.36,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "ดี",
+    "financialGrowthHealth": "มูลค่าตามจริง",
+    "financialProfitabilityHealth": "ดีมาก",
+    "analystRatings": "ถือหุ้นไว้",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "undervalued",
+    "lastUpdateTime": "2026-12-04T09:39:15.000Z",
+    "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
+    "fetchedAt": "2026-12-04T17:27:44.050858+07:00"
   },
   {
     "id": "986274",
@@ -760,7 +760,7 @@
     "currencySymbol": "฿",
     "fairValue": 18.84,
     "fairValueUpside": 39.06,
-    "peRatio": 13.41,
+    "peRatio": 13.46,
     "evEbitda": 0.0,
     "marketCap": 14210000000,
     "marketCapFormatted": "14.21 พันล้าน",
@@ -777,7 +777,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:17:10.959506+07:00"
+    "fetchedAt": "2026-12-04T17:27:44.050858+07:00"
   },
   {
     "id": "102427",
@@ -807,7 +807,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:17:10.959506+07:00"
+    "fetchedAt": "2026-12-04T17:27:44.050858+07:00"
   },
   {
     "id": "102731",
@@ -820,7 +820,7 @@
     "currencySymbol": "฿",
     "fairValue": 9.35,
     "fairValueUpside": 37.49,
-    "peRatio": 13.87,
+    "peRatio": 13.91,
     "evEbitda": 9.38,
     "marketCap": 38090000000,
     "marketCapFormatted": "38.09 พันล้าน",
@@ -837,7 +837,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:17:10.959506+07:00"
+    "fetchedAt": "2026-12-04T17:27:44.050858+07:00"
   },
   {
     "id": "950591",
@@ -849,11 +849,11 @@
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 19.78,
-    "fairValueUpside": 36.42,
-    "peRatio": 12.43,
+    "fairValueUpside": 36.89,
+    "peRatio": 12.38,
     "evEbitda": 9.21,
-    "marketCap": 10400000000,
-    "marketCapFormatted": "10.4 พันล้าน",
+    "marketCap": 10360000000,
+    "marketCapFormatted": "10.36 พันล้าน",
     "epsGrowth5y": 0.67,
     "changeOneDayPercent": 1.05,
     "financialHealth": "ดี",
@@ -867,7 +867,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:17:10.959506+07:00"
+    "fetchedAt": "2026-12-04T17:27:44.050858+07:00"
   },
   {
     "id": "102405",
@@ -880,7 +880,7 @@
     "currencySymbol": "฿",
     "fairValue": 33.87,
     "fairValueUpside": 36.03,
-    "peRatio": 5.41,
+    "peRatio": 5.42,
     "evEbitda": 6.65,
     "marketCap": 28640000000,
     "marketCapFormatted": "28.64 พันล้าน",
@@ -897,6 +897,6 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:17:10.959506+07:00"
+    "fetchedAt": "2026-12-04T17:27:44.050858+07:00"
   }
 ]
