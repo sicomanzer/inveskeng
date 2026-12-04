@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:38:22.447667+07:00"
+    "fetchedAt": "2026-12-04T17:49:45.873753+07:00"
   },
   {
     "id": "102683",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:38:22.447667+07:00"
+    "fetchedAt": "2026-12-04T17:49:45.873753+07:00"
   },
   {
     "id": "102451",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:38:22.447667+07:00"
+    "fetchedAt": "2026-12-04T17:49:45.873753+07:00"
   },
   {
     "id": "1165537",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:38:22.447667+07:00"
+    "fetchedAt": "2026-12-04T17:49:45.873753+07:00"
   },
   {
     "id": "986147",
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:38:22.447667+07:00"
+    "fetchedAt": "2026-12-04T17:49:45.873753+07:00"
   },
   {
     "id": "102567",
@@ -177,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:38:22.447667+07:00"
+    "fetchedAt": "2026-12-04T17:49:45.873753+07:00"
   },
   {
     "id": "1130942",
@@ -207,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:38:22.447667+07:00"
+    "fetchedAt": "2026-12-04T17:49:45.873753+07:00"
   },
   {
     "id": "102561",
@@ -237,7 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:38:22.447667+07:00"
+    "fetchedAt": "2026-12-04T17:49:45.873753+07:00"
   },
   {
     "id": "102714",
@@ -267,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:38:22.447667+07:00"
+    "fetchedAt": "2026-12-04T17:49:45.873753+07:00"
   },
   {
     "id": "102560",
@@ -297,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:38:22.447667+07:00"
+    "fetchedAt": "2026-12-04T17:49:45.873753+07:00"
   },
   {
     "id": "102869",
@@ -327,37 +327,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:38:22.447667+07:00"
+    "fetchedAt": "2026-12-04T17:49:45.873753+07:00"
   },
   {
-    "id": "1008691",
-    "symbol": "WHAUP",
-    "name": "Wha Utilities and Power PCL",
-    "shortName": "Wha Utilities",
-    "link": "https://www.investing.com/equities/wha-utilities-and-power-pcl",
-    "price": 6.42,
+    "id": "1199621",
+    "symbol": "SGC",
+    "name": "SG Capital PCL",
+    "shortName": "SG Capital PCL",
+    "link": "https://www.investing.com/equities/sg-capital-pcl",
+    "price": 1.58,
     "currency": "THB",
     "currencySymbol": "฿",
-    "fairValue": 5.593599796295166,
-    "fairValueUpside": -12.870000302791595,
-    "peRatio": 17.299999237060547,
-    "evEbitda": 13.746781349182129,
-    "marketCap": 24560000000,
-    "marketCapFormatted": "24.56B",
-    "epsGrowth5y": 0.31616318225860596,
-    "changeOneDayPercent": -1.23,
+    "fairValue": 1.3787000179290771,
+    "fairValueUpside": -12.73999959230423,
+    "peRatio": 0.0,
+    "evEbitda": null,
+    "marketCap": 10110000000,
+    "marketCapFormatted": "10.11B",
+    "epsGrowth5y": -0.6093659400939941,
+    "changeOneDayPercent": -2.47,
     "financialHealth": "GOOD",
-    "financialCashFlowHealth": "GOOD",
-    "financialGrowthHealth": "GREAT",
-    "financialProfitabilityHealth": "GOOD",
-    "analystRatings": "STRONG_BUY",
+    "financialCashFlowHealth": "GREAT",
+    "financialGrowthHealth": "EXCELLENT",
+    "financialProfitabilityHealth": "GREAT",
+    "analystRatings": "-",
     "flagCode": "TH",
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:38:22.447667+07:00"
+    "fetchedAt": "2026-12-04T17:49:45.873753+07:00"
   },
   {
     "id": "986220",
@@ -387,6 +387,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T09:39:15.000Z",
     "sourceUpdatedTime": "2026-12-04T09:39:15.000Z",
-    "fetchedAt": "2026-12-04T17:38:22.447667+07:00"
+    "fetchedAt": "2026-12-04T17:49:45.873753+07:00"
   }
 ]
