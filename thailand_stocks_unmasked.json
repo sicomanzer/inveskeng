@@ -27,7 +27,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-04T23:52:26.412281+07:00"
+    "fetchedAt": "2026-12-05T00:24:35.203027+07:00"
   },
   {
     "id": "102863",
@@ -57,7 +57,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-04T23:52:26.412281+07:00"
+    "fetchedAt": "2026-12-05T00:24:35.203027+07:00"
   },
   {
     "id": "1056157",
@@ -87,7 +87,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-04T23:52:26.412281+07:00"
+    "fetchedAt": "2026-12-05T00:24:35.203027+07:00"
   },
   {
     "id": "102554",
@@ -117,7 +117,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-04T23:52:26.412281+07:00"
+    "fetchedAt": "2026-12-05T00:24:35.203027+07:00"
   },
   {
     "id": "1043086",
@@ -147,7 +147,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-04T23:52:26.412281+07:00"
+    "fetchedAt": "2026-12-05T00:24:35.203027+07:00"
   },
   {
     "id": "102498",
@@ -177,7 +177,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-04T23:52:26.412281+07:00"
+    "fetchedAt": "2026-12-05T00:24:35.203027+07:00"
   },
   {
     "id": "1115209",
@@ -207,7 +207,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-04T23:52:26.412281+07:00"
+    "fetchedAt": "2026-12-05T00:24:35.203027+07:00"
   },
   {
     "id": "102518",
@@ -237,7 +237,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-04T23:52:26.412281+07:00"
+    "fetchedAt": "2026-12-05T00:24:35.203027+07:00"
   },
   {
     "id": "1177382",
@@ -267,7 +267,37 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-04T23:52:26.412281+07:00"
+    "fetchedAt": "2026-12-05T00:24:35.203027+07:00"
+  },
+  {
+    "id": "102430",
+    "symbol": "SCAP",
+    "name": "Srisawad Capital 1969 PCL",
+    "shortName": "Srisawad Capital",
+    "link": "https://www.investing.com/equities/bangkok-first",
+    "price": 1.47,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 2.18,
+    "fairValueUpside": 48.51,
+    "peRatio": 5.82,
+    "evEbitda": 0.0,
+    "marketCap": 9950000000,
+    "marketCapFormatted": "9.95 พันล้าน",
+    "epsGrowth5y": -0.03,
+    "changeOneDayPercent": -2.0,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "ดีมาก",
+    "financialGrowthHealth": "ดี",
+    "financialProfitabilityHealth": "ดีมาก",
+    "analystRatings": "ซื้อทันที",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "undervalued",
+    "lastUpdateTime": "2026-12-04T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
+    "fetchedAt": "2026-12-05T00:24:35.203027+07:00"
   },
   {
     "id": "1052357",
@@ -297,7 +327,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-04T23:52:26.412281+07:00"
+    "fetchedAt": "2026-12-05T00:24:35.203027+07:00"
   },
   {
     "id": "943699",
@@ -327,7 +357,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-04T23:52:26.412281+07:00"
+    "fetchedAt": "2026-12-05T00:24:35.203027+07:00"
   },
   {
     "id": "102829",
@@ -357,7 +387,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-04T23:52:26.412281+07:00"
+    "fetchedAt": "2026-12-05T00:24:35.203027+07:00"
   },
   {
     "id": "102743",
@@ -387,7 +417,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-04T23:52:26.412281+07:00"
+    "fetchedAt": "2026-12-05T00:24:35.203027+07:00"
   },
   {
     "id": "102740",
@@ -417,7 +447,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-04T23:52:26.412281+07:00"
+    "fetchedAt": "2026-12-05T00:24:35.203027+07:00"
   },
   {
     "id": "1173246",
@@ -447,7 +477,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-04T23:52:26.412281+07:00"
+    "fetchedAt": "2026-12-05T00:24:35.203027+07:00"
   },
   {
     "id": "1187007",
@@ -477,7 +507,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-04T23:52:26.412281+07:00"
+    "fetchedAt": "2026-12-05T00:24:35.203027+07:00"
   },
   {
     "id": "1198524",
@@ -507,7 +537,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-04T23:52:26.412281+07:00"
+    "fetchedAt": "2026-12-05T00:24:35.203027+07:00"
   },
   {
     "id": "1202516",
@@ -537,7 +567,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-04T23:52:26.412281+07:00"
+    "fetchedAt": "2026-12-05T00:24:35.203027+07:00"
   },
   {
     "id": "102602",
@@ -567,7 +597,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-04T23:52:26.412281+07:00"
+    "fetchedAt": "2026-12-05T00:24:35.203027+07:00"
   },
   {
     "id": "1167326",
@@ -597,7 +627,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-04T23:52:26.412281+07:00"
+    "fetchedAt": "2026-12-05T00:24:35.203027+07:00"
   },
   {
     "id": "102726",
@@ -627,37 +657,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-04T23:52:26.412281+07:00"
-  },
-  {
-    "id": "102674",
-    "symbol": "PTTGC",
-    "name": "PTT Global Chemical PCL",
-    "shortName": "PTT Global Chemical",
-    "link": "https://www.investing.com/equities/ptt-global-che",
-    "price": 39.7,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 55.89,
-    "fairValueUpside": 40.78,
-    "peRatio": 11.18,
-    "evEbitda": 3.6,
-    "marketCap": 179000000000,
-    "marketCapFormatted": "179 พันล้าน",
-    "epsGrowth5y": 4.11,
-    "changeOneDayPercent": -0.25,
-    "financialHealth": "ดีมาก",
-    "financialCashFlowHealth": "ดี",
-    "financialGrowthHealth": "ดีมาก",
-    "financialProfitabilityHealth": "มูลค่าตามจริง",
-    "analystRatings": "ซื้อ",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "undervalued",
-    "lastUpdateTime": "2026-12-04T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-04T23:52:26.412281+07:00"
+    "fetchedAt": "2026-12-05T00:24:35.203027+07:00"
   },
   {
     "id": "102412",
@@ -687,29 +687,29 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-04T23:52:26.412281+07:00"
+    "fetchedAt": "2026-12-05T00:24:35.203027+07:00"
   },
   {
-    "id": "102457",
-    "symbol": "CK",
-    "name": "CH Karnchang PCL",
-    "shortName": "CH Karnchang",
-    "link": "https://www.investing.com/equities/ch-karnchang",
-    "price": 17.25,
+    "id": "102753",
+    "symbol": "SAWAD",
+    "name": "Srisawad Corporation PCL",
+    "shortName": "Srisawad",
+    "link": "https://www.investing.com/equities/srisawad-power",
+    "price": 20.75,
     "currency": "THB",
     "currencySymbol": "฿",
-    "fairValue": 24.01,
-    "fairValueUpside": 39.19,
-    "peRatio": 10.11,
-    "evEbitda": 1.62,
-    "marketCap": 28990000000,
-    "marketCapFormatted": "28.99 พันล้าน",
-    "epsGrowth5y": 0.36,
-    "changeOneDayPercent": 0.58,
-    "financialHealth": "ดีมาก",
-    "financialCashFlowHealth": "มูลค่าตามจริง",
-    "financialGrowthHealth": "ดีเยี่ยม",
-    "financialProfitabilityHealth": "ดี",
+    "fairValue": 28.92,
+    "fairValueUpside": 39.39,
+    "peRatio": 6.26,
+    "evEbitda": 0.0,
+    "marketCap": 34480000000,
+    "marketCapFormatted": "34.48 พันล้าน",
+    "epsGrowth5y": 0.02,
+    "changeOneDayPercent": -1.43,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "ดี",
+    "financialGrowthHealth": "มูลค่าตามจริง",
+    "financialProfitabilityHealth": "ดีมาก",
     "analystRatings": "ซื้อทันที",
     "flagCode": "TH",
     "flagName": "Thailand",
@@ -717,7 +717,37 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-04T23:52:26.412281+07:00"
+    "fetchedAt": "2026-12-05T00:24:35.203027+07:00"
+  },
+  {
+    "id": "102398",
+    "symbol": "AEONTS",
+    "name": "Aeon Thana Sinsap Thailand PCL",
+    "shortName": "Aeon Thana Sinsap",
+    "link": "https://www.investing.com/equities/aeon-thana-sin",
+    "price": 88.75,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 123.47,
+    "fairValueUpside": 39.12,
+    "peRatio": 7.41,
+    "evEbitda": 0.0,
+    "marketCap": 21860000000,
+    "marketCapFormatted": "21.86 พันล้าน",
+    "epsGrowth5y": -0.04,
+    "changeOneDayPercent": -0.28,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "ดี",
+    "financialGrowthHealth": "มูลค่าตามจริง",
+    "financialProfitabilityHealth": "ดี",
+    "analystRatings": "ถือหุ้นไว้",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "undervalued",
+    "lastUpdateTime": "2026-12-04T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
+    "fetchedAt": "2026-12-05T00:24:35.203027+07:00"
   },
   {
     "id": "986211",
@@ -747,7 +777,37 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-04T23:52:26.412281+07:00"
+    "fetchedAt": "2026-12-05T00:24:35.203027+07:00"
+  },
+  {
+    "id": "986274",
+    "symbol": "LHHOTELu",
+    "name": "LH Hotel Leasehold Real Estate Investment Trust",
+    "shortName": "LH Hotel Leasehold RE",
+    "link": "https://www.investing.com/equities/lh-hotel-leasehold-real-estate",
+    "price": 13.55,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 18.84,
+    "fairValueUpside": 39.06,
+    "peRatio": 13.46,
+    "evEbitda": 0.0,
+    "marketCap": 14210000000,
+    "marketCapFormatted": "14.21 พันล้าน",
+    "epsGrowth5y": 1.38,
+    "changeOneDayPercent": 0.74,
+    "financialHealth": "ดีมาก",
+    "financialCashFlowHealth": "ดีมาก",
+    "financialGrowthHealth": "ดี",
+    "financialProfitabilityHealth": "ดีมาก",
+    "analystRatings": "ซื้อ",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "undervalued",
+    "lastUpdateTime": "2026-12-04T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
+    "fetchedAt": "2026-12-05T00:24:35.203027+07:00"
   },
   {
     "id": "102427",
@@ -777,37 +837,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-04T23:52:26.412281+07:00"
-  },
-  {
-    "id": "102731",
-    "symbol": "GLOBAL",
-    "name": "Siam Global House PCL",
-    "shortName": "Siam Global",
-    "link": "https://www.investing.com/equities/siam-global-ho",
-    "price": 6.8,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 9.35,
-    "fairValueUpside": 37.49,
-    "peRatio": 13.91,
-    "evEbitda": 9.38,
-    "marketCap": 38090000000,
-    "marketCapFormatted": "38.09 พันล้าน",
-    "epsGrowth5y": 0.02,
-    "changeOneDayPercent": 0.0,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "ดีมาก",
-    "financialGrowthHealth": "ดี",
-    "financialProfitabilityHealth": "ดีมาก",
-    "analystRatings": "ซื้อ",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "undervalued",
-    "lastUpdateTime": "2026-12-04T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-04T23:52:26.412281+07:00"
+    "fetchedAt": "2026-12-05T00:24:35.203027+07:00"
   },
   {
     "id": "950591",
@@ -837,7 +867,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-04T23:52:26.412281+07:00"
+    "fetchedAt": "2026-12-05T00:24:35.203027+07:00"
   },
   {
     "id": "102405",
@@ -867,36 +897,6 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-04T23:52:26.412281+07:00"
-  },
-  {
-    "id": "102617",
-    "symbol": "M",
-    "name": "MK Restaurant Group PCL",
-    "shortName": "MK Restaurant",
-    "link": "https://www.investing.com/equities/mk-restaurant",
-    "price": 20.2,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 27.4,
-    "fairValueUpside": 35.64,
-    "peRatio": 25.77,
-    "evEbitda": 26.22,
-    "marketCap": 18250000000,
-    "marketCapFormatted": "18.25 พันล้าน",
-    "epsGrowth5y": 1.45,
-    "changeOneDayPercent": 1.76,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "ดีมาก",
-    "financialGrowthHealth": "มูลค่าตามจริง",
-    "financialProfitabilityHealth": "ดี",
-    "analystRatings": "ถือหุ้นไว้",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "undervalued",
-    "lastUpdateTime": "2026-12-04T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-04T23:52:26.412281+07:00"
+    "fetchedAt": "2026-12-05T00:24:35.203027+07:00"
   }
 ]
