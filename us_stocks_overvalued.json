@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-05T20:51:18.053816+07:00"
+    "fetchedAt": "2026-12-06T04:54:06.718290+07:00"
   },
   {
     "id": "1114321",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-05T20:51:18.053816+07:00"
+    "fetchedAt": "2026-12-06T04:54:06.718290+07:00"
   },
   {
     "id": "41268",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-05T20:51:18.053816+07:00"
+    "fetchedAt": "2026-12-06T04:54:06.718290+07:00"
   },
   {
     "id": "261",
@@ -98,8 +98,8 @@
     "price": 670.16,
     "currency": "USD",
     "currencySymbol": "$",
-    "fairValue": 419.62,
-    "fairValueUpside": -37.38,
+    "fairValue": 419.7,
+    "fairValueUpside": -37.37,
     "peRatio": 37.25,
     "evEbitda": 25.93,
     "marketCap": 179510000000,
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-05T20:51:18.053816+07:00"
+    "fetchedAt": "2026-12-06T04:54:06.718290+07:00"
   },
   {
     "id": "1169889",
@@ -147,7 +147,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-05T20:51:18.053816+07:00"
+    "fetchedAt": "2026-12-06T04:54:06.718290+07:00"
+  },
+  {
+    "id": "13994",
+    "symbol": "TSLA",
+    "name": "Tesla Inc",
+    "shortName": "Tesla",
+    "link": "https://www.investing.com/equities/tesla-motors",
+    "price": 410.65,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "fairValue": 279.38,
+    "fairValueUpside": -31.97,
+    "peRatio": 449.99,
+    "evEbitda": 151.81,
+    "marketCap": 1680000000000,
+    "marketCapFormatted": "1.68 ล้านล้าน",
+    "epsGrowth5y": 0.87,
+    "changeOneDayPercent": -3.32,
+    "financialHealth": "มูลค่าตามจริง",
+    "financialCashFlowHealth": "ดีมาก",
+    "financialGrowthHealth": "แย่",
+    "financialProfitabilityHealth": "มูลค่าตามจริง",
+    "analystRatings": "ซื้อ",
+    "flagCode": "US",
+    "flagName": "United States",
+    "market": "US",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-04T20:59:59.000Z",
+    "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
+    "fetchedAt": "2026-12-06T04:54:06.718290+07:00"
   },
   {
     "id": "13852",
@@ -158,8 +188,8 @@
     "price": 105.56,
     "currency": "USD",
     "currencySymbol": "$",
-    "fairValue": 72.5,
-    "fairValueUpside": -31.32,
+    "fairValue": 72.93,
+    "fairValueUpside": -30.91,
     "peRatio": 68.57,
     "evEbitda": 19.62,
     "marketCap": 31810000000,
@@ -177,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-05T20:51:18.053816+07:00"
+    "fetchedAt": "2026-12-06T04:54:06.718290+07:00"
   },
   {
     "id": "13848",
@@ -207,37 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-05T20:51:18.053816+07:00"
-  },
-  {
-    "id": "7997",
-    "symbol": "WMT",
-    "name": "Walmart Inc",
-    "shortName": "Walmart",
-    "link": "https://www.investing.com/equities/wal-mart-stores",
-    "price": 126.76,
-    "currency": "USD",
-    "currencySymbol": "$",
-    "fairValue": 94.37,
-    "fairValueUpside": -25.56,
-    "peRatio": 48.34,
-    "evEbitda": 23.22,
-    "marketCap": 998040000000,
-    "marketCapFormatted": "998.04 พันล้าน",
-    "epsGrowth5y": 0.19,
-    "changeOneDayPercent": 0.57,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "มูลค่าตามจริง",
-    "financialGrowthHealth": "ดี",
-    "financialProfitabilityHealth": "ดีมาก",
-    "analystRatings": "ซื้อ",
-    "flagCode": "US",
-    "flagName": "United States",
-    "market": "US",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-04T20:59:59.000Z",
-    "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-05T20:51:18.053816+07:00"
+    "fetchedAt": "2026-12-06T04:54:06.718290+07:00"
   },
   {
     "id": "20299",
@@ -248,8 +248,8 @@
     "price": 555.99,
     "currency": "USD",
     "currencySymbol": "$",
-    "fairValue": 420.54,
-    "fairValueUpside": -24.36,
+    "fairValue": 420.61,
+    "fairValueUpside": -24.35,
     "peRatio": 41.65,
     "evEbitda": 23.17,
     "marketCap": 39910000000,
@@ -267,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-05T20:51:18.053816+07:00"
+    "fetchedAt": "2026-12-06T04:54:06.718290+07:00"
   },
   {
     "id": "8158",
@@ -297,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-05T20:51:18.053816+07:00"
+    "fetchedAt": "2026-12-06T04:54:06.718290+07:00"
   },
   {
     "id": "13067",
@@ -327,7 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-05T20:51:18.053816+07:00"
+    "fetchedAt": "2026-12-06T04:54:06.718290+07:00"
   },
   {
     "id": "7881",
@@ -357,7 +357,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-05T20:51:18.053816+07:00"
+    "fetchedAt": "2026-12-06T04:54:06.718290+07:00"
   },
   {
     "id": "8193",
@@ -387,7 +387,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-05T20:51:18.053816+07:00"
+    "fetchedAt": "2026-12-06T04:54:06.718290+07:00"
   },
   {
     "id": "20164",
@@ -398,8 +398,8 @@
     "price": 363.49,
     "currency": "USD",
     "currencySymbol": "$",
-    "fairValue": 281.56,
-    "fairValueUpside": -22.54,
+    "fairValue": 281.6,
+    "fairValueUpside": -22.53,
     "peRatio": 436.08,
     "evEbitda": 20.53,
     "marketCap": 17230000000,
@@ -417,7 +417,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-05T20:51:18.053816+07:00"
+    "fetchedAt": "2026-12-06T04:54:06.718290+07:00"
   },
   {
     "id": "20486",
@@ -428,8 +428,8 @@
     "price": 169.42,
     "currency": "USD",
     "currencySymbol": "$",
-    "fairValue": 132.81,
-    "fairValueUpside": -21.61,
+    "fairValue": 133.49,
+    "fairValueUpside": -21.21,
     "peRatio": 70.48,
     "evEbitda": 24.45,
     "marketCap": 65930000000,
@@ -447,37 +447,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-05T20:51:18.053816+07:00"
+    "fetchedAt": "2026-12-06T04:54:06.718290+07:00"
   },
   {
-    "id": "19695",
-    "symbol": "PWR",
-    "name": "Quanta Services Inc",
-    "shortName": "Quanta Services",
-    "link": "https://www.investing.com/equities/quanta-services",
-    "price": 654.85,
+    "id": "13866",
+    "symbol": "VTR",
+    "name": "Ventas Inc",
+    "shortName": "Ventas",
+    "link": "https://www.investing.com/equities/ventas-inc",
+    "price": 90.74,
     "currency": "USD",
     "currencySymbol": "$",
-    "fairValue": 514.79,
-    "fairValueUpside": -21.39,
-    "peRatio": 59.28,
-    "evEbitda": 24.82,
-    "marketCap": 102500000000,
-    "marketCapFormatted": "102.5 พันล้าน",
-    "epsGrowth5y": 0.21,
-    "changeOneDayPercent": -3.74,
+    "fairValue": 71.58,
+    "fairValueUpside": -21.12,
+    "peRatio": 174.6,
+    "evEbitda": 23.95,
+    "marketCap": 47310000000,
+    "marketCapFormatted": "47.31 พันล้าน",
+    "epsGrowth5y": -0.19,
+    "changeOneDayPercent": 2.08,
     "financialHealth": "ดี",
     "financialCashFlowHealth": "ดี",
-    "financialGrowthHealth": "ดีเยี่ยม",
-    "financialProfitabilityHealth": "ดีมาก",
-    "analystRatings": "ซื้อทันที",
+    "financialGrowthHealth": "ดีมาก",
+    "financialProfitabilityHealth": "มูลค่าตามจริง",
+    "analystRatings": "ซื้อ",
     "flagCode": "US",
     "flagName": "United States",
     "market": "US",
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-05T20:51:18.053816+07:00"
+    "fetchedAt": "2026-12-06T04:54:06.718290+07:00"
   },
   {
     "id": "255",
@@ -507,7 +507,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-05T20:51:18.053816+07:00"
+    "fetchedAt": "2026-12-06T04:54:06.718290+07:00"
   },
   {
     "id": "29723",
@@ -537,7 +537,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-05T20:51:18.053816+07:00"
+    "fetchedAt": "2026-12-06T04:54:06.718290+07:00"
   },
   {
     "id": "7976",
@@ -567,7 +567,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-05T20:51:18.053816+07:00"
+    "fetchedAt": "2026-12-06T04:54:06.718290+07:00"
   },
   {
     "id": "238",
@@ -597,7 +597,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-05T20:51:18.053816+07:00"
+    "fetchedAt": "2026-12-06T04:54:06.718290+07:00"
   },
   {
     "id": "6500",
@@ -627,7 +627,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-05T20:51:18.053816+07:00"
+    "fetchedAt": "2026-12-06T04:54:06.718290+07:00"
   },
   {
     "id": "276",
@@ -657,7 +657,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-05T20:51:18.053816+07:00"
+    "fetchedAt": "2026-12-06T04:54:06.718290+07:00"
   },
   {
     "id": "8016",
@@ -687,37 +687,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-05T20:51:18.053816+07:00"
-  },
-  {
-    "id": "7943",
-    "symbol": "PNW",
-    "name": "Pinnacle West Capital Corp",
-    "shortName": "Pinnacle West",
-    "link": "https://www.investing.com/equities/pinnacle-west",
-    "price": 105.32,
-    "currency": "USD",
-    "currencySymbol": "$",
-    "fairValue": 86.29,
-    "fairValueUpside": -18.07,
-    "peRatio": 19.65,
-    "evEbitda": 13.33,
-    "marketCap": 12690000000,
-    "marketCapFormatted": "12.69 พันล้าน",
-    "epsGrowth5y": 0.02,
-    "changeOneDayPercent": 0.62,
-    "financialHealth": "มูลค่าตามจริง",
-    "financialCashFlowHealth": "มูลค่าตามจริง",
-    "financialGrowthHealth": "ดี",
-    "financialProfitabilityHealth": "มูลค่าตามจริง",
-    "analystRatings": "ซื้อ",
-    "flagCode": "US",
-    "flagName": "United States",
-    "market": "US",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-04T20:59:59.000Z",
-    "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-05T20:51:18.053816+07:00"
+    "fetchedAt": "2026-12-06T04:54:06.718290+07:00"
   },
   {
     "id": "6407",
@@ -747,7 +717,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-05T20:51:18.053816+07:00"
+    "fetchedAt": "2026-12-06T04:54:06.718290+07:00"
   },
   {
     "id": "8942",
@@ -777,37 +747,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-05T20:51:18.053816+07:00"
-  },
-  {
-    "id": "8279",
-    "symbol": "RVTY",
-    "name": "Revvity Inc",
-    "shortName": "Revvity",
-    "link": "https://www.investing.com/equities/perkinelmer",
-    "price": 705.92,
-    "currency": "USD",
-    "currencySymbol": "$",
-    "fairValue": 585.01,
-    "fairValueUpside": -17.13,
-    "peRatio": 37.04,
-    "evEbitda": 23.78,
-    "marketCap": 17400000000,
-    "marketCapFormatted": "257.33 พันล้าน",
-    "epsGrowth5y": -0.01,
-    "changeOneDayPercent": 1.07,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "ดี",
-    "financialGrowthHealth": "ดี",
-    "financialProfitabilityHealth": "ดีเยี่ยม",
-    "analystRatings": "ซื้อทันที",
-    "flagCode": "US",
-    "flagName": "United States",
-    "market": "US",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-04T20:59:59.000Z",
-    "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-05T20:51:18.053816+07:00"
+    "fetchedAt": "2026-12-06T04:54:06.718290+07:00"
   },
   {
     "id": "8147",
@@ -837,7 +777,67 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-05T20:51:18.053816+07:00"
+    "fetchedAt": "2026-12-06T04:54:06.718290+07:00"
+  },
+  {
+    "id": "8279",
+    "symbol": "RVTY",
+    "name": "Revvity Inc",
+    "shortName": "Revvity",
+    "link": "https://www.investing.com/equities/perkinelmer",
+    "price": 705.92,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "fairValue": 585.01,
+    "fairValueUpside": -17.13,
+    "peRatio": 37.04,
+    "evEbitda": 23.78,
+    "marketCap": 17400000000,
+    "marketCapFormatted": "257.33 พันล้าน",
+    "epsGrowth5y": -0.01,
+    "changeOneDayPercent": 1.07,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "ดี",
+    "financialGrowthHealth": "ดี",
+    "financialProfitabilityHealth": "ดีเยี่ยม",
+    "analystRatings": "ซื้อทันที",
+    "flagCode": "US",
+    "flagName": "United States",
+    "market": "US",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-04T20:59:59.000Z",
+    "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
+    "fetchedAt": "2026-12-06T04:54:06.718290+07:00"
+  },
+  {
+    "id": "8122",
+    "symbol": "WMB",
+    "name": "The Williams Companies, Inc",
+    "shortName": "Williams",
+    "link": "https://www.investing.com/equities/williams-cos",
+    "price": 73.1,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "fairValue": 60.6,
+    "fairValueUpside": -17.11,
+    "peRatio": 28.73,
+    "evEbitda": 16.69,
+    "marketCap": 92300000000,
+    "marketCapFormatted": "92.3 พันล้าน",
+    "epsGrowth5y": 0.55,
+    "changeOneDayPercent": -0.99,
+    "financialHealth": "มูลค่าตามจริง",
+    "financialCashFlowHealth": "มูลค่าตามจริง",
+    "financialGrowthHealth": "มูลค่าตามจริง",
+    "financialProfitabilityHealth": "ดีมาก",
+    "analystRatings": "ซื้อทันที",
+    "flagCode": "US",
+    "flagName": "United States",
+    "market": "US",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-04T20:59:59.000Z",
+    "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
+    "fetchedAt": "2026-12-06T04:54:06.718290+07:00"
   },
   {
     "id": "239",
@@ -867,7 +867,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-05T20:51:18.053816+07:00"
+    "fetchedAt": "2026-12-06T04:54:06.718290+07:00"
   },
   {
     "id": "8104",
@@ -897,6 +897,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-05T20:51:18.053816+07:00"
+    "fetchedAt": "2026-12-06T04:54:06.718290+07:00"
   }
 ]
