@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T09:43:09.600018+07:00"
+    "fetchedAt": "2026-12-05T09:53:58.298167+07:00"
   },
   {
     "id": "102683",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T09:43:09.600018+07:00"
+    "fetchedAt": "2026-12-05T09:53:58.298167+07:00"
   },
   {
     "id": "102451",
@@ -87,7 +87,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T09:43:09.600018+07:00"
+    "fetchedAt": "2026-12-05T09:53:58.298167+07:00"
+  },
+  {
+    "id": "1165537",
+    "symbol": "PROSPECTu",
+    "name": "Prospect Logistics and Industrial Freehold and Leasehold Real Estate Investment",
+    "shortName": "Prospect",
+    "link": "https://www.investing.com/equities/prospect-logistics-and-industrial",
+    "price": 8.58,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 6.63129997253418,
+    "fairValueUpside": -22.709999978542328,
+    "peRatio": 14.84000015258789,
+    "evEbitda": null,
+    "marketCap": 8610000000,
+    "marketCapFormatted": "8.61B",
+    "epsGrowth5y": 0.0514681413769722,
+    "changeOneDayPercent": 0.0,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "WEAK",
+    "financialGrowthHealth": "GREAT",
+    "financialProfitabilityHealth": "GREAT",
+    "analystRatings": "NEUTRAL",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-04T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
+    "fetchedAt": "2026-12-05T09:53:58.298167+07:00"
   },
   {
     "id": "986147",
@@ -117,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T09:43:09.600018+07:00"
+    "fetchedAt": "2026-12-05T09:53:58.298167+07:00"
   },
   {
     "id": "102567",
@@ -147,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T09:43:09.600018+07:00"
+    "fetchedAt": "2026-12-05T09:53:58.298167+07:00"
   },
   {
     "id": "1130942",
@@ -177,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T09:43:09.600018+07:00"
+    "fetchedAt": "2026-12-05T09:53:58.298167+07:00"
   },
   {
     "id": "102561",
@@ -207,7 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T09:43:09.600018+07:00"
+    "fetchedAt": "2026-12-05T09:53:58.298167+07:00"
   },
   {
     "id": "102714",
@@ -237,37 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T09:43:09.600018+07:00"
-  },
-  {
-    "id": "102560",
-    "symbol": "KBANK",
-    "name": "Kasikornbank PCL",
-    "shortName": "Kasikornbank",
-    "link": "https://www.investing.com/equities/kasikornbank",
-    "price": 252.0,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 216.39300537109375,
-    "fairValueUpside": -14.129999279975891,
-    "peRatio": 11.65999984741211,
-    "evEbitda": null,
-    "marketCap": 592460000000,
-    "marketCapFormatted": "592.46B",
-    "epsGrowth5y": 0.0825149193406105,
-    "changeOneDayPercent": 0.0,
-    "financialHealth": "GOOD",
-    "financialCashFlowHealth": "FAIR",
-    "financialGrowthHealth": "GOOD",
-    "financialProfitabilityHealth": "GOOD",
-    "analystRatings": "BUY",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-04T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T09:43:09.600018+07:00"
+    "fetchedAt": "2026-12-05T09:53:58.298167+07:00"
   },
   {
     "id": "1008691",
@@ -297,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T09:43:09.600018+07:00"
+    "fetchedAt": "2026-12-05T09:53:58.298167+07:00"
   },
   {
     "id": "1199621",
@@ -327,7 +327,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T09:43:09.600018+07:00"
+    "fetchedAt": "2026-12-05T09:53:58.298167+07:00"
+  },
+  {
+    "id": "986220",
+    "symbol": "TU",
+    "name": "Thai Union Group PCL",
+    "shortName": "Thai Union",
+    "link": "https://www.investing.com/equities/thai-union-group-pcl",
+    "price": 14.1,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 12.308300018310547,
+    "fairValueUpside": -12.710000574588776,
+    "peRatio": 11.479999542236328,
+    "evEbitda": 10.552841186523438,
+    "marketCap": 61700000000,
+    "marketCapFormatted": "61.70B",
+    "epsGrowth5y": -0.025386979803442955,
+    "changeOneDayPercent": 2.55,
+    "financialHealth": "FAIR",
+    "financialCashFlowHealth": "FAIR",
+    "financialGrowthHealth": "FAIR",
+    "financialProfitabilityHealth": "GOOD",
+    "analystRatings": "-",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-04T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
+    "fetchedAt": "2026-12-05T09:53:58.298167+07:00"
   },
   {
     "id": "102869",
@@ -357,6 +387,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T09:43:09.600018+07:00"
+    "fetchedAt": "2026-12-05T09:53:58.298167+07:00"
   }
 ]
