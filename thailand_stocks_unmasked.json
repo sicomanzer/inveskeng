@@ -27,7 +27,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:21.799903+07:00"
+    "fetchedAt": "2026-12-05T10:03:18.323118+07:00"
   },
   {
     "id": "102863",
@@ -57,7 +57,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:21.799903+07:00"
+    "fetchedAt": "2026-12-05T10:03:18.323118+07:00"
   },
   {
     "id": "1056157",
@@ -87,7 +87,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:21.799903+07:00"
+    "fetchedAt": "2026-12-05T10:03:18.323118+07:00"
   },
   {
     "id": "102554",
@@ -117,7 +117,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:21.799903+07:00"
+    "fetchedAt": "2026-12-05T10:03:18.323118+07:00"
   },
   {
     "id": "1043086",
@@ -147,7 +147,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:21.799903+07:00"
+    "fetchedAt": "2026-12-05T10:03:18.323118+07:00"
   },
   {
     "id": "102498",
@@ -177,7 +177,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:21.799903+07:00"
+    "fetchedAt": "2026-12-05T10:03:18.323118+07:00"
   },
   {
     "id": "102518",
@@ -207,7 +207,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:21.799903+07:00"
+    "fetchedAt": "2026-12-05T10:03:18.323118+07:00"
   },
   {
     "id": "1115209",
@@ -237,7 +237,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:21.799903+07:00"
+    "fetchedAt": "2026-12-05T10:03:18.323118+07:00"
   },
   {
     "id": "1177382",
@@ -267,7 +267,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:21.799903+07:00"
+    "fetchedAt": "2026-12-05T10:03:18.323118+07:00"
   },
   {
     "id": "102430",
@@ -297,7 +297,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:21.799903+07:00"
+    "fetchedAt": "2026-12-05T10:03:18.323118+07:00"
   },
   {
     "id": "1052357",
@@ -327,7 +327,37 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:21.799903+07:00"
+    "fetchedAt": "2026-12-05T10:03:18.323118+07:00"
+  },
+  {
+    "id": "102829",
+    "symbol": "TTA",
+    "name": "Thoresen Thai Agencies PCL",
+    "shortName": "Thoresen Thai Agencies",
+    "link": "https://www.investing.com/equities/thoresen-thai",
+    "price": 4.88,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 7.1,
+    "fairValueUpside": 45.57,
+    "peRatio": 5.44,
+    "evEbitda": 1.6,
+    "marketCap": 8810000000,
+    "marketCapFormatted": "8.81 พันล้าน",
+    "epsGrowth5y": 0.98,
+    "changeOneDayPercent": -2.01,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "ดีมาก",
+    "financialGrowthHealth": "ดี",
+    "financialProfitabilityHealth": "ดี",
+    "analystRatings": "ซื้อทันที",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "undervalued",
+    "lastUpdateTime": "2026-12-04T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
+    "fetchedAt": "2026-12-05T10:03:18.323118+07:00"
   },
   {
     "id": "102743",
@@ -357,7 +387,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:21.799903+07:00"
+    "fetchedAt": "2026-12-05T10:03:18.323118+07:00"
   },
   {
     "id": "102740",
@@ -387,7 +417,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:21.799903+07:00"
+    "fetchedAt": "2026-12-05T10:03:18.323118+07:00"
   },
   {
     "id": "1173246",
@@ -417,7 +447,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:21.799903+07:00"
+    "fetchedAt": "2026-12-05T10:03:18.323118+07:00"
   },
   {
     "id": "1187007",
@@ -447,7 +477,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:21.799903+07:00"
+    "fetchedAt": "2026-12-05T10:03:18.323118+07:00"
   },
   {
     "id": "1198524",
@@ -477,7 +507,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:21.799903+07:00"
+    "fetchedAt": "2026-12-05T10:03:18.323118+07:00"
   },
   {
     "id": "1202516",
@@ -507,7 +537,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:21.799903+07:00"
+    "fetchedAt": "2026-12-05T10:03:18.323118+07:00"
   },
   {
     "id": "102602",
@@ -537,27 +567,27 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:21.799903+07:00"
+    "fetchedAt": "2026-12-05T10:03:18.323118+07:00"
   },
   {
-    "id": "102726",
-    "symbol": "SCCC",
-    "name": "Siam City Cement PCL",
-    "shortName": "Siam City Cement",
-    "link": "https://www.investing.com/equities/siam-city",
-    "price": 152.0,
+    "id": "1167326",
+    "symbol": "NCAP",
+    "name": "Next Capital&#160;Plc",
+    "shortName": "Next Capital",
+    "link": "https://www.investing.com/equities/next-capital-plc",
+    "price": 2.82,
     "currency": "THB",
     "currencySymbol": "฿",
-    "fairValue": 215.14,
-    "fairValueUpside": 41.54,
-    "peRatio": 10.84,
-    "evEbitda": 5.73,
-    "marketCap": 45300000000,
-    "marketCapFormatted": "45.3 พันล้าน",
-    "epsGrowth5y": 0.26,
-    "changeOneDayPercent": -0.33,
-    "financialHealth": "ดีมาก",
-    "financialCashFlowHealth": "ดี",
+    "fairValue": 3.99,
+    "fairValueUpside": 41.64,
+    "peRatio": 5.54,
+    "evEbitda": 0.0,
+    "marketCap": 3810000000,
+    "marketCapFormatted": "3.81 พันล้าน",
+    "epsGrowth5y": 0.27,
+    "changeOneDayPercent": -2.08,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "มูลค่าตามจริง",
     "financialGrowthHealth": "ดีมาก",
     "financialProfitabilityHealth": "ดีมาก",
     "analystRatings": "ซื้อทันที",
@@ -567,37 +597,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:21.799903+07:00"
-  },
-  {
-    "id": "943699",
-    "symbol": "EPG",
-    "name": "Eastern Polymer Group PCL",
-    "shortName": "Eastern Polymer",
-    "link": "https://www.investing.com/equities/eastern-polymer-group-plc",
-    "price": 5.38,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 7.6,
-    "fairValueUpside": 41.3,
-    "peRatio": 9.5,
-    "evEbitda": 6.14,
-    "marketCap": 15060000000,
-    "marketCapFormatted": "15.06 พันล้าน",
-    "epsGrowth5y": 0.07,
-    "changeOneDayPercent": -0.74,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "ดีมาก",
-    "financialGrowthHealth": "ดี",
-    "financialProfitabilityHealth": "ดีมาก",
-    "analystRatings": "ซื้อทันที",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "undervalued",
-    "lastUpdateTime": "2026-12-04T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:21.799903+07:00"
+    "fetchedAt": "2026-12-05T10:03:18.323118+07:00"
   },
   {
     "id": "102674",
@@ -627,7 +627,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:21.799903+07:00"
+    "fetchedAt": "2026-12-05T10:03:18.323118+07:00"
   },
   {
     "id": "102412",
@@ -657,7 +657,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:21.799903+07:00"
+    "fetchedAt": "2026-12-05T10:03:18.323118+07:00"
   },
   {
     "id": "102753",
@@ -687,7 +687,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:21.799903+07:00"
+    "fetchedAt": "2026-12-05T10:03:18.323118+07:00"
   },
   {
     "id": "102457",
@@ -717,37 +717,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:21.799903+07:00"
-  },
-  {
-    "id": "102398",
-    "symbol": "AEONTS",
-    "name": "Aeon Thana Sinsap Thailand PCL",
-    "shortName": "Aeon Thana Sinsap",
-    "link": "https://www.investing.com/equities/aeon-thana-sin",
-    "price": 88.75,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 123.47,
-    "fairValueUpside": 39.12,
-    "peRatio": 7.41,
-    "evEbitda": 0.0,
-    "marketCap": 21860000000,
-    "marketCapFormatted": "21.86 พันล้าน",
-    "epsGrowth5y": -0.04,
-    "changeOneDayPercent": -0.28,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "ดี",
-    "financialGrowthHealth": "มูลค่าตามจริง",
-    "financialProfitabilityHealth": "ดี",
-    "analystRatings": "ถือหุ้นไว้",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "undervalued",
-    "lastUpdateTime": "2026-12-04T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:21.799903+07:00"
+    "fetchedAt": "2026-12-05T10:03:18.323118+07:00"
   },
   {
     "id": "102616",
@@ -777,7 +747,37 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:21.799903+07:00"
+    "fetchedAt": "2026-12-05T10:03:18.323118+07:00"
+  },
+  {
+    "id": "102398",
+    "symbol": "AEONTS",
+    "name": "Aeon Thana Sinsap Thailand PCL",
+    "shortName": "Aeon Thana Sinsap",
+    "link": "https://www.investing.com/equities/aeon-thana-sin",
+    "price": 88.75,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 123.47,
+    "fairValueUpside": 39.12,
+    "peRatio": 7.41,
+    "evEbitda": 0.0,
+    "marketCap": 21860000000,
+    "marketCapFormatted": "21.86 พันล้าน",
+    "epsGrowth5y": -0.04,
+    "changeOneDayPercent": -0.28,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "ดี",
+    "financialGrowthHealth": "มูลค่าตามจริง",
+    "financialProfitabilityHealth": "ดี",
+    "analystRatings": "ถือหุ้นไว้",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "undervalued",
+    "lastUpdateTime": "2026-12-04T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
+    "fetchedAt": "2026-12-05T10:03:18.323118+07:00"
   },
   {
     "id": "986211",
@@ -807,7 +807,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:21.799903+07:00"
+    "fetchedAt": "2026-12-05T10:03:18.323118+07:00"
   },
   {
     "id": "986274",
@@ -837,7 +837,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:21.799903+07:00"
+    "fetchedAt": "2026-12-05T10:03:18.323118+07:00"
   },
   {
     "id": "102617",
@@ -867,7 +867,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:21.799903+07:00"
+    "fetchedAt": "2026-12-05T10:03:18.323118+07:00"
   },
   {
     "id": "102427",
@@ -897,6 +897,6 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:21.799903+07:00"
+    "fetchedAt": "2026-12-05T10:03:18.323118+07:00"
   }
 ]
