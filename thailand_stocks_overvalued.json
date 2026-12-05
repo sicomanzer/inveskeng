@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:36.313372+07:00"
+    "fetchedAt": "2026-12-05T07:20:25.592897+07:00"
   },
   {
     "id": "102683",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:36.313372+07:00"
+    "fetchedAt": "2026-12-05T07:20:25.592897+07:00"
   },
   {
     "id": "102451",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:36.313372+07:00"
+    "fetchedAt": "2026-12-05T07:20:25.592897+07:00"
   },
   {
     "id": "1165537",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:36.313372+07:00"
+    "fetchedAt": "2026-12-05T07:20:25.592897+07:00"
   },
   {
     "id": "986147",
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:36.313372+07:00"
+    "fetchedAt": "2026-12-05T07:20:25.592897+07:00"
   },
   {
     "id": "102567",
@@ -177,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:36.313372+07:00"
+    "fetchedAt": "2026-12-05T07:20:25.592897+07:00"
   },
   {
     "id": "1130942",
@@ -207,37 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:36.313372+07:00"
-  },
-  {
-    "id": "102561",
-    "symbol": "KCE",
-    "name": "KCE Electronics PCL",
-    "shortName": "KCE Electronics",
-    "link": "https://www.investing.com/equities/kce-elec",
-    "price": 57.0,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 47.60649871826172,
-    "fairValueUpside": -16.48000031709671,
-    "peRatio": 60.2599983215332,
-    "evEbitda": 32.781410217285156,
-    "marketCap": 67380000000,
-    "marketCapFormatted": "67.38B",
-    "epsGrowth5y": -0.009749066084623337,
-    "changeOneDayPercent": -1.72,
-    "financialHealth": "GOOD",
-    "financialCashFlowHealth": "GREAT",
-    "financialGrowthHealth": "FAIR",
-    "financialProfitabilityHealth": "GOOD",
-    "analystRatings": "BUY",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-04T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:36.313372+07:00"
+    "fetchedAt": "2026-12-05T07:20:25.592897+07:00"
   },
   {
     "id": "102714",
@@ -267,7 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:36.313372+07:00"
+    "fetchedAt": "2026-12-05T07:20:25.592897+07:00"
   },
   {
     "id": "102560",
@@ -297,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:36.313372+07:00"
+    "fetchedAt": "2026-12-05T07:20:25.592897+07:00"
   },
   {
     "id": "1008691",
@@ -327,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:36.313372+07:00"
+    "fetchedAt": "2026-12-05T07:20:25.592897+07:00"
   },
   {
     "id": "1199621",
@@ -357,7 +327,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:36.313372+07:00"
+    "fetchedAt": "2026-12-05T07:20:25.592897+07:00"
+  },
+  {
+    "id": "986220",
+    "symbol": "TU",
+    "name": "Thai Union Group PCL",
+    "shortName": "Thai Union",
+    "link": "https://www.investing.com/equities/thai-union-group-pcl",
+    "price": 14.1,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 12.308300018310547,
+    "fairValueUpside": -12.710000574588776,
+    "peRatio": 11.479999542236328,
+    "evEbitda": 10.552841186523438,
+    "marketCap": 61700000000,
+    "marketCapFormatted": "61.70B",
+    "epsGrowth5y": -0.025386979803442955,
+    "changeOneDayPercent": 2.55,
+    "financialHealth": "FAIR",
+    "financialCashFlowHealth": "FAIR",
+    "financialGrowthHealth": "FAIR",
+    "financialProfitabilityHealth": "GOOD",
+    "analystRatings": "-",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-04T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
+    "fetchedAt": "2026-12-05T07:20:25.592897+07:00"
   },
   {
     "id": "102869",
@@ -387,6 +387,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-05T07:09:36.313372+07:00"
+    "fetchedAt": "2026-12-05T07:20:25.592897+07:00"
   }
 ]
