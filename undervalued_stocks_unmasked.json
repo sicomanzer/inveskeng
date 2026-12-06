@@ -27,7 +27,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T07:53:58.187101+07:00"
+    "fetchedAt": "2026-12-06T08:24:34.380846+07:00"
   },
   {
     "id": "6497",
@@ -57,7 +57,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T07:53:58.187101+07:00"
+    "fetchedAt": "2026-12-06T08:24:34.380846+07:00"
   },
   {
     "id": "6448",
@@ -87,7 +87,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T07:53:58.187101+07:00"
+    "fetchedAt": "2026-12-06T08:24:34.380846+07:00"
   },
   {
     "id": "17195",
@@ -117,7 +117,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T07:53:58.187101+07:00"
+    "fetchedAt": "2026-12-06T08:24:34.380846+07:00"
   },
   {
     "id": "8042",
@@ -147,7 +147,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T07:53:58.187101+07:00"
+    "fetchedAt": "2026-12-06T08:24:34.380846+07:00"
   },
   {
     "id": "6373",
@@ -177,7 +177,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T07:53:58.187101+07:00"
+    "fetchedAt": "2026-12-06T08:24:34.380846+07:00"
   },
   {
     "id": "274",
@@ -207,7 +207,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T07:53:58.187101+07:00"
+    "fetchedAt": "2026-12-06T08:24:34.380846+07:00"
   },
   {
     "id": "15722",
@@ -237,7 +237,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T07:53:58.187101+07:00"
+    "fetchedAt": "2026-12-06T08:24:34.380846+07:00"
   },
   {
     "id": "8294",
@@ -267,7 +267,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T07:53:58.187101+07:00"
+    "fetchedAt": "2026-12-06T08:24:34.380846+07:00"
   },
   {
     "id": "7889",
@@ -297,7 +297,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T07:53:58.187101+07:00"
+    "fetchedAt": "2026-12-06T08:24:34.380846+07:00"
   },
   {
     "id": "41239",
@@ -327,7 +327,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T07:53:58.187101+07:00"
+    "fetchedAt": "2026-12-06T08:24:34.380846+07:00"
   },
   {
     "id": "32381",
@@ -357,7 +357,37 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T07:53:58.187101+07:00"
+    "fetchedAt": "2026-12-06T08:24:34.380846+07:00"
+  },
+  {
+    "id": "32341",
+    "symbol": "EPAM",
+    "name": "EPAM Systems Inc",
+    "shortName": "EPAM Systems",
+    "link": "https://www.investing.com/equities/epam-systems-inc",
+    "price": 165.52,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "fairValue": 251.68,
+    "fairValueUpside": 52.05,
+    "peRatio": 20.92,
+    "evEbitda": 9.76,
+    "marketCap": 8500000000,
+    "marketCapFormatted": "8.5 พันล้าน",
+    "epsGrowth5y": 0.04,
+    "changeOneDayPercent": -0.63,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "ดีมาก",
+    "financialGrowthHealth": "ดี",
+    "financialProfitabilityHealth": "ดีมาก",
+    "analystRatings": "ซื้อ",
+    "flagCode": "US",
+    "flagName": "United States",
+    "market": "US",
+    "valuationType": "undervalued",
+    "lastUpdateTime": "2026-12-04T20:59:59.000Z",
+    "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
+    "fetchedAt": "2026-12-06T08:24:34.380846+07:00"
   },
   {
     "id": "6516",
@@ -387,7 +417,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T07:53:58.187101+07:00"
+    "fetchedAt": "2026-12-06T08:24:34.380846+07:00"
   },
   {
     "id": "1220843",
@@ -417,7 +447,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T07:53:58.187101+07:00"
+    "fetchedAt": "2026-12-06T08:24:34.380846+07:00"
   },
   {
     "id": "32524",
@@ -447,7 +477,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T07:53:58.187101+07:00"
+    "fetchedAt": "2026-12-06T08:24:34.380846+07:00"
   },
   {
     "id": "6370",
@@ -477,7 +507,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T07:53:58.187101+07:00"
+    "fetchedAt": "2026-12-06T08:24:34.380846+07:00"
   },
   {
     "id": "16942",
@@ -507,7 +537,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T07:53:58.187101+07:00"
+    "fetchedAt": "2026-12-06T08:24:34.380846+07:00"
   },
   {
     "id": "948325",
@@ -537,7 +567,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T07:53:58.187101+07:00"
+    "fetchedAt": "2026-12-06T08:24:34.380846+07:00"
   },
   {
     "id": "32331",
@@ -567,7 +597,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T07:53:58.187101+07:00"
+    "fetchedAt": "2026-12-06T08:24:34.380846+07:00"
   },
   {
     "id": "8201",
@@ -597,37 +627,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T07:53:58.187101+07:00"
-  },
-  {
-    "id": "20529",
-    "symbol": "FICO",
-    "name": "Fair Isaac Corporation",
-    "shortName": "Fair Isaac",
-    "link": "https://www.investing.com/equities/fair-isaac-and-comp-inc",
-    "price": 653.46,
-    "currency": "USD",
-    "currencySymbol": "$",
-    "fairValue": 960.28,
-    "fairValueUpside": 46.95,
-    "peRatio": 17.84,
-    "evEbitda": 15.44,
-    "marketCap": 14180000000,
-    "marketCapFormatted": "14.18 พันล้าน",
-    "epsGrowth5y": 0.25,
-    "changeOneDayPercent": -1.47,
-    "financialHealth": "ดีมาก",
-    "financialCashFlowHealth": "ดี",
-    "financialGrowthHealth": "ดีมาก",
-    "financialProfitabilityHealth": "ดีเยี่ยม",
-    "analystRatings": "ซื้อ",
-    "flagCode": "US",
-    "flagName": "United States",
-    "market": "US",
-    "valuationType": "undervalued",
-    "lastUpdateTime": "2026-12-04T20:59:59.000Z",
-    "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T07:53:58.187101+07:00"
+    "fetchedAt": "2026-12-06T08:24:34.380846+07:00"
   },
   {
     "id": "39147",
@@ -657,7 +657,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T07:53:58.187101+07:00"
+    "fetchedAt": "2026-12-06T08:24:34.380846+07:00"
   },
   {
     "id": "956170",
@@ -687,7 +687,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T07:53:58.187101+07:00"
+    "fetchedAt": "2026-12-06T08:24:34.380846+07:00"
   },
   {
     "id": "13063",
@@ -717,7 +717,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T07:53:58.187101+07:00"
+    "fetchedAt": "2026-12-06T08:24:34.380846+07:00"
   },
   {
     "id": "39277",
@@ -747,7 +747,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T07:53:58.187101+07:00"
+    "fetchedAt": "2026-12-06T08:24:34.380846+07:00"
   },
   {
     "id": "39152",
@@ -777,37 +777,37 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T07:53:58.187101+07:00"
+    "fetchedAt": "2026-12-06T08:24:34.380846+07:00"
   },
   {
-    "id": "32361",
-    "symbol": "WDAY",
-    "name": "Workday Inc",
-    "shortName": "Workday",
-    "link": "https://www.investing.com/equities/workday-inc",
-    "price": 173.52,
+    "id": "8948",
+    "symbol": "NKE",
+    "name": "Nike Inc",
+    "shortName": "Nike",
+    "link": "https://www.investing.com/equities/nike",
+    "price": 34.74,
     "currency": "USD",
     "currencySymbol": "$",
-    "fairValue": 244.36,
-    "fairValueUpside": 40.83,
-    "peRatio": 35.3,
-    "evEbitda": 25.69,
-    "marketCap": 40590000000,
-    "marketCapFormatted": "40.59 พันล้าน",
-    "epsGrowth5y": 0.68,
-    "changeOneDayPercent": 1.74,
-    "financialHealth": "ดี",
+    "fairValue": 49.56,
+    "fairValueUpside": 42.67,
+    "peRatio": 16.72,
+    "evEbitda": 11.89,
+    "marketCap": 53580000000,
+    "marketCapFormatted": "53.58 พันล้าน",
+    "epsGrowth5y": -0.01,
+    "changeOneDayPercent": -3.69,
+    "financialHealth": "มูลค่าตามจริง",
     "financialCashFlowHealth": "ดี",
-    "financialGrowthHealth": "ดีมาก",
+    "financialGrowthHealth": "แย่",
     "financialProfitabilityHealth": "ดีมาก",
-    "analystRatings": "ซื้อ",
+    "analystRatings": "ถือหุ้นไว้",
     "flagCode": "US",
     "flagName": "United States",
     "market": "US",
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T07:53:58.187101+07:00"
+    "fetchedAt": "2026-12-06T08:24:34.380846+07:00"
   },
   {
     "id": "13569",
@@ -837,7 +837,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T07:53:58.187101+07:00"
+    "fetchedAt": "2026-12-06T08:24:34.380846+07:00"
   },
   {
     "id": "40062",
@@ -867,7 +867,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T07:53:58.187101+07:00"
+    "fetchedAt": "2026-12-06T08:24:34.380846+07:00"
   },
   {
     "id": "15828",
@@ -897,6 +897,6 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T07:53:58.187101+07:00"
+    "fetchedAt": "2026-12-06T08:24:34.380846+07:00"
   }
 ]
