@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T09:31:10.101241+07:00"
+    "fetchedAt": "2026-12-06T09:41:56.320061+07:00"
   },
   {
     "id": "41268",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T09:31:10.101241+07:00"
+    "fetchedAt": "2026-12-06T09:41:56.320061+07:00"
   },
   {
     "id": "261",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T09:31:10.101241+07:00"
+    "fetchedAt": "2026-12-06T09:41:56.320061+07:00"
   },
   {
     "id": "1114321",
@@ -117,37 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T09:31:10.101241+07:00"
-  },
-  {
-    "id": "1169889",
-    "symbol": "RKLB",
-    "name": "Rocket Lab Corp",
-    "shortName": "Rocket Lab",
-    "link": "https://www.investing.com/equities/vector-acquisition",
-    "price": 55.93,
-    "currency": "USD",
-    "currencySymbol": "$",
-    "fairValue": 36.77,
-    "fairValueUpside": -34.25,
-    "peRatio": -152.93,
-    "evEbitda": -160.38,
-    "marketCap": 35350000000,
-    "marketCapFormatted": "35.35 พันล้าน",
-    "epsGrowth5y": 0.07,
-    "changeOneDayPercent": -6.98,
-    "financialHealth": "มูลค่าตามจริง",
-    "financialCashFlowHealth": "มูลค่าตามจริง",
-    "financialGrowthHealth": "ดี",
-    "financialProfitabilityHealth": "แย่",
-    "analystRatings": "ซื้อ",
-    "flagCode": "US",
-    "flagName": "United States",
-    "market": "US",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-04T20:59:59.000Z",
-    "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T09:31:10.101241+07:00"
+    "fetchedAt": "2026-12-06T09:41:56.320061+07:00"
   },
   {
     "id": "13994",
@@ -177,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T09:31:10.101241+07:00"
+    "fetchedAt": "2026-12-06T09:41:56.320061+07:00"
   },
   {
     "id": "13852",
@@ -207,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T09:31:10.101241+07:00"
+    "fetchedAt": "2026-12-06T09:41:56.320061+07:00"
   },
   {
     "id": "13848",
@@ -237,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T09:31:10.101241+07:00"
+    "fetchedAt": "2026-12-06T09:41:56.320061+07:00"
   },
   {
     "id": "7997",
@@ -267,7 +237,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T09:31:10.101241+07:00"
+    "fetchedAt": "2026-12-06T09:41:56.320061+07:00"
+  },
+  {
+    "id": "20299",
+    "symbol": "MLM",
+    "name": "Martin Marietta Materials Inc",
+    "shortName": "Martin Marietta Materials",
+    "link": "https://www.investing.com/equities/martin-marietta-materials-inc",
+    "price": 555.99,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "fairValue": 420.61,
+    "fairValueUpside": -24.35,
+    "peRatio": 41.65,
+    "evEbitda": 23.17,
+    "marketCap": 39540000000,
+    "marketCapFormatted": "39.54 พันล้าน",
+    "epsGrowth5y": 0.16,
+    "changeOneDayPercent": -0.92,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "ดี",
+    "financialGrowthHealth": "มูลค่าตามจริง",
+    "financialProfitabilityHealth": "ดีมาก",
+    "analystRatings": "ซื้อ",
+    "flagCode": "US",
+    "flagName": "United States",
+    "market": "US",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-04T20:59:59.000Z",
+    "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
+    "fetchedAt": "2026-12-06T09:41:56.320061+07:00"
   },
   {
     "id": "8158",
@@ -297,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T09:31:10.101241+07:00"
+    "fetchedAt": "2026-12-06T09:41:56.320061+07:00"
   },
   {
     "id": "13067",
@@ -327,7 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T09:31:10.101241+07:00"
+    "fetchedAt": "2026-12-06T09:41:56.320061+07:00"
   },
   {
     "id": "7881",
@@ -357,7 +357,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T09:31:10.101241+07:00"
+    "fetchedAt": "2026-12-06T09:41:56.320061+07:00"
+  },
+  {
+    "id": "8193",
+    "symbol": "GE",
+    "name": "GE Aerospace",
+    "shortName": "GE Aerospace",
+    "link": "https://www.investing.com/equities/general-electric",
+    "price": 336.82,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "fairValue": 260.48,
+    "fairValueUpside": -22.67,
+    "peRatio": 38.49,
+    "evEbitda": 26.49,
+    "marketCap": 348050000000,
+    "marketCapFormatted": "348.05 พันล้าน",
+    "epsGrowth5y": -1.27,
+    "changeOneDayPercent": -0.8,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "มูลค่าตามจริง",
+    "financialGrowthHealth": "ดีมาก",
+    "financialProfitabilityHealth": "ดีเยี่ยม",
+    "analystRatings": "ซื้อ",
+    "flagCode": "US",
+    "flagName": "United States",
+    "market": "US",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-04T20:59:59.000Z",
+    "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
+    "fetchedAt": "2026-12-06T09:41:56.320061+07:00"
   },
   {
     "id": "20164",
@@ -387,7 +417,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T09:31:10.101241+07:00"
+    "fetchedAt": "2026-12-06T09:41:56.320061+07:00"
   },
   {
     "id": "20486",
@@ -417,7 +447,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T09:31:10.101241+07:00"
+    "fetchedAt": "2026-12-06T09:41:56.320061+07:00"
   },
   {
     "id": "13866",
@@ -447,7 +477,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T09:31:10.101241+07:00"
+    "fetchedAt": "2026-12-06T09:41:56.320061+07:00"
   },
   {
     "id": "255",
@@ -477,7 +507,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T09:31:10.101241+07:00"
+    "fetchedAt": "2026-12-06T09:41:56.320061+07:00"
   },
   {
     "id": "29723",
@@ -507,7 +537,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T09:31:10.101241+07:00"
+    "fetchedAt": "2026-12-06T09:41:56.320061+07:00"
   },
   {
     "id": "7976",
@@ -537,7 +567,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T09:31:10.101241+07:00"
+    "fetchedAt": "2026-12-06T09:41:56.320061+07:00"
   },
   {
     "id": "238",
@@ -567,7 +597,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T09:31:10.101241+07:00"
+    "fetchedAt": "2026-12-06T09:41:56.320061+07:00"
   },
   {
     "id": "6500",
@@ -597,7 +627,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T09:31:10.101241+07:00"
+    "fetchedAt": "2026-12-06T09:41:56.320061+07:00"
   },
   {
     "id": "276",
@@ -627,7 +657,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T09:31:10.101241+07:00"
+    "fetchedAt": "2026-12-06T09:41:56.320061+07:00"
   },
   {
     "id": "8016",
@@ -657,7 +687,67 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T09:31:10.101241+07:00"
+    "fetchedAt": "2026-12-06T09:41:56.320061+07:00"
+  },
+  {
+    "id": "7943",
+    "symbol": "PNW",
+    "name": "Pinnacle West Capital Corp",
+    "shortName": "Pinnacle West",
+    "link": "https://www.investing.com/equities/pinnacle-west",
+    "price": 105.32,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "fairValue": 86.29,
+    "fairValueUpside": -18.07,
+    "peRatio": 19.65,
+    "evEbitda": 13.33,
+    "marketCap": 12760000000,
+    "marketCapFormatted": "12.76 พันล้าน",
+    "epsGrowth5y": 0.02,
+    "changeOneDayPercent": 0.62,
+    "financialHealth": "มูลค่าตามจริง",
+    "financialCashFlowHealth": "มูลค่าตามจริง",
+    "financialGrowthHealth": "ดี",
+    "financialProfitabilityHealth": "มูลค่าตามจริง",
+    "analystRatings": "ซื้อ",
+    "flagCode": "US",
+    "flagName": "United States",
+    "market": "US",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-04T20:59:59.000Z",
+    "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
+    "fetchedAt": "2026-12-06T09:41:56.320061+07:00"
+  },
+  {
+    "id": "6407",
+    "symbol": "VRSN",
+    "name": "VeriSign Inc",
+    "shortName": "VeriSign",
+    "link": "https://www.investing.com/equities/verisign-inc",
+    "price": 337.42,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "fairValue": 277.44,
+    "fairValueUpside": -17.77,
+    "peRatio": 36.23,
+    "evEbitda": 24.92,
+    "marketCap": 30270000000,
+    "marketCapFormatted": "30.27 พันล้าน",
+    "epsGrowth5y": 0.1,
+    "changeOneDayPercent": 3.32,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "ดี",
+    "financialGrowthHealth": "ดี",
+    "financialProfitabilityHealth": "ดีเยี่ยม",
+    "analystRatings": "ซื้อ",
+    "flagCode": "US",
+    "flagName": "United States",
+    "market": "US",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-04T20:59:59.000Z",
+    "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
+    "fetchedAt": "2026-12-06T09:41:56.320061+07:00"
   },
   {
     "id": "8942",
@@ -687,37 +777,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T09:31:10.101241+07:00"
-  },
-  {
-    "id": "8147",
-    "symbol": "TMO",
-    "name": "Thermo Fisher Scientific Inc",
-    "shortName": "Thermo Fisher Scientific",
-    "link": "https://www.investing.com/equities/thermo-fisher-sc",
-    "price": 157.53,
-    "currency": "USD",
-    "currencySymbol": "$",
-    "fairValue": 130.55,
-    "fairValueUpside": -17.13,
-    "peRatio": 69.27,
-    "evEbitda": 21.1,
-    "marketCap": 261550000000,
-    "marketCapFormatted": "17.59 พันล้าน",
-    "epsGrowth5y": -0.15,
-    "changeOneDayPercent": 1.64,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "ดีมาก",
-    "financialGrowthHealth": "ดี",
-    "financialProfitabilityHealth": "ดีมาก",
-    "analystRatings": "ซื้อ",
-    "flagCode": "US",
-    "flagName": "United States",
-    "market": "US",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-04T20:59:59.000Z",
-    "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T09:31:10.101241+07:00"
+    "fetchedAt": "2026-12-06T09:41:56.320061+07:00"
   },
   {
     "id": "8279",
@@ -747,7 +807,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T09:31:10.101241+07:00"
+    "fetchedAt": "2026-12-06T09:41:56.320061+07:00"
+  },
+  {
+    "id": "8147",
+    "symbol": "TMO",
+    "name": "Thermo Fisher Scientific Inc",
+    "shortName": "Thermo Fisher Scientific",
+    "link": "https://www.investing.com/equities/thermo-fisher-sc",
+    "price": 157.53,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "fairValue": 130.55,
+    "fairValueUpside": -17.13,
+    "peRatio": 69.27,
+    "evEbitda": 21.1,
+    "marketCap": 261550000000,
+    "marketCapFormatted": "17.59 พันล้าน",
+    "epsGrowth5y": -0.15,
+    "changeOneDayPercent": 1.64,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "ดีมาก",
+    "financialGrowthHealth": "ดี",
+    "financialProfitabilityHealth": "ดีมาก",
+    "analystRatings": "ซื้อ",
+    "flagCode": "US",
+    "flagName": "United States",
+    "market": "US",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-04T20:59:59.000Z",
+    "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
+    "fetchedAt": "2026-12-06T09:41:56.320061+07:00"
   },
   {
     "id": "8122",
@@ -777,7 +867,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T09:31:10.101241+07:00"
+    "fetchedAt": "2026-12-06T09:41:56.320061+07:00"
   },
   {
     "id": "239",
@@ -807,96 +897,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T09:31:10.101241+07:00"
-  },
-  {
-    "id": "8136",
-    "symbol": "MAR",
-    "name": "Marriott International Inc",
-    "shortName": "Marriott International",
-    "link": "https://www.investing.com/equities/marriott-intl",
-    "price": 423.03,
-    "currency": "USD",
-    "currencySymbol": "$",
-    "fairValue": 353.73,
-    "fairValueUpside": -16.38,
-    "peRatio": 42.27,
-    "evEbitda": 25.43,
-    "marketCap": 108930000000,
-    "marketCapFormatted": "108.93 พันล้าน",
-    "epsGrowth5y": 1.11,
-    "changeOneDayPercent": -0.24,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "ดี",
-    "financialGrowthHealth": "ดีมาก",
-    "financialProfitabilityHealth": "ดีเยี่ยม",
-    "analystRatings": "ซื้อ",
-    "flagCode": "US",
-    "flagName": "United States",
-    "market": "US",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-04T20:59:59.000Z",
-    "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T09:31:10.101241+07:00"
-  },
-  {
-    "id": "20488",
-    "symbol": "ESS",
-    "name": "Essex Property Trust Inc",
-    "shortName": "Essex Property",
-    "link": "https://www.investing.com/equities/essex-property-trust-inc",
-    "price": 276.45,
-    "currency": "USD",
-    "currencySymbol": "$",
-    "fairValue": 231.54,
-    "fairValueUpside": -16.24,
-    "peRatio": 51.28,
-    "evEbitda": 18.79,
-    "marketCap": 18390000000,
-    "marketCapFormatted": "18.39 พันล้าน",
-    "epsGrowth5y": 0.07,
-    "changeOneDayPercent": 0.88,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "ดีมาก",
-    "financialGrowthHealth": "ดี",
-    "financialProfitabilityHealth": "ดีมาก",
-    "analystRatings": "ถือหุ้นไว้",
-    "flagCode": "US",
-    "flagName": "United States",
-    "market": "US",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-04T20:59:59.000Z",
-    "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T09:31:10.101241+07:00"
-  },
-  {
-    "id": "39166",
-    "symbol": "EXR",
-    "name": "Extra Space Storage Inc",
-    "shortName": "Extra Space Storage",
-    "link": "https://www.investing.com/equities/extra-space-storage",
-    "price": 161.63,
-    "currency": "USD",
-    "currencySymbol": "$",
-    "fairValue": 135.62,
-    "fairValueUpside": -16.09,
-    "peRatio": 32.73,
-    "evEbitda": 20.48,
-    "marketCap": 35250000000,
-    "marketCapFormatted": "35.25 พันล้าน",
-    "epsGrowth5y": 0.04,
-    "changeOneDayPercent": 0.62,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "ดีมาก",
-    "financialGrowthHealth": "ดี",
-    "financialProfitabilityHealth": "ดีมาก",
-    "analystRatings": "ซื้อ",
-    "flagCode": "US",
-    "flagName": "United States",
-    "market": "US",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-04T20:59:59.000Z",
-    "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-06T09:31:10.101241+07:00"
+    "fetchedAt": "2026-12-06T09:41:56.320061+07:00"
   }
 ]
