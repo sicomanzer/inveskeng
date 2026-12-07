@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-07T13:18:09.795158+07:00"
+    "fetchedAt": "2026-12-07T13:28:00.297959+07:00"
   },
   {
     "id": "41268",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-07T13:18:09.795158+07:00"
+    "fetchedAt": "2026-12-07T13:28:00.297959+07:00"
   },
   {
     "id": "261",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-07T13:18:09.795158+07:00"
+    "fetchedAt": "2026-12-07T13:28:00.297959+07:00"
   },
   {
     "id": "1114321",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-07T13:18:09.795158+07:00"
+    "fetchedAt": "2026-12-07T13:28:00.297959+07:00"
   },
   {
     "id": "1169889",
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-07T13:18:09.795158+07:00"
+    "fetchedAt": "2026-12-07T13:28:00.297959+07:00"
   },
   {
     "id": "13994",
@@ -177,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-07T13:18:09.795158+07:00"
+    "fetchedAt": "2026-12-07T13:28:00.297959+07:00"
   },
   {
     "id": "13852",
@@ -207,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-07T13:18:09.795158+07:00"
+    "fetchedAt": "2026-12-07T13:28:00.297959+07:00"
   },
   {
     "id": "13848",
@@ -237,7 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-07T13:18:09.795158+07:00"
+    "fetchedAt": "2026-12-07T13:28:00.297959+07:00"
   },
   {
     "id": "7997",
@@ -267,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-07T13:18:09.795158+07:00"
+    "fetchedAt": "2026-12-07T13:28:00.297959+07:00"
   },
   {
     "id": "20299",
@@ -297,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-07T13:18:09.795158+07:00"
+    "fetchedAt": "2026-12-07T13:28:00.297959+07:00"
   },
   {
     "id": "8158",
@@ -327,7 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-07T13:18:09.795158+07:00"
+    "fetchedAt": "2026-12-07T13:28:00.297959+07:00"
   },
   {
     "id": "13067",
@@ -357,7 +357,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-07T13:18:09.795158+07:00"
+    "fetchedAt": "2026-12-07T13:28:00.297959+07:00"
   },
   {
     "id": "7881",
@@ -387,7 +387,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-07T13:18:09.795158+07:00"
+    "fetchedAt": "2026-12-07T13:28:00.297959+07:00"
+  },
+  {
+    "id": "8193",
+    "symbol": "GE",
+    "name": "GE Aerospace",
+    "shortName": "GE Aerospace",
+    "link": "https://www.investing.com/equities/general-electric",
+    "price": 336.82,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "fairValue": 260.51,
+    "fairValueUpside": -22.66,
+    "peRatio": 38.49,
+    "evEbitda": 27.63,
+    "marketCap": 348050000000,
+    "marketCapFormatted": "348.05 พันล้าน",
+    "epsGrowth5y": -1.27,
+    "changeOneDayPercent": -0.8,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "มูลค่าตามจริง",
+    "financialGrowthHealth": "ดีมาก",
+    "financialProfitabilityHealth": "ดีเยี่ยม",
+    "analystRatings": "ซื้อ",
+    "flagCode": "US",
+    "flagName": "United States",
+    "market": "US",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-04T20:59:59.000Z",
+    "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
+    "fetchedAt": "2026-12-07T13:28:00.297959+07:00"
   },
   {
     "id": "20164",
@@ -417,37 +447,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-07T13:18:09.795158+07:00"
-  },
-  {
-    "id": "6365",
-    "symbol": "GILD",
-    "name": "Gilead Sciences Inc",
-    "shortName": "Gilead",
-    "link": "https://www.investing.com/equities/gilead-sciences-inc",
-    "price": 174.92,
-    "currency": "USD",
-    "currencySymbol": "$",
-    "fairValue": 137.5,
-    "fairValueUpside": -21.39,
-    "peRatio": -55.95,
-    "evEbitda": 16.04,
-    "marketCap": 216960000000,
-    "marketCapFormatted": "216.96 พันล้าน",
-    "epsGrowth5y": 7.8,
-    "changeOneDayPercent": 1.82,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "ดีมาก",
-    "financialGrowthHealth": "ดี",
-    "financialProfitabilityHealth": "ดีเยี่ยม",
-    "analystRatings": "ซื้อ",
-    "flagCode": "US",
-    "flagName": "United States",
-    "market": "US",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-04T20:59:59.000Z",
-    "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-07T13:18:09.795158+07:00"
+    "fetchedAt": "2026-12-07T13:28:00.297959+07:00"
   },
   {
     "id": "20486",
@@ -477,37 +477,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-07T13:18:09.795158+07:00"
-  },
-  {
-    "id": "13866",
-    "symbol": "VTR",
-    "name": "Ventas Inc",
-    "shortName": "Ventas",
-    "link": "https://www.investing.com/equities/ventas-inc",
-    "price": 90.74,
-    "currency": "USD",
-    "currencySymbol": "$",
-    "fairValue": 71.58,
-    "fairValueUpside": -21.12,
-    "peRatio": 174.6,
-    "evEbitda": 24.41,
-    "marketCap": 48300000000,
-    "marketCapFormatted": "48.3 พันล้าน",
-    "epsGrowth5y": -0.19,
-    "changeOneDayPercent": 2.08,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "ดี",
-    "financialGrowthHealth": "ดีมาก",
-    "financialProfitabilityHealth": "มูลค่าตามจริง",
-    "analystRatings": "ซื้อ",
-    "flagCode": "US",
-    "flagName": "United States",
-    "market": "US",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-04T20:59:59.000Z",
-    "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-07T13:18:09.795158+07:00"
+    "fetchedAt": "2026-12-07T13:28:00.297959+07:00"
   },
   {
     "id": "255",
@@ -537,7 +507,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-07T13:18:09.795158+07:00"
+    "fetchedAt": "2026-12-07T13:28:00.297959+07:00"
   },
   {
     "id": "6408",
@@ -567,67 +537,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-07T13:18:09.795158+07:00"
+    "fetchedAt": "2026-12-07T13:28:00.297959+07:00"
   },
   {
-    "id": "29723",
-    "symbol": "WAB",
-    "name": "Westinghouse Air Brake Technologies Corp",
-    "shortName": "Westinghouse Air Brake",
-    "link": "https://www.investing.com/equities/westinghouse-air-brake-tech",
-    "price": 298.66,
+    "id": "238",
+    "symbol": "BA",
+    "name": "Boeing Co",
+    "shortName": "Boeing",
+    "link": "https://www.investing.com/equities/boeing-co",
+    "price": 169.49,
     "currency": "USD",
     "currencySymbol": "$",
-    "fairValue": 240.5,
-    "fairValueUpside": -19.47,
-    "peRatio": 37.21,
-    "evEbitda": 20.41,
-    "marketCap": 50120000000,
-    "marketCapFormatted": "50.12 พันล้าน",
-    "epsGrowth5y": 0.27,
-    "changeOneDayPercent": -1.09,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "ดี",
+    "fairValue": 138.34,
+    "fairValueUpside": -18.38,
+    "peRatio": 18.29,
+    "evEbitda": 80.58,
+    "marketCap": 134310000000,
+    "marketCapFormatted": "134.31 พันล้าน",
+    "epsGrowth5y": -0.12,
+    "changeOneDayPercent": -2.35,
+    "financialHealth": "มูลค่าตามจริง",
+    "financialCashFlowHealth": "แย่",
     "financialGrowthHealth": "ดีมาก",
-    "financialProfitabilityHealth": "ดีมาก",
-    "analystRatings": "ซื้อ",
+    "financialProfitabilityHealth": "มูลค่าตามจริง",
+    "analystRatings": "ซื้อทันที",
     "flagCode": "US",
     "flagName": "United States",
     "market": "US",
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-07T13:18:09.795158+07:00"
-  },
-  {
-    "id": "7976",
-    "symbol": "PH",
-    "name": "Parker-Hannifin Corporation",
-    "shortName": "Parker-Hannifin",
-    "link": "https://www.investing.com/equities/parkerhannifin",
-    "price": 951.1,
-    "currency": "USD",
-    "currencySymbol": "$",
-    "fairValue": 771.71,
-    "fairValueUpside": -18.86,
-    "peRatio": 32.47,
-    "evEbitda": 22.94,
-    "marketCap": 119930000000,
-    "marketCapFormatted": "119.93 พันล้าน",
-    "epsGrowth5y": 0.23,
-    "changeOneDayPercent": -0.99,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "ดี",
-    "financialGrowthHealth": "ดีมาก",
-    "financialProfitabilityHealth": "ดีเยี่ยม",
-    "analystRatings": "ซื้อ",
-    "flagCode": "US",
-    "flagName": "United States",
-    "market": "US",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-04T20:59:59.000Z",
-    "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-07T13:18:09.795158+07:00"
+    "fetchedAt": "2026-12-07T13:28:00.297959+07:00"
   },
   {
     "id": "276",
@@ -657,7 +597,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-07T13:18:09.795158+07:00"
+    "fetchedAt": "2026-12-07T13:28:00.297959+07:00"
   },
   {
     "id": "6500",
@@ -687,7 +627,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-07T13:18:09.795158+07:00"
+    "fetchedAt": "2026-12-07T13:28:00.297959+07:00"
   },
   {
     "id": "8016",
@@ -717,7 +657,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-07T13:18:09.795158+07:00"
+    "fetchedAt": "2026-12-07T13:28:00.297959+07:00"
   },
   {
     "id": "7943",
@@ -747,7 +687,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-07T13:18:09.795158+07:00"
+    "fetchedAt": "2026-12-07T13:28:00.297959+07:00"
   },
   {
     "id": "8942",
@@ -777,7 +717,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-07T13:18:09.795158+07:00"
+    "fetchedAt": "2026-12-07T13:28:00.297959+07:00"
   },
   {
     "id": "8122",
@@ -807,37 +747,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-07T13:18:09.795158+07:00"
-  },
-  {
-    "id": "239",
-    "symbol": "GM",
-    "name": "General Motors Company",
-    "shortName": "General Motors",
-    "link": "https://www.investing.com/equities/gen-motors",
-    "price": 84.39,
-    "currency": "USD",
-    "currencySymbol": "$",
-    "fairValue": 70.22,
-    "fairValueUpside": -16.8,
-    "peRatio": 19.84,
-    "evEbitda": 9.11,
-    "marketCap": 71190000000,
-    "marketCapFormatted": "71.19 พันล้าน",
-    "epsGrowth5y": -0.08,
-    "changeOneDayPercent": 3.44,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "มูลค่าตามจริง",
-    "financialGrowthHealth": "มูลค่าตามจริง",
-    "financialProfitabilityHealth": "มูลค่าตามจริง",
-    "analystRatings": "ซื้อ",
-    "flagCode": "US",
-    "flagName": "United States",
-    "market": "US",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-04T20:59:59.000Z",
-    "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-07T13:18:09.795158+07:00"
+    "fetchedAt": "2026-12-07T13:28:00.297959+07:00"
   },
   {
     "id": "6407",
@@ -867,7 +777,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-07T13:18:09.795158+07:00"
+    "fetchedAt": "2026-12-07T13:28:00.297959+07:00"
   },
   {
     "id": "8104",
@@ -897,6 +807,96 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
-    "fetchedAt": "2026-12-07T13:18:09.795158+07:00"
+    "fetchedAt": "2026-12-07T13:28:00.297959+07:00"
+  },
+  {
+    "id": "20488",
+    "symbol": "ESS",
+    "name": "Essex Property Trust Inc",
+    "shortName": "Essex Property",
+    "link": "https://www.investing.com/equities/essex-property-trust-inc",
+    "price": 276.45,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "fairValue": 231.54,
+    "fairValueUpside": -16.24,
+    "peRatio": 51.28,
+    "evEbitda": 18.57,
+    "marketCap": 18390000000,
+    "marketCapFormatted": "18.39 พันล้าน",
+    "epsGrowth5y": 0.07,
+    "changeOneDayPercent": 0.88,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "ดีมาก",
+    "financialGrowthHealth": "ดี",
+    "financialProfitabilityHealth": "ดีมาก",
+    "analystRatings": "ถือหุ้นไว้",
+    "flagCode": "US",
+    "flagName": "United States",
+    "market": "US",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-04T20:59:59.000Z",
+    "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
+    "fetchedAt": "2026-12-07T13:28:00.297959+07:00"
+  },
+  {
+    "id": "8147",
+    "symbol": "TMO",
+    "name": "Thermo Fisher Scientific Inc",
+    "shortName": "Thermo Fisher Scientific",
+    "link": "https://www.investing.com/equities/thermo-fisher-sc",
+    "price": 705.92,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "fairValue": 591.65,
+    "fairValueUpside": -16.19,
+    "peRatio": 37.04,
+    "evEbitda": 24.48,
+    "marketCap": 261550000000,
+    "marketCapFormatted": "261.55 พันล้าน",
+    "epsGrowth5y": -0.01,
+    "changeOneDayPercent": 1.64,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "ดี",
+    "financialGrowthHealth": "ดี",
+    "financialProfitabilityHealth": "ดีเยี่ยม",
+    "analystRatings": "ซื้อทันที",
+    "flagCode": "US",
+    "flagName": "United States",
+    "market": "US",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-04T20:59:59.000Z",
+    "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
+    "fetchedAt": "2026-12-07T13:28:00.297959+07:00"
+  },
+  {
+    "id": "8339",
+    "symbol": "ECL",
+    "name": "Ecolab Inc",
+    "shortName": "Ecolab",
+    "link": "https://www.investing.com/equities/ecolab-inc",
+    "price": 313.33,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "fairValue": 262.9,
+    "fairValueUpside": -16.1,
+    "peRatio": 42.7,
+    "evEbitda": 23.61,
+    "marketCap": 87880000000,
+    "marketCapFormatted": "87.88 พันล้าน",
+    "epsGrowth5y": 0.18,
+    "changeOneDayPercent": 0.33,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "ดี",
+    "financialGrowthHealth": "ดี",
+    "financialProfitabilityHealth": "ดีเยี่ยม",
+    "analystRatings": "ซื้อทันที",
+    "flagCode": "US",
+    "flagName": "United States",
+    "market": "US",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-04T20:59:59.000Z",
+    "sourceUpdatedTime": "2026-12-04T20:59:59.000Z",
+    "fetchedAt": "2026-12-07T13:28:00.297959+07:00"
   }
 ]
