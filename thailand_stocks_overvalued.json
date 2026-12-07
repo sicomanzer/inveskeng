@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-07T13:42:15.058470+07:00"
+    "fetchedAt": "2026-12-07T16:59:19.572747+07:00"
   },
   {
     "id": "102451",
@@ -42,8 +42,8 @@
     "fairValueUpside": -24.01999980211258,
     "peRatio": 27.75,
     "evEbitda": 15.488298416137695,
-    "marketCap": 65630000000,
-    "marketCapFormatted": "65.63B",
+    "marketCap": 52960000000,
+    "marketCapFormatted": "52.96B",
     "epsGrowth5y": 0.5412642359733582,
     "changeOneDayPercent": 0.32,
     "financialHealth": "FAIR",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-07T13:42:15.058470+07:00"
+    "fetchedAt": "2026-12-07T16:59:19.572747+07:00"
   },
   {
     "id": "1165537",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-07T13:42:15.058470+07:00"
+    "fetchedAt": "2026-12-07T16:59:19.572747+07:00"
   },
   {
     "id": "1130942",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-07T13:42:15.058470+07:00"
+    "fetchedAt": "2026-12-07T16:59:19.572747+07:00"
   },
   {
     "id": "102683",
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-07T13:42:15.058470+07:00"
+    "fetchedAt": "2026-12-07T16:59:19.572747+07:00"
   },
   {
     "id": "986147",
@@ -177,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-07T13:42:15.058470+07:00"
+    "fetchedAt": "2026-12-07T16:59:19.572747+07:00"
   },
   {
     "id": "102567",
@@ -190,10 +190,10 @@
     "currencySymbol": "฿",
     "fairValue": 88.25430297851562,
     "fairValueUpside": -17.52000004053116,
-    "peRatio": 10.84000015258789,
+    "peRatio": 10.800000190734863,
     "evEbitda": null,
-    "marketCap": 92080000000,
-    "marketCapFormatted": "92.08B",
+    "marketCap": 91650000000,
+    "marketCapFormatted": "91.65B",
     "epsGrowth5y": 0.11424321681261063,
     "changeOneDayPercent": -0.93,
     "financialHealth": "GOOD",
@@ -207,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-07T13:42:15.058470+07:00"
+    "fetchedAt": "2026-12-07T16:59:19.572747+07:00"
   },
   {
     "id": "102561",
@@ -218,7 +218,7 @@
     "price": 57.0,
     "currency": "THB",
     "currencySymbol": "฿",
-    "fairValue": 47.783199310302734,
+    "fairValue": 47.784000396728516,
     "fairValueUpside": -16.169999539852142,
     "peRatio": 60.2599983215332,
     "evEbitda": 33.661861419677734,
@@ -237,7 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-07T13:42:15.058470+07:00"
+    "fetchedAt": "2026-12-07T16:59:19.572747+07:00"
   },
   {
     "id": "102714",
@@ -267,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-07T13:42:15.058470+07:00"
+    "fetchedAt": "2026-12-07T16:59:19.572747+07:00"
   },
   {
     "id": "102560",
@@ -297,7 +297,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-07T13:42:15.058470+07:00"
+    "fetchedAt": "2026-12-07T16:59:19.572747+07:00"
+  },
+  {
+    "id": "986220",
+    "symbol": "TU",
+    "name": "Thai Union Group PCL",
+    "shortName": "Thai Union",
+    "link": "https://www.investing.com/equities/thai-union-group-pcl",
+    "price": 14.1,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 12.316499710083008,
+    "fairValueUpside": -12.649999558925629,
+    "peRatio": 11.479999542236328,
+    "evEbitda": 10.998453140258789,
+    "marketCap": 62570000000,
+    "marketCapFormatted": "62.57B",
+    "epsGrowth5y": -0.025386979803442955,
+    "changeOneDayPercent": 2.55,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "FAIR",
+    "financialGrowthHealth": "FAIR",
+    "financialProfitabilityHealth": "GOOD",
+    "analystRatings": "-",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-04T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
+    "fetchedAt": "2026-12-07T16:59:19.572747+07:00"
   },
   {
     "id": "102869",
@@ -327,7 +357,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-07T13:42:15.058470+07:00"
+    "fetchedAt": "2026-12-07T16:59:19.572747+07:00"
   },
   {
     "id": "1008691",
@@ -338,8 +368,8 @@
     "price": 6.42,
     "currency": "THB",
     "currencySymbol": "฿",
-    "fairValue": 5.674200057983398,
-    "fairValueUpside": -11.620000004768372,
+    "fairValue": 5.674499988555908,
+    "fairValueUpside": -11.60999983549118,
     "peRatio": 17.299999237060547,
     "evEbitda": 14.354969024658203,
     "marketCap": 24560000000,
@@ -357,6 +387,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-04T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-04T10:49:59.000Z",
-    "fetchedAt": "2026-12-07T13:42:15.058470+07:00"
+    "fetchedAt": "2026-12-07T16:59:19.572747+07:00"
   }
 ]
