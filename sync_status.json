@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-12-08T18:11:23.956589+07:00",
+  "lastSync": "2026-12-08T18:22:10.475453+07:00",
   "dataFreshness": {
     "SET_undervalued": "2026-12-08T09:36:14.000Z",
     "SET_overvalued": "2026-12-08T09:36:14.000Z",
@@ -7,15 +7,15 @@
     "US_overvalued": "2026-12-04T20:59:59.000Z"
   },
   "results": {
-    "SET_undervalued": 30,
-    "SET_overvalued": 14,
+    "SET_undervalued": null,
+    "SET_overvalued": 13,
     "US_undervalued": null,
     "US_overvalued": null
   },
   "lastRun": {
     "results": {
-      "SET_undervalued": 30,
-      "SET_overvalued": 14,
+      "SET_undervalued": null,
+      "SET_overvalued": 13,
       "US_undervalued": null,
       "US_overvalued": null
     },
