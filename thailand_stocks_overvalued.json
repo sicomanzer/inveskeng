@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-08T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-08T10:49:59.000Z",
-    "fetchedAt": "2026-12-08T20:36:46.459353+07:00"
+    "fetchedAt": "2026-12-08T20:48:04.161209+07:00"
   },
   {
     "id": "1165537",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-08T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-08T10:49:59.000Z",
-    "fetchedAt": "2026-12-08T20:36:46.459353+07:00"
+    "fetchedAt": "2026-12-08T20:48:04.161209+07:00"
   },
   {
     "id": "102451",
@@ -87,7 +87,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-08T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-08T10:49:59.000Z",
-    "fetchedAt": "2026-12-08T20:36:46.459353+07:00"
+    "fetchedAt": "2026-12-08T20:48:04.161209+07:00"
+  },
+  {
+    "id": "102683",
+    "symbol": "RATCH",
+    "name": "RATCH Group Public Company Limited",
+    "shortName": "Ratch Group",
+    "link": "https://www.investing.com/equities/ratchaburi",
+    "price": 36.0,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 28.941699981689453,
+    "fairValueUpside": -19.609999656677246,
+    "peRatio": 13.90999984741211,
+    "evEbitda": 32.486839294433594,
+    "marketCap": 78300000000,
+    "marketCapFormatted": "78.30B",
+    "epsGrowth5y": -0.0839277133345604,
+    "changeOneDayPercent": -0.83,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "GOOD",
+    "financialGrowthHealth": "FAIR",
+    "financialProfitabilityHealth": "FAIR",
+    "analystRatings": "BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-08T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-08T10:49:59.000Z",
+    "fetchedAt": "2026-12-08T20:48:04.161209+07:00"
   },
   {
     "id": "986147",
@@ -117,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-08T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-08T10:49:59.000Z",
-    "fetchedAt": "2026-12-08T20:36:46.459353+07:00"
+    "fetchedAt": "2026-12-08T20:48:04.161209+07:00"
   },
   {
     "id": "102567",
@@ -132,8 +162,8 @@
     "fairValueUpside": -17.900000512599945,
     "peRatio": 10.800000190734863,
     "evEbitda": null,
-    "marketCap": 91610000000,
-    "marketCapFormatted": "91.61B",
+    "marketCap": 91640000000,
+    "marketCapFormatted": "91.64B",
     "epsGrowth5y": 0.11424321681261063,
     "changeOneDayPercent": 0.47,
     "financialHealth": "GOOD",
@@ -147,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-08T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-08T10:49:59.000Z",
-    "fetchedAt": "2026-12-08T20:36:46.459353+07:00"
+    "fetchedAt": "2026-12-08T20:48:04.161209+07:00"
   },
   {
     "id": "1130942",
@@ -177,37 +207,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-08T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-08T10:49:59.000Z",
-    "fetchedAt": "2026-12-08T20:36:46.459353+07:00"
+    "fetchedAt": "2026-12-08T20:48:04.161209+07:00"
   },
   {
-    "id": "102714",
-    "symbol": "SIRI",
-    "name": "Sansiri PCL",
-    "shortName": "Sansiri",
-    "link": "https://www.investing.com/equities/sansiri",
-    "price": 1.43,
+    "id": "102561",
+    "symbol": "KCE",
+    "name": "KCE Electronics PCL",
+    "shortName": "KCE Electronics",
+    "link": "https://www.investing.com/equities/kce-elec",
+    "price": 56.5,
     "currency": "THB",
     "currencySymbol": "฿",
-    "fairValue": 1.2038999795913696,
-    "fairValueUpside": -15.809999406337738,
-    "peRatio": 5.789999961853027,
-    "evEbitda": 19.11345863342285,
-    "marketCap": 25140000000,
-    "marketCapFormatted": "25.14B",
-    "epsGrowth5y": 0.3030032515525818,
-    "changeOneDayPercent": 1.42,
+    "fairValue": 47.79119873046875,
+    "fairValueUpside": -15.410000085830688,
+    "peRatio": 59.72999954223633,
+    "evEbitda": 33.661861419677734,
+    "marketCap": 66790000000,
+    "marketCapFormatted": "66.79B",
+    "epsGrowth5y": -0.009749066084623337,
+    "changeOneDayPercent": -0.88,
     "financialHealth": "GOOD",
-    "financialCashFlowHealth": "FAIR",
+    "financialCashFlowHealth": "GREAT",
     "financialGrowthHealth": "FAIR",
     "financialProfitabilityHealth": "GOOD",
-    "analystRatings": "STRONG_BUY",
+    "analystRatings": "BUY",
     "flagCode": "TH",
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-08T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-08T10:49:59.000Z",
-    "fetchedAt": "2026-12-08T20:36:46.459353+07:00"
+    "fetchedAt": "2026-12-08T20:48:04.161209+07:00"
   },
   {
     "id": "102560",
@@ -237,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-08T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-08T10:49:59.000Z",
-    "fetchedAt": "2026-12-08T20:36:46.459353+07:00"
+    "fetchedAt": "2026-12-08T20:48:04.161209+07:00"
   },
   {
     "id": "986220",
@@ -267,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-08T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-08T10:49:59.000Z",
-    "fetchedAt": "2026-12-08T20:36:46.459353+07:00"
+    "fetchedAt": "2026-12-08T20:48:04.161209+07:00"
   },
   {
     "id": "102869",
@@ -297,7 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-08T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-08T10:49:59.000Z",
-    "fetchedAt": "2026-12-08T20:36:46.459353+07:00"
+    "fetchedAt": "2026-12-08T20:48:04.161209+07:00"
   },
   {
     "id": "1008691",
@@ -327,7 +357,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-08T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-08T10:49:59.000Z",
-    "fetchedAt": "2026-12-08T20:36:46.459353+07:00"
+    "fetchedAt": "2026-12-08T20:48:04.161209+07:00"
   },
   {
     "id": "102751",
@@ -357,6 +387,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-08T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-08T10:49:59.000Z",
-    "fetchedAt": "2026-12-08T20:36:46.459353+07:00"
+    "fetchedAt": "2026-12-08T20:48:04.161209+07:00"
   }
 ]
