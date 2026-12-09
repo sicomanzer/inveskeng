@@ -9,7 +9,7 @@
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 4.9492998123168945,
-    "fairValueUpside": -29.089999198913574,
+    "fairValueUpside": -28.88999879360199,
     "peRatio": 22.0,
     "evEbitda": 6.603247165679932,
     "marketCap": 11090000000,
@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-09T09:35:42.000Z",
     "sourceUpdatedTime": "2026-12-09T09:35:42.000Z",
-    "fetchedAt": "2026-12-09T17:01:23.425334+07:00"
+    "fetchedAt": "2026-12-09T17:12:13.309018+07:00"
   },
   {
     "id": "1165537",
@@ -57,67 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-09T09:35:42.000Z",
     "sourceUpdatedTime": "2026-12-09T09:35:42.000Z",
-    "fetchedAt": "2026-12-09T17:01:23.425334+07:00"
-  },
-  {
-    "id": "102683",
-    "symbol": "RATCH",
-    "name": "RATCH Group Public Company Limited",
-    "shortName": "Ratch Group",
-    "link": "https://www.investing.com/equities/ratchaburi",
-    "price": 35.9,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 28.942800521850586,
-    "fairValueUpside": -19.380000233650208,
-    "peRatio": 13.869999885559082,
-    "evEbitda": 32.486839294433594,
-    "marketCap": 77860000000,
-    "marketCapFormatted": "77.86B",
-    "epsGrowth5y": -0.0839277133345604,
-    "changeOneDayPercent": -0.28,
-    "financialHealth": "GOOD",
-    "financialCashFlowHealth": "GOOD",
-    "financialGrowthHealth": "FAIR",
-    "financialProfitabilityHealth": "FAIR",
-    "analystRatings": "BUY",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-09T09:35:42.000Z",
-    "sourceUpdatedTime": "2026-12-09T09:35:42.000Z",
-    "fetchedAt": "2026-12-09T17:01:23.425334+07:00"
-  },
-  {
-    "id": "986147",
-    "symbol": "BEM",
-    "name": "Bangkok Expressway and Metro PCL",
-    "shortName": "BEM",
-    "link": "https://www.investing.com/equities/bangkok-expressway-and-metro",
-    "price": 6.76,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 5.475800037384033,
-    "fairValueUpside": -19.23999935388565,
-    "peRatio": 26.670000076293945,
-    "evEbitda": 22.148935317993164,
-    "marketCap": 101550000000,
-    "marketCapFormatted": "101.55B",
-    "epsGrowth5y": 0.2806616425514221,
-    "changeOneDayPercent": -0.29,
-    "financialHealth": "FAIR",
-    "financialCashFlowHealth": "FAIR",
-    "financialGrowthHealth": "FAIR",
-    "financialProfitabilityHealth": "GREAT",
-    "analystRatings": "STRONG_BUY",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-09T09:35:42.000Z",
-    "sourceUpdatedTime": "2026-12-09T09:35:42.000Z",
-    "fetchedAt": "2026-12-09T17:01:23.425334+07:00"
+    "fetchedAt": "2026-12-09T17:12:13.309018+07:00"
   },
   {
     "id": "102451",
@@ -129,7 +69,7 @@
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 4.944399833679199,
-    "fairValueUpside": -19.210000336170197,
+    "fairValueUpside": -19.47000026702881,
     "peRatio": 27.040000915527344,
     "evEbitda": 15.488298416137695,
     "marketCap": 64160000000,
@@ -147,7 +87,67 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-09T09:35:42.000Z",
     "sourceUpdatedTime": "2026-12-09T09:35:42.000Z",
-    "fetchedAt": "2026-12-09T17:01:23.425334+07:00"
+    "fetchedAt": "2026-12-09T17:12:13.309018+07:00"
+  },
+  {
+    "id": "102683",
+    "symbol": "RATCH",
+    "name": "RATCH Group Public Company Limited",
+    "shortName": "Ratch Group",
+    "link": "https://www.investing.com/equities/ratchaburi",
+    "price": 35.9,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 28.942800521850586,
+    "fairValueUpside": -19.380000233650208,
+    "peRatio": 13.869999885559082,
+    "evEbitda": 32.486839294433594,
+    "marketCap": 78080000000,
+    "marketCapFormatted": "78.08B",
+    "epsGrowth5y": -0.0839277133345604,
+    "changeOneDayPercent": -0.28,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "GOOD",
+    "financialGrowthHealth": "FAIR",
+    "financialProfitabilityHealth": "FAIR",
+    "analystRatings": "BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-09T09:35:42.000Z",
+    "sourceUpdatedTime": "2026-12-09T09:35:42.000Z",
+    "fetchedAt": "2026-12-09T17:12:13.309018+07:00"
+  },
+  {
+    "id": "986147",
+    "symbol": "BEM",
+    "name": "Bangkok Expressway and Metro PCL",
+    "shortName": "BEM",
+    "link": "https://www.investing.com/equities/bangkok-expressway-and-metro",
+    "price": 6.76,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 5.475800037384033,
+    "fairValueUpside": -18.99999976158142,
+    "peRatio": 26.670000076293945,
+    "evEbitda": 22.148935317993164,
+    "marketCap": 101250000000,
+    "marketCapFormatted": "101.25B",
+    "epsGrowth5y": 0.2806616425514221,
+    "changeOneDayPercent": -0.29,
+    "financialHealth": "FAIR",
+    "financialCashFlowHealth": "FAIR",
+    "financialGrowthHealth": "FAIR",
+    "financialProfitabilityHealth": "GREAT",
+    "analystRatings": "STRONG_BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-09T09:35:42.000Z",
+    "sourceUpdatedTime": "2026-12-09T09:35:42.000Z",
+    "fetchedAt": "2026-12-09T17:12:13.309018+07:00"
   },
   {
     "id": "1130942",
@@ -177,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-09T09:35:42.000Z",
     "sourceUpdatedTime": "2026-12-09T09:35:42.000Z",
-    "fetchedAt": "2026-12-09T17:01:23.425334+07:00"
+    "fetchedAt": "2026-12-09T17:12:13.309018+07:00"
   },
   {
     "id": "102567",
@@ -188,8 +188,8 @@
     "price": 106.0,
     "currency": "THB",
     "currencySymbol": "฿",
-    "fairValue": 88.25430297851562,
-    "fairValueUpside": -16.740000247955322,
+    "fairValue": 88.01969909667969,
+    "fairValueUpside": -16.95999950170517,
     "peRatio": 10.699999809265137,
     "evEbitda": null,
     "marketCap": 91220000000,
@@ -207,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-09T09:35:42.000Z",
     "sourceUpdatedTime": "2026-12-09T09:35:42.000Z",
-    "fetchedAt": "2026-12-09T17:01:23.425334+07:00"
+    "fetchedAt": "2026-12-09T17:12:13.309018+07:00"
   },
   {
     "id": "102714",
@@ -237,7 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-09T09:35:42.000Z",
     "sourceUpdatedTime": "2026-12-09T09:35:42.000Z",
-    "fetchedAt": "2026-12-09T17:01:23.425334+07:00"
+    "fetchedAt": "2026-12-09T17:12:13.309018+07:00"
   },
   {
     "id": "102561",
@@ -267,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-09T09:35:42.000Z",
     "sourceUpdatedTime": "2026-12-09T09:35:42.000Z",
-    "fetchedAt": "2026-12-09T17:01:23.425334+07:00"
+    "fetchedAt": "2026-12-09T17:12:13.309018+07:00"
   },
   {
     "id": "986220",
@@ -279,11 +279,11 @@
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 12.295999526977539,
-    "fairValueUpside": -14.309999346733093,
+    "fairValueUpside": -14.60999995470047,
     "peRatio": 11.640000343322754,
     "evEbitda": 10.998453140258789,
-    "marketCap": 66800000000,
-    "marketCapFormatted": "66.80B",
+    "marketCap": 67030000000,
+    "marketCapFormatted": "67.03B",
     "epsGrowth5y": -0.025386979803442955,
     "changeOneDayPercent": 1.77,
     "financialHealth": "GOOD",
@@ -297,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-09T09:35:42.000Z",
     "sourceUpdatedTime": "2026-12-09T09:35:42.000Z",
-    "fetchedAt": "2026-12-09T17:01:23.425334+07:00"
+    "fetchedAt": "2026-12-09T17:12:13.309018+07:00"
   },
   {
     "id": "102560",
@@ -312,8 +312,8 @@
     "fairValueUpside": -14.129999279975891,
     "peRatio": 11.609999656677246,
     "evEbitda": null,
-    "marketCap": 590110000000,
-    "marketCapFormatted": "590.11B",
+    "marketCap": 592460000000,
+    "marketCapFormatted": "592.46B",
     "epsGrowth5y": 0.0825149193406105,
     "changeOneDayPercent": -0.79,
     "financialHealth": "GOOD",
@@ -327,7 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-09T09:35:42.000Z",
     "sourceUpdatedTime": "2026-12-09T09:35:42.000Z",
-    "fetchedAt": "2026-12-09T17:01:23.425334+07:00"
+    "fetchedAt": "2026-12-09T17:12:13.309018+07:00"
   },
   {
     "id": "1008691",
@@ -339,11 +339,11 @@
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 5.67609977722168,
-    "fairValueUpside": -11.860000342130661,
+    "fairValueUpside": -12.129999697208405,
     "peRatio": 17.299999237060547,
     "evEbitda": 14.354969024658203,
-    "marketCap": 24560000000,
-    "marketCapFormatted": "24.56B",
+    "marketCap": 24710000000,
+    "marketCapFormatted": "24.71B",
     "epsGrowth5y": 0.31616318225860596,
     "changeOneDayPercent": 0.31,
     "financialHealth": "GOOD",
@@ -357,7 +357,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-09T09:35:42.000Z",
     "sourceUpdatedTime": "2026-12-09T09:35:42.000Z",
-    "fetchedAt": "2026-12-09T17:01:23.425334+07:00"
+    "fetchedAt": "2026-12-09T17:12:13.309018+07:00"
   },
   {
     "id": "102869",
@@ -387,6 +387,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-09T09:35:42.000Z",
     "sourceUpdatedTime": "2026-12-09T09:35:42.000Z",
-    "fetchedAt": "2026-12-09T17:01:23.425334+07:00"
+    "fetchedAt": "2026-12-09T17:12:13.309018+07:00"
   }
 ]
