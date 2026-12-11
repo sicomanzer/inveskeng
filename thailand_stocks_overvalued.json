@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T05:29:59.000Z",
     "sourceUpdatedTime": "2026-12-11T05:29:59.000Z",
-    "fetchedAt": "2026-12-11T13:06:09.138128+07:00"
+    "fetchedAt": "2026-12-11T13:16:57.714300+07:00"
   },
   {
     "id": "1165537",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T05:29:59.000Z",
     "sourceUpdatedTime": "2026-12-11T05:29:59.000Z",
-    "fetchedAt": "2026-12-11T13:06:09.138128+07:00"
+    "fetchedAt": "2026-12-11T13:16:57.714300+07:00"
   },
   {
     "id": "986147",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T05:29:59.000Z",
     "sourceUpdatedTime": "2026-12-11T05:29:59.000Z",
-    "fetchedAt": "2026-12-11T13:06:09.138128+07:00"
+    "fetchedAt": "2026-12-11T13:16:57.714300+07:00"
   },
   {
     "id": "102683",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T05:29:59.000Z",
     "sourceUpdatedTime": "2026-12-11T05:29:59.000Z",
-    "fetchedAt": "2026-12-11T13:06:09.138128+07:00"
+    "fetchedAt": "2026-12-11T13:16:57.714300+07:00"
   },
   {
     "id": "102451",
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T05:29:59.000Z",
     "sourceUpdatedTime": "2026-12-11T05:29:59.000Z",
-    "fetchedAt": "2026-12-11T13:06:09.138128+07:00"
+    "fetchedAt": "2026-12-11T13:16:57.714300+07:00"
   },
   {
     "id": "1130942",
@@ -177,7 +177,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T05:29:59.000Z",
     "sourceUpdatedTime": "2026-12-11T05:29:59.000Z",
-    "fetchedAt": "2026-12-11T13:06:09.138128+07:00"
+    "fetchedAt": "2026-12-11T13:16:57.714300+07:00"
+  },
+  {
+    "id": "102567",
+    "symbol": "KKP",
+    "name": "Kiatnakin Phatra Bank Public Company Limited",
+    "shortName": "Kiatnakin",
+    "link": "https://www.investing.com/equities/kiatnakin-bank",
+    "price": 104.5,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 87.29100036621094,
+    "fairValueUpside": -16.47000014781952,
+    "peRatio": 10.649999618530273,
+    "evEbitda": null,
+    "marketCap": 89930000000,
+    "marketCapFormatted": "89.93B",
+    "epsGrowth5y": 0.11424321681261063,
+    "changeOneDayPercent": -1.42,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "FAIR",
+    "financialGrowthHealth": "GOOD",
+    "financialProfitabilityHealth": "GREAT",
+    "analystRatings": "BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-11T05:29:59.000Z",
+    "sourceUpdatedTime": "2026-12-11T05:29:59.000Z",
+    "fetchedAt": "2026-12-11T13:16:57.714300+07:00"
   },
   {
     "id": "102714",
@@ -207,7 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T05:29:59.000Z",
     "sourceUpdatedTime": "2026-12-11T05:29:59.000Z",
-    "fetchedAt": "2026-12-11T13:06:09.138128+07:00"
+    "fetchedAt": "2026-12-11T13:16:57.714300+07:00"
   },
   {
     "id": "102560",
@@ -237,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T05:29:59.000Z",
     "sourceUpdatedTime": "2026-12-11T05:29:59.000Z",
-    "fetchedAt": "2026-12-11T13:06:09.138128+07:00"
+    "fetchedAt": "2026-12-11T13:16:57.714300+07:00"
   },
   {
     "id": "986220",
@@ -267,6 +297,36 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T05:29:59.000Z",
     "sourceUpdatedTime": "2026-12-11T05:29:59.000Z",
-    "fetchedAt": "2026-12-11T13:06:09.138128+07:00"
+    "fetchedAt": "2026-12-11T13:16:57.714300+07:00"
+  },
+  {
+    "id": "102869",
+    "symbol": "WHA",
+    "name": "WHA Corporation PCL",
+    "shortName": "WHA Corp",
+    "link": "https://www.investing.com/equities/wha-corporatio",
+    "price": 4.34,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 3.864799976348877,
+    "fairValueUpside": -10.949999839067459,
+    "peRatio": 14.850000381469727,
+    "evEbitda": 16.344758987426758,
+    "marketCap": 64870000000,
+    "marketCapFormatted": "64.87B",
+    "epsGrowth5y": 0.16825425624847412,
+    "changeOneDayPercent": -0.91,
+    "financialHealth": "FAIR",
+    "financialCashFlowHealth": "FAIR",
+    "financialGrowthHealth": "WEAK",
+    "financialProfitabilityHealth": "GREAT",
+    "analystRatings": "STRONG_BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-11T05:29:59.000Z",
+    "sourceUpdatedTime": "2026-12-11T05:29:59.000Z",
+    "fetchedAt": "2026-12-11T13:16:57.714300+07:00"
   }
 ]
