@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-09T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-09T10:49:59.000Z",
-    "fetchedAt": "2026-12-11T09:49:37.635171+07:00"
+    "fetchedAt": "2026-12-11T10:00:25.495443+07:00"
   },
   {
     "id": "1165537",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-09T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-09T10:49:59.000Z",
-    "fetchedAt": "2026-12-11T09:49:37.635171+07:00"
+    "fetchedAt": "2026-12-11T10:00:25.495443+07:00"
   },
   {
     "id": "102451",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-09T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-09T10:49:59.000Z",
-    "fetchedAt": "2026-12-11T09:49:37.635171+07:00"
+    "fetchedAt": "2026-12-11T10:00:25.495443+07:00"
   },
   {
     "id": "102683",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-09T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-09T10:49:59.000Z",
-    "fetchedAt": "2026-12-11T09:49:37.635171+07:00"
+    "fetchedAt": "2026-12-11T10:00:25.495443+07:00"
   },
   {
     "id": "986147",
@@ -147,7 +147,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-09T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-09T10:49:59.000Z",
-    "fetchedAt": "2026-12-11T09:49:37.635171+07:00"
+    "fetchedAt": "2026-12-11T10:00:25.495443+07:00"
+  },
+  {
+    "id": "1130942",
+    "symbol": "CPNREITu",
+    "name": "Cpn Retail Growth Leasehold REIT Unit",
+    "shortName": "Cpn Retail Growth Leasehold REIT Unt",
+    "link": "https://www.investing.com/equities/cpn-retail-growth-leasehold-reit",
+    "price": 13.05,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 10.727899551391602,
+    "fairValueUpside": -17.79000014066696,
+    "peRatio": 11.520000457763672,
+    "evEbitda": null,
+    "marketCap": 47260000000,
+    "marketCapFormatted": "47.26B",
+    "epsGrowth5y": 5.6928486824035645,
+    "changeOneDayPercent": 0.0,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "GOOD",
+    "financialGrowthHealth": "GOOD",
+    "financialProfitabilityHealth": "GREAT",
+    "analystRatings": "BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-09T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-09T10:49:59.000Z",
+    "fetchedAt": "2026-12-11T10:00:25.495443+07:00"
   },
   {
     "id": "102567",
@@ -177,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-09T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-09T10:49:59.000Z",
-    "fetchedAt": "2026-12-11T09:49:37.635171+07:00"
+    "fetchedAt": "2026-12-11T10:00:25.495443+07:00"
   },
   {
     "id": "102714",
@@ -207,7 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-09T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-09T10:49:59.000Z",
-    "fetchedAt": "2026-12-11T09:49:37.635171+07:00"
+    "fetchedAt": "2026-12-11T10:00:25.495443+07:00"
   },
   {
     "id": "102561",
@@ -237,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-09T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-09T10:49:59.000Z",
-    "fetchedAt": "2026-12-11T09:49:37.635171+07:00"
+    "fetchedAt": "2026-12-11T10:00:25.495443+07:00"
   },
   {
     "id": "102560",
@@ -267,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-09T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-09T10:49:59.000Z",
-    "fetchedAt": "2026-12-11T09:49:37.635171+07:00"
+    "fetchedAt": "2026-12-11T10:00:25.495443+07:00"
   },
   {
     "id": "986220",
@@ -297,37 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-09T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-09T10:49:59.000Z",
-    "fetchedAt": "2026-12-11T09:49:37.635171+07:00"
-  },
-  {
-    "id": "1008691",
-    "symbol": "WHAUP",
-    "name": "Wha Utilities and Power PCL",
-    "shortName": "Wha Utilities",
-    "link": "https://www.investing.com/equities/wha-utilities-and-power-pcl",
-    "price": 6.46,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 5.6768999099731445,
-    "fairValueUpside": -12.120000272989273,
-    "peRatio": 17.40999984741211,
-    "evEbitda": 14.354969024658203,
-    "marketCap": 24710000000,
-    "marketCapFormatted": "24.71B",
-    "epsGrowth5y": 0.31616318225860596,
-    "changeOneDayPercent": 0.31,
-    "financialHealth": "GOOD",
-    "financialCashFlowHealth": "GOOD",
-    "financialGrowthHealth": "GREAT",
-    "financialProfitabilityHealth": "GOOD",
-    "analystRatings": "STRONG_BUY",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-09T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-12-09T10:49:59.000Z",
-    "fetchedAt": "2026-12-11T09:49:37.635171+07:00"
+    "fetchedAt": "2026-12-11T10:00:25.495443+07:00"
   },
   {
     "id": "102869",
@@ -357,6 +357,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-09T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-09T10:49:59.000Z",
-    "fetchedAt": "2026-12-11T09:49:37.635171+07:00"
+    "fetchedAt": "2026-12-11T10:00:25.495443+07:00"
   }
 ]
