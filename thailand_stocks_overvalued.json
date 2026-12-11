@@ -5,7 +5,7 @@
     "name": "SCG Decor PCL",
     "shortName": "SCG Decor PCL",
     "link": "https://www.investing.com/equities/scg-decor-pcl",
-    "price": 7.02,
+    "price": 7.0,
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 5.057499885559082,
@@ -15,7 +15,7 @@
     "marketCap": 11480000000,
     "marketCapFormatted": "11.48B",
     "epsGrowth5y": 0.3331032395362854,
-    "changeOneDayPercent": 0.86,
+    "changeOneDayPercent": 0.57,
     "financialHealth": "GOOD",
     "financialCashFlowHealth": "GOOD",
     "financialGrowthHealth": "FAIR",
@@ -25,9 +25,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-11T05:17:38.000Z",
-    "sourceUpdatedTime": "2026-12-11T05:17:38.000Z",
-    "fetchedAt": "2026-12-11T12:32:47.627662+07:00"
+    "lastUpdateTime": "2026-12-11T05:28:24.000Z",
+    "sourceUpdatedTime": "2026-12-11T05:28:24.000Z",
+    "fetchedAt": "2026-12-11T12:43:36.481498+07:00"
   },
   {
     "id": "1165537",
@@ -35,7 +35,7 @@
     "name": "Prospect Logistics and Industrial Freehold and Leasehold Real Estate Investment",
     "shortName": "Prospect",
     "link": "https://www.investing.com/equities/prospect-logistics-and-industrial",
-    "price": 8.68,
+    "price": 8.7,
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 6.69320011138916,
@@ -45,7 +45,7 @@
     "marketCap": 8670000000,
     "marketCapFormatted": "8.67B",
     "epsGrowth5y": 0.0514681413769722,
-    "changeOneDayPercent": 0.46,
+    "changeOneDayPercent": 0.69,
     "financialHealth": "GOOD",
     "financialCashFlowHealth": "WEAK",
     "financialGrowthHealth": "GREAT",
@@ -55,9 +55,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-11T05:17:38.000Z",
-    "sourceUpdatedTime": "2026-12-11T05:17:38.000Z",
-    "fetchedAt": "2026-12-11T12:32:47.627662+07:00"
+    "lastUpdateTime": "2026-12-11T05:28:24.000Z",
+    "sourceUpdatedTime": "2026-12-11T05:28:24.000Z",
+    "fetchedAt": "2026-12-11T12:43:36.481498+07:00"
   },
   {
     "id": "986147",
@@ -65,7 +65,7 @@
     "name": "Bangkok Expressway and Metro PCL",
     "shortName": "BEM",
     "link": "https://www.investing.com/equities/bangkok-expressway-and-metro",
-    "price": 6.76,
+    "price": 6.74,
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 5.478400230407715,
@@ -75,7 +75,7 @@
     "marketCap": 101250000000,
     "marketCapFormatted": "101.25B",
     "epsGrowth5y": 0.2806616425514221,
-    "changeOneDayPercent": 0.0,
+    "changeOneDayPercent": -0.3,
     "financialHealth": "FAIR",
     "financialCashFlowHealth": "FAIR",
     "financialGrowthHealth": "FAIR",
@@ -85,9 +85,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-11T05:17:38.000Z",
-    "sourceUpdatedTime": "2026-12-11T05:17:38.000Z",
-    "fetchedAt": "2026-12-11T12:32:47.627662+07:00"
+    "lastUpdateTime": "2026-12-11T05:28:24.000Z",
+    "sourceUpdatedTime": "2026-12-11T05:28:24.000Z",
+    "fetchedAt": "2026-12-11T12:43:36.481498+07:00"
   },
   {
     "id": "102683",
@@ -99,11 +99,11 @@
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 28.944000244140625,
-    "fairValueUpside": -18.700000643730164,
+    "fairValueUpside": -18.91999989748001,
     "peRatio": 13.75,
     "evEbitda": 32.486839294433594,
-    "marketCap": 77430000000,
-    "marketCapFormatted": "77.43B",
+    "marketCap": 77650000000,
+    "marketCapFormatted": "77.65B",
     "epsGrowth5y": -0.0839277133345604,
     "changeOneDayPercent": -0.56,
     "financialHealth": "GOOD",
@@ -115,9 +115,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-11T05:17:38.000Z",
-    "sourceUpdatedTime": "2026-12-11T05:17:38.000Z",
-    "fetchedAt": "2026-12-11T12:32:47.627662+07:00"
+    "lastUpdateTime": "2026-12-11T05:28:24.000Z",
+    "sourceUpdatedTime": "2026-12-11T05:28:24.000Z",
+    "fetchedAt": "2026-12-11T12:43:36.481498+07:00"
   },
   {
     "id": "102451",
@@ -132,8 +132,8 @@
     "fairValueUpside": -17.84999966621399,
     "peRatio": 26.600000381469727,
     "evEbitda": 15.488298416137695,
-    "marketCap": 63120000000,
-    "marketCapFormatted": "63.12B",
+    "marketCap": 62910000000,
+    "marketCapFormatted": "62.91B",
     "epsGrowth5y": 0.5412642359733582,
     "changeOneDayPercent": -1.95,
     "financialHealth": "FAIR",
@@ -145,9 +145,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-11T05:17:38.000Z",
-    "sourceUpdatedTime": "2026-12-11T05:17:38.000Z",
-    "fetchedAt": "2026-12-11T12:32:47.627662+07:00"
+    "lastUpdateTime": "2026-12-11T05:28:24.000Z",
+    "sourceUpdatedTime": "2026-12-11T05:28:24.000Z",
+    "fetchedAt": "2026-12-11T12:43:36.481498+07:00"
   },
   {
     "id": "1130942",
@@ -175,9 +175,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-11T05:17:38.000Z",
-    "sourceUpdatedTime": "2026-12-11T05:17:38.000Z",
-    "fetchedAt": "2026-12-11T12:32:47.627662+07:00"
+    "lastUpdateTime": "2026-12-11T05:28:24.000Z",
+    "sourceUpdatedTime": "2026-12-11T05:28:24.000Z",
+    "fetchedAt": "2026-12-11T12:43:36.481498+07:00"
   },
   {
     "id": "102567",
@@ -205,9 +205,39 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-11T05:17:38.000Z",
-    "sourceUpdatedTime": "2026-12-11T05:17:38.000Z",
-    "fetchedAt": "2026-12-11T12:32:47.627662+07:00"
+    "lastUpdateTime": "2026-12-11T05:28:24.000Z",
+    "sourceUpdatedTime": "2026-12-11T05:28:24.000Z",
+    "fetchedAt": "2026-12-11T12:43:36.481498+07:00"
+  },
+  {
+    "id": "102714",
+    "symbol": "SIRI",
+    "name": "Sansiri PCL",
+    "shortName": "Sansiri",
+    "link": "https://www.investing.com/equities/sansiri",
+    "price": 1.43,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 1.2039999961853027,
+    "fairValueUpside": -15.800000727176666,
+    "peRatio": 5.789999961853027,
+    "evEbitda": 19.11345863342285,
+    "marketCap": 24960000000,
+    "marketCapFormatted": "24.96B",
+    "epsGrowth5y": 0.3030032515525818,
+    "changeOneDayPercent": 0.0,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "FAIR",
+    "financialGrowthHealth": "FAIR",
+    "financialProfitabilityHealth": "GOOD",
+    "analystRatings": "STRONG_BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-11T05:28:24.000Z",
+    "sourceUpdatedTime": "2026-12-11T05:28:24.000Z",
+    "fetchedAt": "2026-12-11T12:43:36.481498+07:00"
   },
   {
     "id": "102560",
@@ -215,7 +245,7 @@
     "name": "Kasikornbank PCL",
     "shortName": "Kasikornbank",
     "link": "https://www.investing.com/equities/kasikornbank",
-    "price": 248.0,
+    "price": 249.0,
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 215.65379333496094,
@@ -225,7 +255,7 @@
     "marketCap": 583050000000,
     "marketCapFormatted": "583.05B",
     "epsGrowth5y": 0.0825149193406105,
-    "changeOneDayPercent": -1.59,
+    "changeOneDayPercent": -1.19,
     "financialHealth": "GOOD",
     "financialCashFlowHealth": "FAIR",
     "financialGrowthHealth": "GOOD",
@@ -235,9 +265,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-11T05:17:38.000Z",
-    "sourceUpdatedTime": "2026-12-11T05:17:38.000Z",
-    "fetchedAt": "2026-12-11T12:32:47.627662+07:00"
+    "lastUpdateTime": "2026-12-11T05:28:24.000Z",
+    "sourceUpdatedTime": "2026-12-11T05:28:24.000Z",
+    "fetchedAt": "2026-12-11T12:43:36.481498+07:00"
   },
   {
     "id": "986220",
@@ -265,9 +295,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-11T05:17:38.000Z",
-    "sourceUpdatedTime": "2026-12-11T05:17:38.000Z",
-    "fetchedAt": "2026-12-11T12:32:47.627662+07:00"
+    "lastUpdateTime": "2026-12-11T05:28:24.000Z",
+    "sourceUpdatedTime": "2026-12-11T05:28:24.000Z",
+    "fetchedAt": "2026-12-11T12:43:36.481498+07:00"
   },
   {
     "id": "102869",
@@ -295,8 +325,8 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-11T05:17:38.000Z",
-    "sourceUpdatedTime": "2026-12-11T05:17:38.000Z",
-    "fetchedAt": "2026-12-11T12:32:47.627662+07:00"
+    "lastUpdateTime": "2026-12-11T05:28:24.000Z",
+    "sourceUpdatedTime": "2026-12-11T05:28:24.000Z",
+    "fetchedAt": "2026-12-11T12:43:36.481498+07:00"
   }
 ]
