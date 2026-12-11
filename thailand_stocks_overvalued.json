@@ -5,7 +5,7 @@
     "name": "SCG Decor PCL",
     "shortName": "SCG Decor PCL",
     "link": "https://www.investing.com/equities/scg-decor-pcl",
-    "price": 7.0,
+    "price": 6.98,
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 5.057499885559082,
@@ -15,7 +15,7 @@
     "marketCap": 11480000000,
     "marketCapFormatted": "11.48B",
     "epsGrowth5y": 0.3331032395362854,
-    "changeOneDayPercent": 0.57,
+    "changeOneDayPercent": 0.29,
     "financialHealth": "GOOD",
     "financialCashFlowHealth": "GOOD",
     "financialGrowthHealth": "FAIR",
@@ -25,9 +25,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-11T05:29:59.000Z",
-    "sourceUpdatedTime": "2026-12-11T05:29:59.000Z",
-    "fetchedAt": "2026-12-11T14:01:06.448028+07:00"
+    "lastUpdateTime": "2026-12-11T06:56:40.000Z",
+    "sourceUpdatedTime": "2026-12-11T06:56:40.000Z",
+    "fetchedAt": "2026-12-11T14:11:56.659270+07:00"
   },
   {
     "id": "1165537",
@@ -55,9 +55,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-11T05:29:59.000Z",
-    "sourceUpdatedTime": "2026-12-11T05:29:59.000Z",
-    "fetchedAt": "2026-12-11T14:01:06.448028+07:00"
+    "lastUpdateTime": "2026-12-11T06:56:40.000Z",
+    "sourceUpdatedTime": "2026-12-11T06:56:40.000Z",
+    "fetchedAt": "2026-12-11T14:11:56.659270+07:00"
   },
   {
     "id": "986147",
@@ -65,7 +65,7 @@
     "name": "Bangkok Expressway and Metro PCL",
     "shortName": "BEM",
     "link": "https://www.investing.com/equities/bangkok-expressway-and-metro",
-    "price": 6.76,
+    "price": 6.74,
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 5.478400230407715,
@@ -75,7 +75,7 @@
     "marketCap": 101250000000,
     "marketCapFormatted": "101.25B",
     "epsGrowth5y": 0.2806616425514221,
-    "changeOneDayPercent": 0.0,
+    "changeOneDayPercent": -0.3,
     "financialHealth": "FAIR",
     "financialCashFlowHealth": "FAIR",
     "financialGrowthHealth": "FAIR",
@@ -85,9 +85,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-11T05:29:59.000Z",
-    "sourceUpdatedTime": "2026-12-11T05:29:59.000Z",
-    "fetchedAt": "2026-12-11T14:01:06.448028+07:00"
+    "lastUpdateTime": "2026-12-11T06:56:40.000Z",
+    "sourceUpdatedTime": "2026-12-11T06:56:40.000Z",
+    "fetchedAt": "2026-12-11T14:11:56.659270+07:00"
   },
   {
     "id": "102683",
@@ -95,7 +95,7 @@
     "name": "RATCH Group Public Company Limited",
     "shortName": "Ratch Group",
     "link": "https://www.investing.com/equities/ratchaburi",
-    "price": 35.7,
+    "price": 35.6,
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 28.945199966430664,
@@ -105,7 +105,7 @@
     "marketCap": 77650000000,
     "marketCapFormatted": "77.65B",
     "epsGrowth5y": -0.0839277133345604,
-    "changeOneDayPercent": -0.56,
+    "changeOneDayPercent": -0.84,
     "financialHealth": "GOOD",
     "financialCashFlowHealth": "GOOD",
     "financialGrowthHealth": "FAIR",
@@ -115,9 +115,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-11T05:29:59.000Z",
-    "sourceUpdatedTime": "2026-12-11T05:29:59.000Z",
-    "fetchedAt": "2026-12-11T14:01:06.448028+07:00"
+    "lastUpdateTime": "2026-12-11T06:56:40.000Z",
+    "sourceUpdatedTime": "2026-12-11T06:56:40.000Z",
+    "fetchedAt": "2026-12-11T14:11:56.659270+07:00"
   },
   {
     "id": "102451",
@@ -125,7 +125,7 @@
     "name": "Cal-Comp Electronics Thailand PCL",
     "shortName": "Cal-Comp Electronics",
     "link": "https://www.investing.com/equities/cal-comp-elec",
-    "price": 6.02,
+    "price": 6.04,
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 4.945899963378906,
@@ -135,7 +135,7 @@
     "marketCap": 62910000000,
     "marketCapFormatted": "62.91B",
     "epsGrowth5y": 0.5412642359733582,
-    "changeOneDayPercent": -1.95,
+    "changeOneDayPercent": -1.63,
     "financialHealth": "FAIR",
     "financialCashFlowHealth": "WEAK",
     "financialGrowthHealth": "FAIR",
@@ -145,39 +145,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-11T05:29:59.000Z",
-    "sourceUpdatedTime": "2026-12-11T05:29:59.000Z",
-    "fetchedAt": "2026-12-11T14:01:06.448028+07:00"
-  },
-  {
-    "id": "1130942",
-    "symbol": "CPNREITu",
-    "name": "Cpn Retail Growth Leasehold REIT Unit",
-    "shortName": "Cpn Retail Growth Leasehold REIT Unt",
-    "link": "https://www.investing.com/equities/cpn-retail-growth-leasehold-reit",
-    "price": 13.0,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 10.728699684143066,
-    "fairValueUpside": -17.470000684261322,
-    "peRatio": 11.520000457763672,
-    "evEbitda": null,
-    "marketCap": 47260000000,
-    "marketCapFormatted": "47.26B",
-    "epsGrowth5y": 5.6928486824035645,
-    "changeOneDayPercent": -0.38,
-    "financialHealth": "GOOD",
-    "financialCashFlowHealth": "GOOD",
-    "financialGrowthHealth": "GOOD",
-    "financialProfitabilityHealth": "GREAT",
-    "analystRatings": "BUY",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-11T05:29:59.000Z",
-    "sourceUpdatedTime": "2026-12-11T05:29:59.000Z",
-    "fetchedAt": "2026-12-11T14:01:06.448028+07:00"
+    "lastUpdateTime": "2026-12-11T06:56:40.000Z",
+    "sourceUpdatedTime": "2026-12-11T06:56:40.000Z",
+    "fetchedAt": "2026-12-11T14:11:56.659270+07:00"
   },
   {
     "id": "102567",
@@ -205,9 +175,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-11T05:29:59.000Z",
-    "sourceUpdatedTime": "2026-12-11T05:29:59.000Z",
-    "fetchedAt": "2026-12-11T14:01:06.448028+07:00"
+    "lastUpdateTime": "2026-12-11T06:56:40.000Z",
+    "sourceUpdatedTime": "2026-12-11T06:56:40.000Z",
+    "fetchedAt": "2026-12-11T14:11:56.659270+07:00"
   },
   {
     "id": "102714",
@@ -215,7 +185,7 @@
     "name": "Sansiri PCL",
     "shortName": "Sansiri",
     "link": "https://www.investing.com/equities/sansiri",
-    "price": 1.42,
+    "price": 1.43,
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 1.2039999961853027,
@@ -225,7 +195,7 @@
     "marketCap": 24960000000,
     "marketCapFormatted": "24.96B",
     "epsGrowth5y": 0.3030032515525818,
-    "changeOneDayPercent": -0.7,
+    "changeOneDayPercent": 0.0,
     "financialHealth": "GOOD",
     "financialCashFlowHealth": "FAIR",
     "financialGrowthHealth": "FAIR",
@@ -235,9 +205,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-11T05:29:59.000Z",
-    "sourceUpdatedTime": "2026-12-11T05:29:59.000Z",
-    "fetchedAt": "2026-12-11T14:01:06.448028+07:00"
+    "lastUpdateTime": "2026-12-11T06:56:40.000Z",
+    "sourceUpdatedTime": "2026-12-11T06:56:40.000Z",
+    "fetchedAt": "2026-12-11T14:11:56.659270+07:00"
   },
   {
     "id": "102560",
@@ -245,7 +215,7 @@
     "name": "Kasikornbank PCL",
     "shortName": "Kasikornbank",
     "link": "https://www.investing.com/equities/kasikornbank",
-    "price": 249.0,
+    "price": 248.0,
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 215.65379333496094,
@@ -255,7 +225,7 @@
     "marketCap": 585410000000,
     "marketCapFormatted": "585.41B",
     "epsGrowth5y": 0.0825149193406105,
-    "changeOneDayPercent": -1.19,
+    "changeOneDayPercent": -1.59,
     "financialHealth": "GOOD",
     "financialCashFlowHealth": "FAIR",
     "financialGrowthHealth": "GOOD",
@@ -265,9 +235,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-11T05:29:59.000Z",
-    "sourceUpdatedTime": "2026-12-11T05:29:59.000Z",
-    "fetchedAt": "2026-12-11T14:01:06.448028+07:00"
+    "lastUpdateTime": "2026-12-11T06:56:40.000Z",
+    "sourceUpdatedTime": "2026-12-11T06:56:40.000Z",
+    "fetchedAt": "2026-12-11T14:11:56.659270+07:00"
   },
   {
     "id": "986220",
@@ -275,7 +245,7 @@
     "name": "Thai Union Group PCL",
     "shortName": "Thai Union",
     "link": "https://www.investing.com/equities/thai-union-group-pcl",
-    "price": 14.35,
+    "price": 14.3,
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 12.537300109863281,
@@ -285,7 +255,7 @@
     "marketCap": 66800000000,
     "marketCapFormatted": "66.80B",
     "epsGrowth5y": -0.025386979803442955,
-    "changeOneDayPercent": -0.35,
+    "changeOneDayPercent": -0.69,
     "financialHealth": "GOOD",
     "financialCashFlowHealth": "FAIR",
     "financialGrowthHealth": "FAIR",
@@ -295,9 +265,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-11T05:29:59.000Z",
-    "sourceUpdatedTime": "2026-12-11T05:29:59.000Z",
-    "fetchedAt": "2026-12-11T14:01:06.448028+07:00"
+    "lastUpdateTime": "2026-12-11T06:56:40.000Z",
+    "sourceUpdatedTime": "2026-12-11T06:56:40.000Z",
+    "fetchedAt": "2026-12-11T14:11:56.659270+07:00"
   },
   {
     "id": "102869",
@@ -325,8 +295,8 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-11T05:29:59.000Z",
-    "sourceUpdatedTime": "2026-12-11T05:29:59.000Z",
-    "fetchedAt": "2026-12-11T14:01:06.448028+07:00"
+    "lastUpdateTime": "2026-12-11T06:56:40.000Z",
+    "sourceUpdatedTime": "2026-12-11T06:56:40.000Z",
+    "fetchedAt": "2026-12-11T14:11:56.659270+07:00"
   }
 ]
