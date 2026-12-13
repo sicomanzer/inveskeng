@@ -1,5 +1,35 @@
 [
   {
+    "id": "1209591",
+    "symbol": "SCGD",
+    "name": "SCG Decor PCL",
+    "shortName": "SCG Decor PCL",
+    "link": "https://www.investing.com/equities/scg-decor-pcl",
+    "price": 6.96,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 5.058899879455566,
+    "fairValueUpside": -27.320000529289246,
+    "peRatio": 22.0,
+    "evEbitda": 6.603247165679932,
+    "marketCap": 11480000000,
+    "marketCapFormatted": "11.48B",
+    "epsGrowth5y": 0.3331032395362854,
+    "changeOneDayPercent": 0.0,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "GOOD",
+    "financialGrowthHealth": "FAIR",
+    "financialProfitabilityHealth": "FAIR",
+    "analystRatings": "BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-11T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
+    "fetchedAt": "2026-12-13T10:02:37.572350+07:00"
+  },
+  {
     "id": "1165537",
     "symbol": "PROSPECTu",
     "name": "Prospect Logistics and Industrial Freehold and Leasehold Real Estate Investment",
@@ -27,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T09:50:55.411340+07:00"
+    "fetchedAt": "2026-12-13T10:02:37.572350+07:00"
   },
   {
     "id": "102451",
@@ -57,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T09:50:55.411340+07:00"
+    "fetchedAt": "2026-12-13T10:02:37.572350+07:00"
   },
   {
     "id": "102683",
@@ -87,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T09:50:55.411340+07:00"
+    "fetchedAt": "2026-12-13T10:02:37.572350+07:00"
   },
   {
     "id": "986147",
@@ -117,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T09:50:55.411340+07:00"
+    "fetchedAt": "2026-12-13T10:02:37.572350+07:00"
   },
   {
     "id": "1130942",
@@ -147,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T09:50:55.411340+07:00"
+    "fetchedAt": "2026-12-13T10:02:37.572350+07:00"
   },
   {
     "id": "102567",
@@ -177,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T09:50:55.411340+07:00"
+    "fetchedAt": "2026-12-13T10:02:37.572350+07:00"
   },
   {
     "id": "102714",
@@ -207,7 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T09:50:55.411340+07:00"
+    "fetchedAt": "2026-12-13T10:02:37.572350+07:00"
   },
   {
     "id": "102560",
@@ -237,37 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T09:50:55.411340+07:00"
-  },
-  {
-    "id": "986220",
-    "symbol": "TU",
-    "name": "Thai Union Group PCL",
-    "shortName": "Thai Union",
-    "link": "https://www.investing.com/equities/thai-union-group-pcl",
-    "price": 14.3,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 12.544599533081055,
-    "fairValueUpside": -12.280000001192093,
-    "peRatio": 11.640000343322754,
-    "evEbitda": 10.998453140258789,
-    "marketCap": 63060000000,
-    "marketCapFormatted": "63.06B",
-    "epsGrowth5y": -0.025386979803442955,
-    "changeOneDayPercent": -0.69,
-    "financialHealth": "GOOD",
-    "financialCashFlowHealth": "FAIR",
-    "financialGrowthHealth": "FAIR",
-    "financialProfitabilityHealth": "GOOD",
-    "analystRatings": "-",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-11T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T09:50:55.411340+07:00"
+    "fetchedAt": "2026-12-13T10:02:37.572350+07:00"
   },
   {
     "id": "102869",
@@ -297,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T09:50:55.411340+07:00"
+    "fetchedAt": "2026-12-13T10:02:37.572350+07:00"
   },
   {
     "id": "1008691",
@@ -327,6 +327,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T09:50:55.411340+07:00"
+    "fetchedAt": "2026-12-13T10:02:37.572350+07:00"
   }
 ]
