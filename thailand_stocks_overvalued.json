@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T10:36:47.621012+07:00"
+    "fetchedAt": "2026-12-13T10:48:03.064150+07:00"
   },
   {
     "id": "1165537",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T10:36:47.621012+07:00"
+    "fetchedAt": "2026-12-13T10:48:03.064150+07:00"
   },
   {
     "id": "102451",
@@ -87,7 +87,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T10:36:47.621012+07:00"
+    "fetchedAt": "2026-12-13T10:48:03.064150+07:00"
+  },
+  {
+    "id": "102683",
+    "symbol": "RATCH",
+    "name": "RATCH Group Public Company Limited",
+    "shortName": "Ratch Group",
+    "link": "https://www.investing.com/equities/ratchaburi",
+    "price": 35.5,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 28.946399688720703,
+    "fairValueUpside": -18.459999561309814,
+    "peRatio": 13.710000038146973,
+    "evEbitda": 32.486839294433594,
+    "marketCap": 77210000000,
+    "marketCapFormatted": "77.21B",
+    "epsGrowth5y": -0.0839277133345604,
+    "changeOneDayPercent": -1.11,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "GOOD",
+    "financialGrowthHealth": "FAIR",
+    "financialProfitabilityHealth": "FAIR",
+    "analystRatings": "BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-11T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
+    "fetchedAt": "2026-12-13T10:48:03.064150+07:00"
   },
   {
     "id": "986147",
@@ -117,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T10:36:47.621012+07:00"
+    "fetchedAt": "2026-12-13T10:48:03.064150+07:00"
   },
   {
     "id": "1130942",
@@ -147,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T10:36:47.621012+07:00"
+    "fetchedAt": "2026-12-13T10:48:03.064150+07:00"
   },
   {
     "id": "102567",
@@ -177,7 +207,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T10:36:47.621012+07:00"
+    "fetchedAt": "2026-12-13T10:48:03.064150+07:00"
+  },
+  {
+    "id": "102714",
+    "symbol": "SIRI",
+    "name": "Sansiri PCL",
+    "shortName": "Sansiri",
+    "link": "https://www.investing.com/equities/sansiri",
+    "price": 1.43,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 1.2039999961853027,
+    "fairValueUpside": -15.800000727176666,
+    "peRatio": 5.789999961853027,
+    "evEbitda": 19.11345863342285,
+    "marketCap": 25140000000,
+    "marketCapFormatted": "25.14B",
+    "epsGrowth5y": 0.3030032515525818,
+    "changeOneDayPercent": 0.0,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "FAIR",
+    "financialGrowthHealth": "FAIR",
+    "financialProfitabilityHealth": "GOOD",
+    "analystRatings": "STRONG_BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-11T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
+    "fetchedAt": "2026-12-13T10:48:03.064150+07:00"
   },
   {
     "id": "102560",
@@ -207,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T10:36:47.621012+07:00"
+    "fetchedAt": "2026-12-13T10:48:03.064150+07:00"
   },
   {
     "id": "986220",
@@ -237,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T10:36:47.621012+07:00"
+    "fetchedAt": "2026-12-13T10:48:03.064150+07:00"
   },
   {
     "id": "102869",
@@ -267,7 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T10:36:47.621012+07:00"
+    "fetchedAt": "2026-12-13T10:48:03.064150+07:00"
   },
   {
     "id": "1008691",
@@ -297,6 +357,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T10:36:47.621012+07:00"
+    "fetchedAt": "2026-12-13T10:48:03.064150+07:00"
   }
 ]
