@@ -27,67 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T13:37:31.050920+07:00"
-  },
-  {
-    "id": "1165537",
-    "symbol": "PROSPECTu",
-    "name": "Prospect Logistics and Industrial Freehold and Leasehold Real Estate Investment",
-    "shortName": "Prospect",
-    "link": "https://www.investing.com/equities/prospect-logistics-and-industrial",
-    "price": 8.7,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 6.693699836730957,
-    "fairValueUpside": -23.05999994277954,
-    "peRatio": 14.84000015258789,
-    "evEbitda": null,
-    "marketCap": 8730000000,
-    "marketCapFormatted": "8.73B",
-    "epsGrowth5y": 0.0514681413769722,
-    "changeOneDayPercent": 0.69,
-    "financialHealth": "GOOD",
-    "financialCashFlowHealth": "WEAK",
-    "financialGrowthHealth": "GREAT",
-    "financialProfitabilityHealth": "GREAT",
-    "analystRatings": "NEUTRAL",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-11T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T13:37:31.050920+07:00"
-  },
-  {
-    "id": "102451",
-    "symbol": "CCET",
-    "name": "Cal-Comp Electronics Thailand PCL",
-    "shortName": "Cal-Comp Electronics",
-    "link": "https://www.investing.com/equities/cal-comp-elec",
-    "price": 5.98,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 4.754700183868408,
-    "fairValueUpside": -20.489999651908875,
-    "peRatio": 26.43000030517578,
-    "evEbitda": 15.488298416137695,
-    "marketCap": 62490000000,
-    "marketCapFormatted": "62.49B",
-    "epsGrowth5y": 0.5412642359733582,
-    "changeOneDayPercent": -2.61,
-    "financialHealth": "FAIR",
-    "financialCashFlowHealth": "WEAK",
-    "financialGrowthHealth": "FAIR",
-    "financialProfitabilityHealth": "GOOD",
-    "analystRatings": "BUY",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-11T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T13:37:31.050920+07:00"
+    "fetchedAt": "2026-12-13T21:26:40.989806+07:00"
   },
   {
     "id": "102683",
@@ -98,8 +38,8 @@
     "price": 35.5,
     "currency": "THB",
     "currencySymbol": "฿",
-    "fairValue": 28.946399688720703,
-    "fairValueUpside": -18.459999561309814,
+    "fairValue": 27.137800216674805,
+    "fairValueUpside": -23.559999465942383,
     "peRatio": 13.710000038146973,
     "evEbitda": 32.486839294433594,
     "marketCap": 77210000000,
@@ -117,7 +57,67 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T13:37:31.050920+07:00"
+    "fetchedAt": "2026-12-13T21:26:40.989806+07:00"
+  },
+  {
+    "id": "1165537",
+    "symbol": "PROSPECTu",
+    "name": "Prospect Logistics and Industrial Freehold and Leasehold Real Estate Investment",
+    "shortName": "Prospect",
+    "link": "https://www.investing.com/equities/prospect-logistics-and-industrial",
+    "price": 8.7,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 6.709700107574463,
+    "fairValueUpside": -22.87999987602234,
+    "peRatio": 14.84000015258789,
+    "evEbitda": null,
+    "marketCap": 8730000000,
+    "marketCapFormatted": "8.73B",
+    "epsGrowth5y": 0.0514681413769722,
+    "changeOneDayPercent": 0.69,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "WEAK",
+    "financialGrowthHealth": "GREAT",
+    "financialProfitabilityHealth": "GREAT",
+    "analystRatings": "NEUTRAL",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-11T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
+    "fetchedAt": "2026-12-13T21:26:40.989806+07:00"
+  },
+  {
+    "id": "102451",
+    "symbol": "CCET",
+    "name": "Cal-Comp Electronics Thailand PCL",
+    "shortName": "Cal-Comp Electronics",
+    "link": "https://www.investing.com/equities/cal-comp-elec",
+    "price": 5.98,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 4.75540018081665,
+    "fairValueUpside": -20.479999482631683,
+    "peRatio": 26.43000030517578,
+    "evEbitda": 15.488298416137695,
+    "marketCap": 62490000000,
+    "marketCapFormatted": "62.49B",
+    "epsGrowth5y": 0.5412642359733582,
+    "changeOneDayPercent": -2.61,
+    "financialHealth": "FAIR",
+    "financialCashFlowHealth": "WEAK",
+    "financialGrowthHealth": "FAIR",
+    "financialProfitabilityHealth": "GOOD",
+    "analystRatings": "BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-11T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
+    "fetchedAt": "2026-12-13T21:26:40.989806+07:00"
   },
   {
     "id": "986147",
@@ -128,8 +128,8 @@
     "price": 6.72,
     "currency": "THB",
     "currencySymbol": "฿",
-    "fairValue": 5.479700088500977,
-    "fairValueUpside": -18.459999561309814,
+    "fairValue": 5.434000015258789,
+    "fairValueUpside": -19.140000641345978,
     "peRatio": 26.59000015258789,
     "evEbitda": 22.148935317993164,
     "marketCap": 100650000000,
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T13:37:31.050920+07:00"
+    "fetchedAt": "2026-12-13T21:26:40.989806+07:00"
   },
   {
     "id": "1130942",
@@ -158,8 +158,8 @@
     "price": 13.0,
     "currency": "THB",
     "currencySymbol": "฿",
-    "fairValue": 10.729399681091309,
-    "fairValueUpside": -17.470000684261322,
+    "fairValue": 10.730199813842773,
+    "fairValueUpside": -17.46000051498413,
     "peRatio": 11.520000457763672,
     "evEbitda": null,
     "marketCap": 47070000000,
@@ -177,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T13:37:31.050920+07:00"
+    "fetchedAt": "2026-12-13T21:26:40.989806+07:00"
   },
   {
     "id": "102567",
@@ -207,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T13:37:31.050920+07:00"
+    "fetchedAt": "2026-12-13T21:26:40.989806+07:00"
   },
   {
     "id": "102714",
@@ -218,8 +218,8 @@
     "price": 1.43,
     "currency": "THB",
     "currencySymbol": "฿",
-    "fairValue": 1.2039999961853027,
-    "fairValueUpside": -15.800000727176666,
+    "fairValue": 1.2243000268936157,
+    "fairValueUpside": -14.390000700950623,
     "peRatio": 5.789999961853027,
     "evEbitda": 19.11345863342285,
     "marketCap": 25140000000,
@@ -237,7 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T13:37:31.050920+07:00"
+    "fetchedAt": "2026-12-13T21:26:40.989806+07:00"
   },
   {
     "id": "102560",
@@ -267,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T13:37:31.050920+07:00"
+    "fetchedAt": "2026-12-13T21:26:40.989806+07:00"
   },
   {
     "id": "986220",
@@ -278,8 +278,8 @@
     "price": 14.3,
     "currency": "THB",
     "currencySymbol": "฿",
-    "fairValue": 12.544599533081055,
-    "fairValueUpside": -12.280000001192093,
+    "fairValue": 12.545100212097168,
+    "fairValueUpside": -12.269999831914902,
     "peRatio": 11.640000343322754,
     "evEbitda": 10.998453140258789,
     "marketCap": 63060000000,
@@ -297,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T13:37:31.050920+07:00"
+    "fetchedAt": "2026-12-13T21:26:40.989806+07:00"
   },
   {
     "id": "102869",
@@ -327,7 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T13:37:31.050920+07:00"
+    "fetchedAt": "2026-12-13T21:26:40.989806+07:00"
   },
   {
     "id": "1008691",
@@ -338,8 +338,8 @@
     "price": 6.3,
     "currency": "THB",
     "currencySymbol": "฿",
-    "fairValue": 5.656199932098389,
-    "fairValueUpside": -10.220000147819519,
+    "fairValue": 5.6570000648498535,
+    "fairValueUpside": -10.209999978542328,
     "peRatio": 16.979999542236328,
     "evEbitda": 14.354969024658203,
     "marketCap": 24100000000,
@@ -357,6 +357,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-11T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-11T10:49:59.000Z",
-    "fetchedAt": "2026-12-13T13:37:31.050920+07:00"
+    "fetchedAt": "2026-12-13T21:26:40.989806+07:00"
   }
 ]
