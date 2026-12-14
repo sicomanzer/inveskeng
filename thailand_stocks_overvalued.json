@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-14T09:36:03.000Z",
     "sourceUpdatedTime": "2026-12-14T09:36:03.000Z",
-    "fetchedAt": "2026-12-14T16:51:34.038223+07:00"
+    "fetchedAt": "2026-12-14T17:02:21.487385+07:00"
   },
   {
     "id": "102683",
@@ -57,37 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-14T09:36:03.000Z",
     "sourceUpdatedTime": "2026-12-14T09:36:03.000Z",
-    "fetchedAt": "2026-12-14T16:51:34.038223+07:00"
-  },
-  {
-    "id": "102451",
-    "symbol": "CCET",
-    "name": "Cal-Comp Electronics Thailand PCL",
-    "shortName": "Cal-Comp Electronics",
-    "link": "https://www.investing.com/equities/cal-comp-elec",
-    "price": 6.12,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 4.637800216674805,
-    "fairValueUpside": -23.970000445842743,
-    "peRatio": 26.959999084472656,
-    "evEbitda": 14.93392276763916,
-    "marketCap": 63950000000,
-    "marketCapFormatted": "63.95B",
-    "epsGrowth5y": 0.5412642359733582,
-    "changeOneDayPercent": 2.34,
-    "financialHealth": "FAIR",
-    "financialCashFlowHealth": "WEAK",
-    "financialGrowthHealth": "FAIR",
-    "financialProfitabilityHealth": "GOOD",
-    "analystRatings": "BUY",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-14T09:36:03.000Z",
-    "sourceUpdatedTime": "2026-12-14T09:36:03.000Z",
-    "fetchedAt": "2026-12-14T16:51:34.038223+07:00"
+    "fetchedAt": "2026-12-14T17:02:21.487385+07:00"
   },
   {
     "id": "1165537",
@@ -99,7 +69,7 @@
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 6.71019983291626,
-    "fairValueUpside": -23.569999635219574,
+    "fairValueUpside": -23.749999701976776,
     "peRatio": 14.84000015258789,
     "evEbitda": null,
     "marketCap": 8730000000,
@@ -117,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-14T09:36:03.000Z",
     "sourceUpdatedTime": "2026-12-14T09:36:03.000Z",
-    "fetchedAt": "2026-12-14T16:51:34.038223+07:00"
+    "fetchedAt": "2026-12-14T17:02:21.487385+07:00"
   },
   {
     "id": "1130942",
@@ -147,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-14T09:36:03.000Z",
     "sourceUpdatedTime": "2026-12-14T09:36:03.000Z",
-    "fetchedAt": "2026-12-14T16:51:34.038223+07:00"
+    "fetchedAt": "2026-12-14T17:02:21.487385+07:00"
   },
   {
     "id": "986147",
@@ -158,12 +128,12 @@
     "price": 6.78,
     "currency": "THB",
     "currencySymbol": "฿",
-    "fairValue": 5.434000015258789,
-    "fairValueUpside": -19.140000641345978,
+    "fairValue": 5.435299873352051,
+    "fairValueUpside": -19.599999487400055,
     "peRatio": 26.670000076293945,
     "evEbitda": 21.950761795043945,
-    "marketCap": 100950000000,
-    "marketCapFormatted": "100.95B",
+    "marketCap": 101250000000,
+    "marketCapFormatted": "101.25B",
     "epsGrowth5y": 0.2806616425514221,
     "changeOneDayPercent": 0.89,
     "financialHealth": "FAIR",
@@ -177,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-14T09:36:03.000Z",
     "sourceUpdatedTime": "2026-12-14T09:36:03.000Z",
-    "fetchedAt": "2026-12-14T16:51:34.038223+07:00"
+    "fetchedAt": "2026-12-14T17:02:21.487385+07:00"
   },
   {
     "id": "102567",
@@ -189,11 +159,11 @@
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 87.29100036621094,
-    "fairValueUpside": -16.86999946832657,
+    "fairValueUpside": -17.260000109672546,
     "peRatio": 10.649999618530273,
     "evEbitda": null,
-    "marketCap": 90360000000,
-    "marketCapFormatted": "90.36B",
+    "marketCap": 90790000000,
+    "marketCapFormatted": "90.79B",
     "epsGrowth5y": 0.11424321681261063,
     "changeOneDayPercent": 1.44,
     "financialHealth": "GOOD",
@@ -207,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-14T09:36:03.000Z",
     "sourceUpdatedTime": "2026-12-14T09:36:03.000Z",
-    "fetchedAt": "2026-12-14T16:51:34.038223+07:00"
+    "fetchedAt": "2026-12-14T17:02:21.487385+07:00"
   },
   {
     "id": "102561",
@@ -218,12 +188,12 @@
     "price": 55.75,
     "currency": "THB",
     "currencySymbol": "฿",
-    "fairValue": 46.597999572753906,
-    "fairValueUpside": -16.419999301433563,
+    "fairValue": 46.605098724365234,
+    "fairValueUpside": -16.4000004529953,
     "peRatio": 58.66999816894531,
     "evEbitda": 30.433528900146484,
-    "marketCap": 65610000000,
-    "marketCapFormatted": "65.61B",
+    "marketCap": 66200000000,
+    "marketCapFormatted": "66.20B",
     "epsGrowth5y": -0.009749066084623337,
     "changeOneDayPercent": 8.25,
     "financialHealth": "FAIR",
@@ -237,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-14T09:36:03.000Z",
     "sourceUpdatedTime": "2026-12-14T09:36:03.000Z",
-    "fetchedAt": "2026-12-14T16:51:34.038223+07:00"
+    "fetchedAt": "2026-12-14T17:02:21.487385+07:00"
   },
   {
     "id": "102714",
@@ -267,37 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-14T09:36:03.000Z",
     "sourceUpdatedTime": "2026-12-14T09:36:03.000Z",
-    "fetchedAt": "2026-12-14T16:51:34.038223+07:00"
-  },
-  {
-    "id": "102869",
-    "symbol": "WHA",
-    "name": "WHA Corporation PCL",
-    "shortName": "WHA Corp",
-    "link": "https://www.investing.com/equities/wha-corporatio",
-    "price": 4.42,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 3.851099967956543,
-    "fairValueUpside": -13.259999454021454,
-    "peRatio": 15.1899995803833,
-    "evEbitda": 16.238351821899414,
-    "marketCap": 66360000000,
-    "marketCapFormatted": "66.36B",
-    "epsGrowth5y": 0.16825425624847412,
-    "changeOneDayPercent": 1.38,
-    "financialHealth": "FAIR",
-    "financialCashFlowHealth": "FAIR",
-    "financialGrowthHealth": "WEAK",
-    "financialProfitabilityHealth": "GREAT",
-    "analystRatings": "STRONG_BUY",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-14T09:36:03.000Z",
-    "sourceUpdatedTime": "2026-12-14T09:36:03.000Z",
-    "fetchedAt": "2026-12-14T16:51:34.038223+07:00"
+    "fetchedAt": "2026-12-14T17:02:21.487385+07:00"
   },
   {
     "id": "102560",
@@ -327,7 +267,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-14T09:36:03.000Z",
     "sourceUpdatedTime": "2026-12-14T09:36:03.000Z",
-    "fetchedAt": "2026-12-14T16:51:34.038223+07:00"
+    "fetchedAt": "2026-12-14T17:02:21.487385+07:00"
+  },
+  {
+    "id": "102869",
+    "symbol": "WHA",
+    "name": "WHA Corporation PCL",
+    "shortName": "WHA Corp",
+    "link": "https://www.investing.com/equities/wha-corporatio",
+    "price": 4.42,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 3.851099967956543,
+    "fairValueUpside": -12.870000302791595,
+    "peRatio": 15.1899995803833,
+    "evEbitda": 16.238351821899414,
+    "marketCap": 66360000000,
+    "marketCapFormatted": "66.36B",
+    "epsGrowth5y": 0.16825425624847412,
+    "changeOneDayPercent": 1.38,
+    "financialHealth": "FAIR",
+    "financialCashFlowHealth": "FAIR",
+    "financialGrowthHealth": "WEAK",
+    "financialProfitabilityHealth": "GREAT",
+    "analystRatings": "STRONG_BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-14T09:36:03.000Z",
+    "sourceUpdatedTime": "2026-12-14T09:36:03.000Z",
+    "fetchedAt": "2026-12-14T17:02:21.487385+07:00"
   },
   {
     "id": "986220",
@@ -339,11 +309,11 @@
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 12.548999786376953,
-    "fairValueUpside": -11.940000206232071,
+    "fairValueUpside": -12.250000238418579,
     "peRatio": 11.680000305175781,
     "evEbitda": 11.072721481323242,
-    "marketCap": 66800000000,
-    "marketCapFormatted": "66.80B",
+    "marketCap": 66560000000,
+    "marketCapFormatted": "66.56B",
     "epsGrowth5y": -0.025386979803442955,
     "changeOneDayPercent": 0.7,
     "financialHealth": "GOOD",
@@ -357,7 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-14T09:36:03.000Z",
     "sourceUpdatedTime": "2026-12-14T09:36:03.000Z",
-    "fetchedAt": "2026-12-14T16:51:34.038223+07:00"
+    "fetchedAt": "2026-12-14T17:02:21.487385+07:00"
   },
   {
     "id": "102751",
@@ -368,8 +338,8 @@
     "price": 18.4,
     "currency": "THB",
     "currencySymbol": "฿",
-    "fairValue": 16.358699798583984,
-    "fairValueUpside": -10.360000282526016,
+    "fairValue": 16.363399505615234,
+    "fairValueUpside": -10.830000042915344,
     "peRatio": 16.270000457763672,
     "evEbitda": 9.006616592407227,
     "marketCap": 27960000000,
@@ -387,7 +357,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-14T09:36:03.000Z",
     "sourceUpdatedTime": "2026-12-14T09:36:03.000Z",
-    "fetchedAt": "2026-12-14T16:51:34.038223+07:00"
+    "fetchedAt": "2026-12-14T17:02:21.487385+07:00"
   },
   {
     "id": "1008691",
@@ -402,8 +372,8 @@
     "fairValueUpside": -10.189999639987946,
     "peRatio": 16.979999542236328,
     "evEbitda": 14.094317436218262,
-    "marketCap": 24170000000,
-    "marketCapFormatted": "24.17B",
+    "marketCap": 24100000000,
+    "marketCapFormatted": "24.10B",
     "epsGrowth5y": 0.31616318225860596,
     "changeOneDayPercent": 0.32,
     "financialHealth": "GOOD",
@@ -417,6 +387,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-14T09:36:03.000Z",
     "sourceUpdatedTime": "2026-12-14T09:36:03.000Z",
-    "fetchedAt": "2026-12-14T16:51:34.038223+07:00"
+    "fetchedAt": "2026-12-14T17:02:21.487385+07:00"
   }
 ]
