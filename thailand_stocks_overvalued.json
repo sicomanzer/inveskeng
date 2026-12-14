@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-14T09:36:03.000Z",
     "sourceUpdatedTime": "2026-12-14T09:36:03.000Z",
-    "fetchedAt": "2026-12-14T17:24:29.646424+07:00"
+    "fetchedAt": "2026-12-14T17:35:17.181600+07:00"
   },
   {
     "id": "102683",
@@ -40,7 +40,7 @@
     "currencySymbol": "฿",
     "fairValue": 27.139799118041992,
     "fairValueUpside": -24.400000274181366,
-    "peRatio": 13.829999923706055,
+    "peRatio": 13.869999885559082,
     "evEbitda": 31.904644012451172,
     "marketCap": 78080000000,
     "marketCapFormatted": "78.08B",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-14T09:36:03.000Z",
     "sourceUpdatedTime": "2026-12-14T09:36:03.000Z",
-    "fetchedAt": "2026-12-14T17:24:29.646424+07:00"
+    "fetchedAt": "2026-12-14T17:35:17.181600+07:00"
   },
   {
     "id": "102451",
@@ -70,7 +70,7 @@
     "currencySymbol": "฿",
     "fairValue": 4.637800216674805,
     "fairValueUpside": -24.220000207424164,
-    "peRatio": 26.959999084472656,
+    "peRatio": 27.040000915527344,
     "evEbitda": 14.93392276763916,
     "marketCap": 63950000000,
     "marketCapFormatted": "63.95B",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-14T09:36:03.000Z",
     "sourceUpdatedTime": "2026-12-14T09:36:03.000Z",
-    "fetchedAt": "2026-12-14T17:24:29.646424+07:00"
+    "fetchedAt": "2026-12-14T17:35:17.181600+07:00"
   },
   {
     "id": "1165537",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-14T09:36:03.000Z",
     "sourceUpdatedTime": "2026-12-14T09:36:03.000Z",
-    "fetchedAt": "2026-12-14T17:24:29.646424+07:00"
+    "fetchedAt": "2026-12-14T17:35:17.181600+07:00"
   },
   {
     "id": "1130942",
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-14T09:36:03.000Z",
     "sourceUpdatedTime": "2026-12-14T09:36:03.000Z",
-    "fetchedAt": "2026-12-14T17:24:29.646424+07:00"
+    "fetchedAt": "2026-12-14T17:35:17.181600+07:00"
   },
   {
     "id": "986147",
@@ -160,7 +160,7 @@
     "currencySymbol": "฿",
     "fairValue": 5.435299873352051,
     "fairValueUpside": -19.830000400543213,
-    "peRatio": 26.670000076293945,
+    "peRatio": 26.829999923706055,
     "evEbitda": 21.950761795043945,
     "marketCap": 101550000000,
     "marketCapFormatted": "101.55B",
@@ -177,37 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-14T09:36:03.000Z",
     "sourceUpdatedTime": "2026-12-14T09:36:03.000Z",
-    "fetchedAt": "2026-12-14T17:24:29.646424+07:00"
-  },
-  {
-    "id": "102567",
-    "symbol": "KKP",
-    "name": "Kiatnakin Phatra Bank Public Company Limited",
-    "shortName": "Kiatnakin",
-    "link": "https://www.investing.com/equities/kiatnakin-bank",
-    "price": 106.0,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 87.29100036621094,
-    "fairValueUpside": -17.649999260902405,
-    "peRatio": 10.649999618530273,
-    "evEbitda": null,
-    "marketCap": 91220000000,
-    "marketCapFormatted": "91.22B",
-    "epsGrowth5y": 0.11424321681261063,
-    "changeOneDayPercent": 1.44,
-    "financialHealth": "GOOD",
-    "financialCashFlowHealth": "FAIR",
-    "financialGrowthHealth": "GOOD",
-    "financialProfitabilityHealth": "GREAT",
-    "analystRatings": "BUY",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-14T09:36:03.000Z",
-    "sourceUpdatedTime": "2026-12-14T09:36:03.000Z",
-    "fetchedAt": "2026-12-14T17:24:29.646424+07:00"
+    "fetchedAt": "2026-12-14T17:35:17.181600+07:00"
   },
   {
     "id": "102561",
@@ -220,7 +190,7 @@
     "currencySymbol": "฿",
     "fairValue": 46.605098724365234,
     "fairValueUpside": -16.4000004529953,
-    "peRatio": 58.66999816894531,
+    "peRatio": 58.939998626708984,
     "evEbitda": 30.433528900146484,
     "marketCap": 65900000000,
     "marketCapFormatted": "65.90B",
@@ -237,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-14T09:36:03.000Z",
     "sourceUpdatedTime": "2026-12-14T09:36:03.000Z",
-    "fetchedAt": "2026-12-14T17:24:29.646424+07:00"
+    "fetchedAt": "2026-12-14T17:35:17.181600+07:00"
   },
   {
     "id": "102714",
@@ -250,7 +220,7 @@
     "currencySymbol": "฿",
     "fairValue": 1.2243000268936157,
     "fairValueUpside": -14.980000257492065,
-    "peRatio": 5.789999961853027,
+    "peRatio": 5.829999923706055,
     "evEbitda": 19.18386459350586,
     "marketCap": 25310000000,
     "marketCapFormatted": "25.31B",
@@ -267,7 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-14T09:36:03.000Z",
     "sourceUpdatedTime": "2026-12-14T09:36:03.000Z",
-    "fetchedAt": "2026-12-14T17:24:29.646424+07:00"
+    "fetchedAt": "2026-12-14T17:35:17.181600+07:00"
   },
   {
     "id": "102560",
@@ -280,7 +250,7 @@
     "currencySymbol": "฿",
     "fairValue": 215.65379333496094,
     "fairValueUpside": -13.040000200271606,
-    "peRatio": 11.430000305175781,
+    "peRatio": 11.470000267028809,
     "evEbitda": null,
     "marketCap": 583050000000,
     "marketCapFormatted": "583.05B",
@@ -297,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-14T09:36:03.000Z",
     "sourceUpdatedTime": "2026-12-14T09:36:03.000Z",
-    "fetchedAt": "2026-12-14T17:24:29.646424+07:00"
+    "fetchedAt": "2026-12-14T17:35:17.181600+07:00"
   },
   {
     "id": "102869",
@@ -310,7 +280,7 @@
     "currencySymbol": "฿",
     "fairValue": 3.851099967956543,
     "fairValueUpside": -12.870000302791595,
-    "peRatio": 15.1899995803833,
+    "peRatio": 15.119999885559082,
     "evEbitda": 16.238351821899414,
     "marketCap": 66070000000,
     "marketCapFormatted": "66.07B",
@@ -327,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-14T09:36:03.000Z",
     "sourceUpdatedTime": "2026-12-14T09:36:03.000Z",
-    "fetchedAt": "2026-12-14T17:24:29.646424+07:00"
+    "fetchedAt": "2026-12-14T17:35:17.181600+07:00"
   },
   {
     "id": "986220",
@@ -340,7 +310,7 @@
     "currencySymbol": "฿",
     "fairValue": 12.548999786376953,
     "fairValueUpside": -12.849999964237213,
-    "peRatio": 11.680000305175781,
+    "peRatio": 11.720000267028809,
     "evEbitda": 11.072721481323242,
     "marketCap": 67030000000,
     "marketCapFormatted": "67.03B",
@@ -357,7 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-14T09:36:03.000Z",
     "sourceUpdatedTime": "2026-12-14T09:36:03.000Z",
-    "fetchedAt": "2026-12-14T17:24:29.646424+07:00"
+    "fetchedAt": "2026-12-14T17:35:17.181600+07:00"
   },
   {
     "id": "102751",
@@ -370,7 +340,7 @@
     "currencySymbol": "฿",
     "fairValue": 16.363399505615234,
     "fairValueUpside": -11.069999635219574,
-    "peRatio": 16.270000457763672,
+    "peRatio": 16.450000762939453,
     "evEbitda": 9.006616592407227,
     "marketCap": 28260000000,
     "marketCapFormatted": "28.26B",
@@ -387,6 +357,36 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-14T09:36:03.000Z",
     "sourceUpdatedTime": "2026-12-14T09:36:03.000Z",
-    "fetchedAt": "2026-12-14T17:24:29.646424+07:00"
+    "fetchedAt": "2026-12-14T17:35:17.181600+07:00"
+  },
+  {
+    "id": "1008691",
+    "symbol": "WHAUP",
+    "name": "Wha Utilities and Power PCL",
+    "shortName": "Wha Utilities",
+    "link": "https://www.investing.com/equities/wha-utilities-and-power-pcl",
+    "price": 6.32,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 5.657800197601318,
+    "fairValueUpside": -10.480000078678131,
+    "peRatio": 17.040000915527344,
+    "evEbitda": 14.094317436218262,
+    "marketCap": 24170000000,
+    "marketCapFormatted": "24.17B",
+    "epsGrowth5y": 0.31616318225860596,
+    "changeOneDayPercent": 0.32,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "GOOD",
+    "financialGrowthHealth": "GREAT",
+    "financialProfitabilityHealth": "GOOD",
+    "analystRatings": "STRONG_BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-14T09:36:03.000Z",
+    "sourceUpdatedTime": "2026-12-14T09:36:03.000Z",
+    "fetchedAt": "2026-12-14T17:35:17.181600+07:00"
   }
 ]
