@@ -1,7 +1,7 @@
 {
- "asOf": "2026-12-16T17:03:49.114492+07:00",
- "sourceAsOf": "2026-12-15T23:40:10.697631+07:00",
- "partial": true,
+ "asOf": "2026-12-16T17:34:31.544263+07:00",
+ "sourceAsOf": "2026-12-16T17:34:28.094863+07:00",
+ "partial": false,
  "criteria": {
   "market": "TH",
   "divYieldMin": 5,
@@ -21,11 +21,15 @@
    "sector": "Energy",
    "industry": "Oil & Gas",
    "sourcePrice": 37.5,
-   "sourceChangePercent": -1.06,
+   "sourceChangePercent": 0.0,
    "marketCap": 1060000000000,
    "peRatio": 7.38,
    "pegRatio": 0.08,
    "currency": "THB",
+   "price": 37.5,
+   "changePercent": -1.06,
+   "divYield": 7.47,
+   "avgYield5y": 5.8,
    "dpsLastYear": 2.8,
    "dpsPrevFY": 2.3,
    "divPayments": [
@@ -101,11 +105,7 @@
     "2024",
     "2025"
    ],
-   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00",
-   "price": 37.5,
-   "changePercent": -1.06,
-   "divYield": 7.47,
-   "avgYield5y": 5.8
+   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00"
   },
   {
    "symbol": "KTB",
@@ -115,11 +115,15 @@
    "sector": "Financials",
    "industry": "Banking Services",
    "sourcePrice": 42.599998474121094,
-   "sourceChangePercent": -1.16,
-   "marketCap": 586520000000,
+   "sourceChangePercent": 0.0,
+   "marketCap": 595380000000,
    "peRatio": 12.42,
    "pegRatio": -13.51,
    "currency": "THB",
+   "price": 42.6,
+   "changePercent": -1.16,
+   "divYield": 6.38,
+   "avgYield5y": 3.86,
    "dpsLastYear": 2.72,
    "dpsPrevFY": 2.67,
    "divPayments": [
@@ -175,11 +179,7 @@
     "2024",
     "2025"
    ],
-   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00",
-   "price": 42.6,
-   "changePercent": -1.16,
-   "divYield": 6.38,
-   "avgYield5y": 3.86
+   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00"
   },
   {
    "symbol": "PTTEP",
@@ -189,11 +189,15 @@
    "sector": "Energy",
    "industry": "Oil & Gas",
    "sourcePrice": 139.5,
-   "sourceChangePercent": -0.71,
-   "marketCap": 553410000000,
+   "sourceChangePercent": 0.0,
+   "marketCap": 553810000000,
    "peRatio": 7.42,
    "pegRatio": 0.37,
    "currency": "THB",
+   "price": 139.5,
+   "changePercent": -0.71,
+   "divYield": 6.56,
+   "avgYield5y": 6.14,
    "dpsLastYear": 9.15,
    "dpsPrevFY": 8.75,
    "divPayments": [
@@ -269,11 +273,7 @@
     "2024",
     "2025"
    ],
-   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00",
-   "price": 139.5,
-   "changePercent": -0.71,
-   "divYield": 6.56,
-   "avgYield5y": 6.14
+   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00"
   },
   {
    "symbol": "SCB",
@@ -283,11 +283,15 @@
    "sector": "Financials",
    "industry": "Banking Services",
    "sourcePrice": 151,
-   "sourceChangePercent": -1.63,
-   "marketCap": 516850000000,
+   "sourceChangePercent": 0.0,
+   "marketCap": 508430000000,
    "peRatio": 12.27,
    "pegRatio": -0.87,
    "currency": "THB",
+   "price": 151.0,
+   "changePercent": -1.63,
+   "divYield": 7.47,
+   "avgYield5y": 6.14,
    "dpsLastYear": 11.28,
    "dpsPrevFY": 11.28,
    "divPayments": [
@@ -341,11 +345,7 @@
     "2024",
     "2025"
    ],
-   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00",
-   "price": 151.0,
-   "changePercent": -1.63,
-   "divYield": 7.47,
-   "avgYield5y": 6.14
+   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00"
   },
   {
    "symbol": "BBL",
@@ -355,11 +355,15 @@
    "sector": "Financials",
    "industry": "Banking Services",
    "sourcePrice": 178.5,
-   "sourceChangePercent": -1.11,
+   "sourceChangePercent": 0.0,
    "marketCap": 340730000000,
    "peRatio": 9.03,
    "pegRatio": -0.4,
    "currency": "THB",
+   "price": 178.5,
+   "changePercent": -1.11,
+   "divYield": 5.6,
+   "avgYield5y": 3.69,
    "dpsLastYear": 10.0,
    "dpsPrevFY": 10.0,
    "divPayments": [
@@ -431,11 +435,7 @@
     "2024",
     "2025"
    ],
-   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00",
-   "price": 178.5,
-   "changePercent": -1.11,
-   "divYield": 5.6,
-   "avgYield5y": 3.69
+   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00"
   },
   {
    "symbol": "TISCO",
@@ -445,11 +445,15 @@
    "sector": "Financials",
    "industry": "Banking Services",
    "sourcePrice": 124,
-   "sourceChangePercent": -1.2,
+   "sourceChangePercent": 0.0,
    "marketCap": 99280000000,
    "peRatio": 14.31,
    "pegRatio": 4.53,
    "currency": "THB",
+   "price": 124.0,
+   "changePercent": -1.2,
+   "divYield": 6.25,
+   "avgYield5y": 7.68,
    "dpsLastYear": 7.75,
    "dpsPrevFY": 7.75,
    "divPayments": [
@@ -513,11 +517,7 @@
     "2024",
     "2025"
    ],
-   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00",
-   "price": 124.0,
-   "changePercent": -1.2,
-   "divYield": 6.25,
-   "avgYield5y": 7.68
+   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00"
   },
   {
    "symbol": "KKP",
@@ -527,11 +527,15 @@
    "sector": "Financials",
    "industry": "Banking Services",
    "sourcePrice": 104,
-   "sourceChangePercent": -1.89,
-   "marketCap": 91080000000,
-   "peRatio": 10.74,
+   "sourceChangePercent": 0.0,
+   "marketCap": 89490000000,
+   "peRatio": 10.55,
    "pegRatio": 0.24,
    "currency": "THB",
+   "price": 104.0,
+   "changePercent": -1.89,
+   "divYield": 7.16,
+   "avgYield5y": 5.56,
    "dpsLastYear": 7.45,
    "dpsPrevFY": 5.7,
    "divPayments": [
@@ -603,11 +607,7 @@
     "2024",
     "2025"
    ],
-   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00",
-   "price": 104.0,
-   "changePercent": -1.89,
-   "divYield": 7.16,
-   "avgYield5y": 5.56
+   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00"
   },
   {
    "symbol": "TU",
@@ -617,11 +617,15 @@
    "sector": "Consumer Non-Cyclicals",
    "industry": "Food & Tobacco",
    "sourcePrice": 13.899999618530273,
-   "sourceChangePercent": -3.47,
-   "marketCap": 62850000000,
+   "sourceChangePercent": 0.0,
+   "marketCap": 64700000000,
    "peRatio": 11.31,
    "pegRatio": 2.56,
    "currency": "THB",
+   "price": 13.9,
+   "changePercent": -3.47,
+   "divYield": 5.4,
+   "avgYield5y": 4.86,
    "dpsLastYear": 0.75,
    "dpsPrevFY": 0.7,
    "divPayments": [
@@ -697,11 +701,93 @@
     "2024",
     "2025"
    ],
-   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00",
-   "price": 13.9,
-   "changePercent": -3.47,
-   "divYield": 5.4,
-   "avgYield5y": 4.86
+   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00"
+  },
+  {
+   "symbol": "BCP",
+   "name": "บางจาก คอร์ปอเรชั่น",
+   "pairId": 102425,
+   "path": "/equities/bangchak",
+   "sector": "Energy",
+   "industry": "Oil & Gas",
+   "sourcePrice": 39,
+   "sourceChangePercent": 0.0,
+   "marketCap": 57050000000,
+   "peRatio": 1.86,
+   "pegRatio": 0.0,
+   "currency": "THB",
+   "price": 39.0,
+   "changePercent": -1.02,
+   "divYield": 10.38,
+   "avgYield5y": 4.74,
+   "dpsLastYear": 4.05,
+   "dpsPrevFY": 1.05,
+   "divPayments": [
+    {
+     "date": "2020-03-04",
+     "amount": 0.3
+    },
+    {
+     "date": "2021-03-03",
+     "amount": 0.4
+    },
+    {
+     "date": "2021-09-08",
+     "amount": 1.0
+    },
+    {
+     "date": "2022-03-02",
+     "amount": 1.0
+    },
+    {
+     "date": "2022-08-31",
+     "amount": 1.25
+    },
+    {
+     "date": "2023-03-03",
+     "amount": 1.0
+    },
+    {
+     "date": "2023-09-06",
+     "amount": 0.5
+    },
+    {
+     "date": "2024-03-06",
+     "amount": 1.5
+    },
+    {
+     "date": "2024-09-04",
+     "amount": 0.6
+    },
+    {
+     "date": "2025-03-13",
+     "amount": 0.45
+    },
+    {
+     "date": "2026-03-02",
+     "amount": 1.05
+    },
+    {
+     "date": "2026-09-07",
+     "amount": 3.0
+    }
+   ],
+   "dpsByYear": {
+    "2026": 4.05,
+    "2025": 0.45,
+    "2024": 2.1,
+    "2023": 1.5,
+    "2022": 2.25,
+    "2021": 1.4
+   },
+   "yieldYearsUsed": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00"
   },
   {
    "symbol": "TFG",
@@ -711,11 +797,15 @@
    "sector": "Consumer Non-Cyclicals",
    "industry": "Food & Tobacco",
    "sourcePrice": 9.579999923706055,
-   "sourceChangePercent": -2.24,
+   "sourceChangePercent": 0.0,
    "marketCap": 56870000000,
    "peRatio": 8.61,
    "pegRatio": -1.02,
    "currency": "THB",
+   "price": 9.58,
+   "changePercent": -2.24,
+   "divYield": 7.41,
+   "avgYield5y": 5.96,
    "dpsLastYear": 0.71,
    "dpsPrevFY": 0.71,
    "divPayments": [
@@ -811,97 +901,7 @@
     "2024",
     "2025"
    ],
-   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00",
-   "price": 9.58,
-   "changePercent": -2.24,
-   "divYield": 7.41,
-   "avgYield5y": 5.96
-  },
-  {
-   "symbol": "BCP",
-   "name": "บางจาก คอร์ปอเรชั่น",
-   "pairId": 102425,
-   "path": "/equities/bangchak",
-   "sector": "Energy",
-   "industry": "Oil & Gas",
-   "sourcePrice": 39,
-   "sourceChangePercent": -1.02,
-   "marketCap": 54990000000,
-   "peRatio": 1.79,
-   "pegRatio": 0.0,
-   "currency": "THB",
-   "dpsLastYear": 4.05,
-   "dpsPrevFY": 1.05,
-   "divPayments": [
-    {
-     "date": "2020-03-04",
-     "amount": 0.3
-    },
-    {
-     "date": "2021-03-03",
-     "amount": 0.4
-    },
-    {
-     "date": "2021-09-08",
-     "amount": 1.0
-    },
-    {
-     "date": "2022-03-02",
-     "amount": 1.0
-    },
-    {
-     "date": "2022-08-31",
-     "amount": 1.25
-    },
-    {
-     "date": "2023-03-03",
-     "amount": 1.0
-    },
-    {
-     "date": "2023-09-06",
-     "amount": 0.5
-    },
-    {
-     "date": "2024-03-06",
-     "amount": 1.5
-    },
-    {
-     "date": "2024-09-04",
-     "amount": 0.6
-    },
-    {
-     "date": "2025-03-13",
-     "amount": 0.45
-    },
-    {
-     "date": "2026-03-02",
-     "amount": 1.05
-    },
-    {
-     "date": "2026-09-07",
-     "amount": 3.0
-    }
-   ],
-   "dpsByYear": {
-    "2026": 4.05,
-    "2025": 0.45,
-    "2024": 2.1,
-    "2023": 1.5,
-    "2022": 2.25,
-    "2021": 1.4
-   },
-   "yieldYearsUsed": [
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025"
-   ],
-   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00",
-   "price": 39.0,
-   "changePercent": -1.02,
-   "divYield": 10.38,
-   "avgYield5y": 4.74
+   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00"
   },
   {
    "symbol": "CPNREITu",
@@ -911,21 +911,21 @@
    "sector": "Real Estate",
    "industry": "Residential & Commercial REITs",
    "sourcePrice": 13.25,
-   "sourceChangePercent": 1.92,
-   "marketCap": 47070000000,
+   "sourceChangePercent": 0.0,
+   "marketCap": 47980000000,
    "peRatio": 11.52,
    "pegRatio": 0.15,
    "currency": "THB",
+   "price": 13.25,
+   "changePercent": 0.0,
+   "divYield": null,
+   "avgYield5y": null,
    "dpsLastYear": null,
    "dpsPrevFY": null,
    "divPayments": [],
    "dpsByYear": {},
    "yieldYearsUsed": [],
-   "dividendsAsOf": null,
-   "price": 13.25,
-   "changePercent": 1.92,
-   "divYield": null,
-   "avgYield5y": null
+   "dividendsAsOf": null
   },
   {
    "symbol": "SCCC",
@@ -940,6 +940,10 @@
    "peRatio": 10.92,
    "pegRatio": -0.47,
    "currency": "THB",
+   "price": 153.0,
+   "changePercent": 0.0,
+   "divYield": 7.19,
+   "avgYield5y": 6.54,
    "dpsLastYear": 11.0,
    "dpsPrevFY": 11.0,
    "divPayments": [
@@ -999,11 +1003,7 @@
     "2024",
     "2025"
    ],
-   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00",
-   "price": 153.0,
-   "changePercent": 0.0,
-   "divYield": 7.19,
-   "avgYield5y": 6.54
+   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00"
   },
   {
    "symbol": "LH",
@@ -1013,11 +1013,15 @@
    "sector": "Real Estate",
    "industry": "Real Estate Operations",
    "sourcePrice": 3.619999885559082,
-   "sourceChangePercent": -1.63,
+   "sourceChangePercent": 0.0,
    "marketCap": 43260000000,
    "peRatio": 15.69,
    "pegRatio": -0.31,
    "currency": "THB",
+   "price": 3.62,
+   "changePercent": -1.63,
+   "divYield": 5.52,
+   "avgYield5y": 6.98,
    "dpsLastYear": 0.2,
    "dpsPrevFY": 0.25,
    "divPayments": [
@@ -1093,11 +1097,7 @@
     "2024",
     "2025"
    ],
-   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00",
-   "price": 3.62,
-   "changePercent": -1.63,
-   "divYield": 5.52,
-   "avgYield5y": 6.98
+   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00"
   },
   {
    "symbol": "BKIH",
@@ -1112,6 +1112,10 @@
    "peRatio": null,
    "pegRatio": 0.28,
    "currency": "THB",
+   "price": 398.0,
+   "changePercent": 0.0,
+   "divYield": 6.09,
+   "avgYield5y": 4.76,
    "dpsLastYear": 24.25,
    "dpsPrevFY": 22.75,
    "divPayments": [
@@ -1161,11 +1165,7 @@
     "2024",
     "2025"
    ],
-   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00",
-   "price": 398.0,
-   "changePercent": 0.0,
-   "divYield": 6.09,
-   "avgYield5y": 4.76
+   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00"
   },
   {
    "symbol": "TTW",
@@ -1175,11 +1175,15 @@
    "sector": "Utilities",
    "industry": "Water & Related Utilities",
    "sourcePrice": 9.899999618530273,
-   "sourceChangePercent": 1.02,
-   "marketCap": 36990000000,
+   "sourceChangePercent": 0.0,
+   "marketCap": 39500000000,
    "peRatio": 13.31,
    "pegRatio": -1.87,
    "currency": "THB",
+   "price": 9.9,
+   "changePercent": 1.02,
+   "divYield": 6.06,
+   "avgYield5y": 6.34,
    "dpsLastYear": 0.6,
    "dpsPrevFY": 0.6,
    "divPayments": [
@@ -1255,11 +1259,7 @@
     "2024",
     "2025"
    ],
-   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00",
-   "price": 9.9,
-   "changePercent": 1.02,
-   "divYield": 6.06,
-   "avgYield5y": 6.34
+   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00"
   },
   {
    "symbol": "RCL",
@@ -1269,11 +1269,15 @@
    "sector": "Industrials",
    "industry": "Freight & Logistics Services",
    "sourcePrice": 38,
-   "sourceChangePercent": -0.26,
+   "sourceChangePercent": 0.0,
    "marketCap": 31490000000,
    "peRatio": 3.61,
    "pegRatio": -0.37,
    "currency": "THB",
+   "price": 38.0,
+   "changePercent": -0.26,
+   "divYield": 6.58,
+   "avgYield5y": 11.56,
    "dpsLastYear": 2.5,
    "dpsPrevFY": 2.5,
    "divPayments": [
@@ -1361,11 +1365,7 @@
     "2024",
     "2025"
    ],
-   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00",
-   "price": 38.0,
-   "changePercent": -0.26,
-   "divYield": 6.58,
-   "avgYield5y": 11.56
+   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00"
   },
   {
    "symbol": "SPALI",
@@ -1375,11 +1375,15 @@
    "sector": "Real Estate",
    "industry": "Real Estate Operations",
    "sourcePrice": 15.149999618530273,
-   "sourceChangePercent": -0.66,
+   "sourceChangePercent": 0.0,
    "marketCap": 28820000000,
    "peRatio": 6.79,
    "pegRatio": -0.92,
    "currency": "THB",
+   "price": 15.15,
+   "changePercent": -0.66,
+   "divYield": 8.25,
+   "avgYield5y": 6.76,
    "dpsLastYear": 1.25,
    "dpsPrevFY": 1.25,
    "divPayments": [
@@ -1455,11 +1459,7 @@
     "2024",
     "2025"
    ],
-   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00",
-   "price": 15.15,
-   "changePercent": -0.66,
-   "divYield": 8.25,
-   "avgYield5y": 6.76
+   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00"
   },
   {
    "symbol": "STA",
@@ -1469,11 +1469,15 @@
    "sector": "Consumer Cyclicals",
    "industry": "Automobiles & Auto Parts",
    "sourcePrice": 17.950000762939453,
-   "sourceChangePercent": -2.45,
+   "sourceChangePercent": 0.0,
    "marketCap": 27570000000,
    "peRatio": 16.04,
    "pegRatio": 0.01,
    "currency": "THB",
+   "price": 17.95,
+   "changePercent": -2.45,
+   "divYield": 5.57,
+   "avgYield5y": 8.94,
    "dpsLastYear": 1.0,
    "dpsPrevFY": 0.5,
    "divPayments": [
@@ -1545,11 +1549,7 @@
     "2024",
     "2025"
    ],
-   "dividendsAsOf": "2026-12-11T17:58:55.149506+00:00",
-   "price": 17.95,
-   "changePercent": -2.45,
-   "divYield": 5.57,
-   "avgYield5y": 8.94
+   "dividendsAsOf": "2026-12-11T17:58:55.149506+00:00"
   },
   {
    "symbol": "AP",
@@ -1559,11 +1559,15 @@
    "sector": "Real Estate",
    "industry": "Real Estate Operations",
    "sourcePrice": 8.420000076293945,
-   "sourceChangePercent": 0.24,
+   "sourceChangePercent": 0.0,
    "marketCap": 26490000000,
    "peRatio": 5.93,
    "pegRatio": 1.72,
    "currency": "THB",
+   "price": 8.42,
+   "changePercent": 0.24,
+   "divYield": 6.18,
+   "avgYield5y": 6.08,
    "dpsLastYear": 0.52,
    "dpsPrevFY": 0.52,
    "divPayments": [
@@ -1611,11 +1615,7 @@
     "2024",
     "2025"
    ],
-   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00",
-   "price": 8.42,
-   "changePercent": 0.24,
-   "divYield": 6.18,
-   "avgYield5y": 6.08
+   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00"
   },
   {
    "symbol": "TVO_n",
@@ -1625,21 +1625,21 @@
    "sector": "Consumer Non-Cyclicals",
    "industry": "Food & Tobacco",
    "sourcePrice": 28.100000381469727,
-   "sourceChangePercent": -1.06,
-   "marketCap": 25260000000,
+   "sourceChangePercent": 0.0,
+   "marketCap": 24990000000,
    "peRatio": 8.69,
    "pegRatio": 0.63,
    "currency": "THB",
+   "price": 28.1,
+   "changePercent": 0.0,
+   "divYield": null,
+   "avgYield5y": null,
    "dpsLastYear": null,
    "dpsPrevFY": null,
    "divPayments": [],
    "dpsByYear": {},
    "yieldYearsUsed": [],
-   "dividendsAsOf": null,
-   "price": 28.1,
-   "changePercent": -1.06,
-   "divYield": null,
-   "avgYield5y": null
+   "dividendsAsOf": null
   },
   {
    "symbol": "TVO",
@@ -1649,11 +1649,15 @@
    "sector": "Consumer Non-Cyclicals",
    "industry": "Food & Tobacco",
    "sourcePrice": 28.100000381469727,
-   "sourceChangePercent": -1.06,
+   "sourceChangePercent": 0.0,
    "marketCap": 24990000000,
    "peRatio": 8.85,
    "pegRatio": 0.63,
    "currency": "THB",
+   "price": 28.1,
+   "changePercent": -1.06,
+   "divYield": 7.37,
+   "avgYield5y": 5.82,
    "dpsLastYear": 2.07,
    "dpsPrevFY": 1.97,
    "divPayments": [
@@ -1725,11 +1729,7 @@
     "2024",
     "2025"
    ],
-   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00",
-   "price": 28.1,
-   "changePercent": -1.06,
-   "divYield": 7.37,
-   "avgYield5y": 5.82
+   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00"
   },
   {
    "symbol": "SIRI",
@@ -1739,11 +1739,15 @@
    "sector": "Real Estate",
    "industry": "Real Estate Operations",
    "sourcePrice": 1.4199999570846558,
-   "sourceChangePercent": -1.39,
+   "sourceChangePercent": 0.0,
    "marketCap": 24960000000,
    "peRatio": 5.75,
    "pegRatio": 0.59,
    "currency": "THB",
+   "price": 1.42,
+   "changePercent": -1.39,
+   "divYield": 9.15,
+   "avgYield5y": 7.99,
    "dpsLastYear": 0.13,
    "dpsPrevFY": 0.13,
    "divPayments": [
@@ -1811,11 +1815,7 @@
     "2024",
     "2025"
    ],
-   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00",
-   "price": 1.42,
-   "changePercent": -1.39,
-   "divYield": 9.15,
-   "avgYield5y": 7.99
+   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00"
   },
   {
    "symbol": "STGT",
@@ -1825,11 +1825,15 @@
    "sector": "Healthcare",
    "industry": "Healthcare Equipment & Supplies",
    "sourcePrice": 8.600000381469727,
-   "sourceChangePercent": -0.46,
-   "marketCap": 23760000000,
+   "sourceChangePercent": 0.0,
+   "marketCap": 23650000000,
    "peRatio": 32.56,
    "pegRatio": -1.69,
    "currency": "THB",
+   "price": 8.6,
+   "changePercent": -0.46,
+   "divYield": 8.72,
+   "avgYield5y": 9.12,
    "dpsLastYear": 0.75,
    "dpsPrevFY": 0.5,
    "divPayments": [
@@ -1897,11 +1901,7 @@
     "2024",
     "2025"
    ],
-   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00",
-   "price": 8.6,
-   "changePercent": -0.46,
-   "divYield": 8.72,
-   "avgYield5y": 9.12
+   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00"
   },
   {
    "symbol": "ICHI",
@@ -1911,11 +1911,15 @@
    "sector": "Consumer Non-Cyclicals",
    "industry": "Beverages",
    "sourcePrice": 16.600000381469727,
-   "sourceChangePercent": 0.61,
+   "sourceChangePercent": 0.0,
    "marketCap": 21580000000,
    "peRatio": 16.75,
    "pegRatio": 3.33,
    "currency": "THB",
+   "price": 16.6,
+   "changePercent": 0.61,
+   "divYield": 6.02,
+   "avgYield5y": 6.35,
    "dpsLastYear": 1.0,
    "dpsPrevFY": 1.1,
    "divPayments": [
@@ -1979,11 +1983,7 @@
     "2024",
     "2025"
    ],
-   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00",
-   "price": 16.6,
-   "changePercent": 0.61,
-   "divYield": 6.02,
-   "avgYield5y": 6.35
+   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00"
   },
   {
    "symbol": "BAM",
@@ -1993,11 +1993,15 @@
    "sector": "Financials",
    "industry": "Investment Banking & Investment Services",
    "sourcePrice": 6.320000171661377,
-   "sourceChangePercent": -0.63,
-   "marketCap": 20560000000,
+   "sourceChangePercent": 0.0,
+   "marketCap": 20430000000,
    "peRatio": 26.24,
    "pegRatio": -0.41,
    "currency": "THB",
+   "price": 6.32,
+   "changePercent": -0.63,
+   "divYield": 7.91,
+   "avgYield5y": 4.64,
    "dpsLastYear": 0.5,
    "dpsPrevFY": 0.5,
    "divPayments": [
@@ -2045,11 +2049,7 @@
     "2024",
     "2025"
    ],
-   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00",
-   "price": 6.32,
-   "changePercent": -0.63,
-   "divYield": 7.91,
-   "avgYield5y": 4.64
+   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00"
   },
   {
    "symbol": "IMPACTu",
@@ -2059,21 +2059,21 @@
    "sector": "Real Estate",
    "industry": "Residential & Commercial REITs",
    "sourcePrice": 13.25,
-   "sourceChangePercent": 1.15,
+   "sourceChangePercent": 0.0,
    "marketCap": 19640000000,
    "peRatio": 16.07,
    "pegRatio": 1.35,
    "currency": "THB",
+   "price": 13.25,
+   "changePercent": 0.0,
+   "divYield": null,
+   "avgYield5y": null,
    "dpsLastYear": null,
    "dpsPrevFY": null,
    "divPayments": [],
    "dpsByYear": {},
    "yieldYearsUsed": [],
-   "dividendsAsOf": null,
-   "price": 13.25,
-   "changePercent": 1.15,
-   "divYield": null,
-   "avgYield5y": null
+   "dividendsAsOf": null
   },
   {
    "symbol": "PRM",
@@ -2083,11 +2083,15 @@
    "sector": "Energy",
    "industry": "Oil & Gas Related Equipment and Services",
    "sourcePrice": 8.600000381469727,
-   "sourceChangePercent": 0.7,
+   "sourceChangePercent": 0.0,
    "marketCap": 19090000000,
    "peRatio": 8.67,
    "pegRatio": 3.2,
    "currency": "THB",
+   "price": 8.6,
+   "changePercent": 0.7,
+   "divYield": 8.14,
+   "avgYield5y": 5.51,
    "dpsLastYear": 0.7,
    "dpsPrevFY": 0.5,
    "divPayments": [
@@ -2167,11 +2171,7 @@
     "2024",
     "2025"
    ],
-   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00",
-   "price": 8.6,
-   "changePercent": 0.7,
-   "divYield": 8.14,
-   "avgYield5y": 5.51
+   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00"
   },
   {
    "symbol": "STANLY",
@@ -2181,11 +2181,15 @@
    "sector": "Consumer Cyclicals",
    "industry": "Automobiles & Auto Parts",
    "sourcePrice": 233,
-   "sourceChangePercent": -1.27,
+   "sourceChangePercent": 0.0,
    "marketCap": 17850000000,
    "peRatio": 9.56,
    "pegRatio": 1.31,
    "currency": "THB",
+   "price": 233.0,
+   "changePercent": -1.27,
+   "divYield": 11.59,
+   "avgYield5y": 7.65,
    "dpsLastYear": 27.0,
    "dpsPrevFY": 20.0,
    "divPayments": [
@@ -2241,11 +2245,7 @@
     "2024",
     "2025"
    ],
-   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00",
-   "price": 233.0,
-   "changePercent": -1.27,
-   "divYield": 11.59,
-   "avgYield5y": 7.65
+   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00"
   },
   {
    "symbol": "AYUD",
@@ -2255,11 +2255,15 @@
    "sector": "Financials",
    "industry": "Insurance",
    "sourcePrice": 41.5,
-   "sourceChangePercent": 1.22,
+   "sourceChangePercent": 0.0,
    "marketCap": 16150000000,
    "peRatio": 5.69,
    "pegRatio": -6.73,
    "currency": "THB",
+   "price": 41.5,
+   "changePercent": 1.22,
+   "divYield": 6.19,
+   "avgYield5y": 7.28,
    "dpsLastYear": 2.57,
    "dpsPrevFY": 2.32,
    "divPayments": [
@@ -2335,11 +2339,7 @@
     "2024",
     "2025"
    ],
-   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00",
-   "price": 41.5,
-   "changePercent": 1.22,
-   "divYield": 6.19,
-   "avgYield5y": 7.28
+   "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00"
   },
   {
    "symbol": "TIPH",
@@ -2349,11 +2349,15 @@
    "sector": "Financials",
    "industry": "Insurance",
    "sourcePrice": 24.799999237060547,
-   "sourceChangePercent": 0.61,
-   "marketCap": 14650000000,
+   "sourceChangePercent": 0.0,
+   "marketCap": 14740000000,
    "peRatio": 11.89,
    "pegRatio": -6.17,
    "currency": "THB",
+   "price": 24.8,
+   "changePercent": 0.61,
+   "divYield": 6.05,
+   "avgYield5y": 5.79,
    "dpsLastYear": 1.5,
    "dpsPrevFY": 1.5,
    "divPayments": [
@@ -2411,11 +2415,7 @@
     "2024",
     "2025"
    ],
-   "dividendsAsOf": "2026-12-15T16:40:11.097718+00:00",
-   "price": 24.8,
-   "changePercent": 0.61,
-   "divYield": 6.05,
-   "avgYield5y": 5.79
+   "dividendsAsOf": "2026-12-15T16:40:11.097718+00:00"
   }
  ]
 }
