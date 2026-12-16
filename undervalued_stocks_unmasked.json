@@ -27,7 +27,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T04:18:49.613520+07:00"
+    "fetchedAt": "2026-12-17T04:39:42.149204+07:00"
   },
   {
     "id": "6448",
@@ -57,7 +57,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T04:18:49.613520+07:00"
+    "fetchedAt": "2026-12-17T04:39:42.149204+07:00"
   },
   {
     "id": "8042",
@@ -69,7 +69,7 @@
     "currency": "USD",
     "currencySymbol": "$",
     "fairValue": 39.36,
-    "fairValueUpside": 71.34,
+    "fairValueUpside": 71.26,
     "peRatio": 3.46,
     "evEbitda": 8.62,
     "marketCap": 11840000000,
@@ -87,7 +87,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T04:18:49.613520+07:00"
+    "fetchedAt": "2026-12-17T04:39:42.149204+07:00"
   },
   {
     "id": "6373",
@@ -117,7 +117,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T04:18:49.613520+07:00"
+    "fetchedAt": "2026-12-17T04:39:42.149204+07:00"
   },
   {
     "id": "41239",
@@ -129,7 +129,7 @@
     "currency": "USD",
     "currencySymbol": "$",
     "fairValue": 127.38,
-    "fairValueUpside": 67.83,
+    "fairValueUpside": 67.81,
     "peRatio": 54.81,
     "evEbitda": 23.33,
     "marketCap": 78790000000,
@@ -147,7 +147,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T04:18:49.613520+07:00"
+    "fetchedAt": "2026-12-17T04:39:42.149204+07:00"
   },
   {
     "id": "32341",
@@ -159,7 +159,7 @@
     "currency": "USD",
     "currencySymbol": "$",
     "fairValue": 242.79,
-    "fairValueUpside": 65.94,
+    "fairValueUpside": 66.01,
     "peRatio": 18.37,
     "evEbitda": 9.18,
     "marketCap": 7460000000,
@@ -177,37 +177,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T04:18:49.613520+07:00"
-  },
-  {
-    "id": "8294",
-    "symbol": "CRM",
-    "name": "Salesforce Inc",
-    "shortName": "Salesforce Inc",
-    "link": "https://www.investing.com/equities/salesforce-com",
-    "price": 156.77,
-    "currency": "USD",
-    "currencySymbol": "$",
-    "fairValue": 252.04,
-    "fairValueUpside": 60.88,
-    "peRatio": 14.16,
-    "evEbitda": 11.74,
-    "marketCap": 124790000000,
-    "marketCapFormatted": "124.79 พันล้าน",
-    "epsGrowth5y": 2.26,
-    "changeOneDayPercent": -2.69,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "ดี",
-    "financialGrowthHealth": "ดีมาก",
-    "financialProfitabilityHealth": "ดีเยี่ยม",
-    "analystRatings": "ซื้อ",
-    "flagCode": "US",
-    "flagName": "United States",
-    "market": "US",
-    "valuationType": "undervalued",
-    "lastUpdateTime": "2026-12-16T20:59:59.000Z",
-    "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T04:18:49.613520+07:00"
+    "fetchedAt": "2026-12-17T04:39:42.149204+07:00"
   },
   {
     "id": "15828",
@@ -237,7 +207,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T04:18:49.613520+07:00"
+    "fetchedAt": "2026-12-17T04:39:42.149204+07:00"
   },
   {
     "id": "17195",
@@ -267,7 +237,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T04:18:49.613520+07:00"
+    "fetchedAt": "2026-12-17T04:39:42.149204+07:00"
   },
   {
     "id": "32381",
@@ -297,7 +267,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T04:18:49.613520+07:00"
+    "fetchedAt": "2026-12-17T04:39:42.149204+07:00"
   },
   {
     "id": "1220843",
@@ -309,7 +279,7 @@
     "currency": "USD",
     "currencySymbol": "$",
     "fairValue": 37.64,
-    "fairValueUpside": 55.46,
+    "fairValueUpside": 55.39,
     "peRatio": 37.53,
     "evEbitda": 9.33,
     "marketCap": 6000000000,
@@ -327,7 +297,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T04:18:49.613520+07:00"
+    "fetchedAt": "2026-12-17T04:39:42.149204+07:00"
   },
   {
     "id": "7884",
@@ -339,7 +309,7 @@
     "currency": "USD",
     "currencySymbol": "$",
     "fairValue": 340.37,
-    "fairValueUpside": 54.1,
+    "fairValueUpside": 54.08,
     "peRatio": 16.09,
     "evEbitda": 10.69,
     "marketCap": 130480000000,
@@ -357,7 +327,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T04:18:49.613520+07:00"
+    "fetchedAt": "2026-12-17T04:39:42.149204+07:00"
   },
   {
     "id": "39135",
@@ -369,7 +339,7 @@
     "currency": "USD",
     "currencySymbol": "$",
     "fairValue": 265.38,
-    "fairValueUpside": 53.73,
+    "fairValueUpside": 53.77,
     "peRatio": 12.18,
     "evEbitda": 9.13,
     "marketCap": 10890000000,
@@ -387,7 +357,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T04:18:49.613520+07:00"
+    "fetchedAt": "2026-12-17T04:39:42.149204+07:00"
   },
   {
     "id": "39152",
@@ -417,7 +387,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T04:18:49.613520+07:00"
+    "fetchedAt": "2026-12-17T04:39:42.149204+07:00"
   },
   {
     "id": "32524",
@@ -429,7 +399,7 @@
     "currency": "USD",
     "currencySymbol": "$",
     "fairValue": 118.85,
-    "fairValueUpside": 51.82,
+    "fairValueUpside": 51.88,
     "peRatio": 18.05,
     "evEbitda": 6.4,
     "marketCap": 9240000000,
@@ -447,7 +417,37 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T04:18:49.613520+07:00"
+    "fetchedAt": "2026-12-17T04:39:42.149204+07:00"
+  },
+  {
+    "id": "6516",
+    "symbol": "CMCSA",
+    "name": "Comcast Corp",
+    "shortName": "Comcast",
+    "link": "https://www.investing.com/equities/comcast-corp-new",
+    "price": 25.59,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "fairValue": 38.83,
+    "fairValueUpside": 51.75,
+    "peRatio": 8.14,
+    "evEbitda": 4.94,
+    "marketCap": 90800000000,
+    "marketCapFormatted": "90.8 พันล้าน",
+    "epsGrowth5y": 0.35,
+    "changeOneDayPercent": -0.78,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "มูลค่าตามจริง",
+    "financialGrowthHealth": "มูลค่าตามจริง",
+    "financialProfitabilityHealth": "ดีมาก",
+    "analystRatings": "ถือหุ้นไว้",
+    "flagCode": "US",
+    "flagName": "United States",
+    "market": "US",
+    "valuationType": "undervalued",
+    "lastUpdateTime": "2026-12-16T20:59:59.000Z",
+    "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
+    "fetchedAt": "2026-12-17T04:39:42.149204+07:00"
   },
   {
     "id": "32361",
@@ -477,7 +477,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T04:18:49.613520+07:00"
+    "fetchedAt": "2026-12-17T04:39:42.149204+07:00"
   },
   {
     "id": "32331",
@@ -489,7 +489,7 @@
     "currency": "USD",
     "currencySymbol": "$",
     "fairValue": 52.92,
-    "fairValueUpside": 51.45,
+    "fairValueUpside": 51.41,
     "peRatio": 6.43,
     "evEbitda": 3.45,
     "marketCap": 7070000000,
@@ -507,7 +507,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T04:18:49.613520+07:00"
+    "fetchedAt": "2026-12-17T04:39:42.149204+07:00"
   },
   {
     "id": "41176",
@@ -519,7 +519,7 @@
     "currency": "USD",
     "currencySymbol": "$",
     "fairValue": 114.78,
-    "fairValueUpside": 50.26,
+    "fairValueUpside": 50.3,
     "peRatio": 13.04,
     "evEbitda": 10.12,
     "marketCap": 31030000000,
@@ -537,7 +537,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T04:18:49.613520+07:00"
+    "fetchedAt": "2026-12-17T04:39:42.149204+07:00"
   },
   {
     "id": "6370",
@@ -567,7 +567,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T04:18:49.613520+07:00"
+    "fetchedAt": "2026-12-17T04:39:42.149204+07:00"
   },
   {
     "id": "956170",
@@ -597,7 +597,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T04:18:49.613520+07:00"
+    "fetchedAt": "2026-12-17T04:39:42.149204+07:00"
   },
   {
     "id": "40062",
@@ -627,7 +627,37 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T04:18:49.613520+07:00"
+    "fetchedAt": "2026-12-17T04:39:42.149204+07:00"
+  },
+  {
+    "id": "39251",
+    "symbol": "LYB",
+    "name": "LyondellBasell Industries NV Class A",
+    "shortName": "LyondellBasell Industries A",
+    "link": "https://www.investing.com/equities/lyondellbasell-industries",
+    "price": 44.88,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "fairValue": 66.53,
+    "fairValueUpside": 48.25,
+    "peRatio": 10.79,
+    "evEbitda": 5.22,
+    "marketCap": 14500000000,
+    "marketCapFormatted": "14.5 พันล้าน",
+    "epsGrowth5y": -0.23,
+    "changeOneDayPercent": -3.32,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "ดี",
+    "financialGrowthHealth": "มูลค่าตามจริง",
+    "financialProfitabilityHealth": "ดีมาก",
+    "analystRatings": "ถือหุ้นไว้",
+    "flagCode": "US",
+    "flagName": "United States",
+    "market": "US",
+    "valuationType": "undervalued",
+    "lastUpdateTime": "2026-12-16T20:59:59.000Z",
+    "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
+    "fetchedAt": "2026-12-17T04:39:42.149204+07:00"
   },
   {
     "id": "6454",
@@ -657,7 +687,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T04:18:49.613520+07:00"
+    "fetchedAt": "2026-12-17T04:39:42.149204+07:00"
   },
   {
     "id": "6480",
@@ -687,7 +717,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T04:18:49.613520+07:00"
+    "fetchedAt": "2026-12-17T04:39:42.149204+07:00"
   },
   {
     "id": "1115848",
@@ -699,7 +729,7 @@
     "currency": "USD",
     "currencySymbol": "$",
     "fairValue": 85.09,
-    "fairValueUpside": 45.97,
+    "fairValueUpside": 45.95,
     "peRatio": 34.5,
     "evEbitda": 14.96,
     "marketCap": 119020000000,
@@ -717,7 +747,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T04:18:49.613520+07:00"
+    "fetchedAt": "2026-12-17T04:39:42.149204+07:00"
   },
   {
     "id": "13569",
@@ -747,7 +777,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T04:18:49.613520+07:00"
+    "fetchedAt": "2026-12-17T04:39:42.149204+07:00"
   },
   {
     "id": "13850",
@@ -759,7 +789,7 @@
     "currency": "USD",
     "currencySymbol": "$",
     "fairValue": 26.45,
-    "fairValueUpside": 45.41,
+    "fairValueUpside": 45.33,
     "peRatio": 19.99,
     "evEbitda": 9.12,
     "marketCap": 10020000000,
@@ -777,7 +807,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T04:18:49.613520+07:00"
+    "fetchedAt": "2026-12-17T04:39:42.149204+07:00"
   },
   {
     "id": "7889",
@@ -789,7 +819,7 @@
     "currency": "USD",
     "currencySymbol": "$",
     "fairValue": 358.03,
-    "fairValueUpside": 44.75,
+    "fairValueUpside": 44.72,
     "peRatio": 10.96,
     "evEbitda": 5.76,
     "marketCap": 65150000000,
@@ -807,37 +837,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T04:18:49.613520+07:00"
-  },
-  {
-    "id": "39277",
-    "symbol": "GPN",
-    "name": "Global Payments Inc",
-    "shortName": "Global Payments",
-    "link": "https://www.investing.com/equities/global-payments",
-    "price": 85.04,
-    "currency": "USD",
-    "currencySymbol": "$",
-    "fairValue": 121.24,
-    "fairValueUpside": 42.59,
-    "peRatio": 165.48,
-    "evEbitda": 8.48,
-    "marketCap": 22510000000,
-    "marketCapFormatted": "22.51 พันล้าน",
-    "epsGrowth5y": 1.74,
-    "changeOneDayPercent": -0.16,
-    "financialHealth": "มูลค่าตามจริง",
-    "financialCashFlowHealth": "มูลค่าตามจริง",
-    "financialGrowthHealth": "แย่",
-    "financialProfitabilityHealth": "มูลค่าตามจริง",
-    "analystRatings": "ซื้อ",
-    "flagCode": "US",
-    "flagName": "United States",
-    "market": "US",
-    "valuationType": "undervalued",
-    "lastUpdateTime": "2026-12-16T20:59:59.000Z",
-    "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T04:18:49.613520+07:00"
+    "fetchedAt": "2026-12-17T04:39:42.149204+07:00"
   },
   {
     "id": "16942",
@@ -867,7 +867,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T04:18:49.613520+07:00"
+    "fetchedAt": "2026-12-17T04:39:42.149204+07:00"
   },
   {
     "id": "6449",
@@ -897,6 +897,6 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T04:18:49.613520+07:00"
+    "fetchedAt": "2026-12-17T04:39:42.149204+07:00"
   }
 ]
