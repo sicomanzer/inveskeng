@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-17T02:07:08.206742+07:00",
- "sourceAsOf": "2026-12-17T02:07:04.545882+07:00",
+ "asOf": "2026-12-17T02:37:22.680238+07:00",
+ "sourceAsOf": "2026-12-17T02:37:19.212490+07:00",
  "partial": false,
  "criteria": {
   "market": "TH",
@@ -1618,30 +1618,6 @@
    "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00"
   },
   {
-   "symbol": "TVO_n",
-   "name": "น้ำมันพืชไทย",
-   "pairId": 1140499,
-   "path": "/equities/thai-vegetable-oil-pcl",
-   "sector": "Consumer Non-Cyclicals",
-   "industry": "Food & Tobacco",
-   "sourcePrice": 28.100000381469727,
-   "sourceChangePercent": -1.06,
-   "marketCap": 24990000000,
-   "peRatio": 8.69,
-   "pegRatio": 0.63,
-   "currency": "THB",
-   "price": 28.1,
-   "changePercent": -1.06,
-   "divYield": null,
-   "avgYield5y": null,
-   "dpsLastYear": null,
-   "dpsPrevFY": null,
-   "divPayments": [],
-   "dpsByYear": {},
-   "yieldYearsUsed": [],
-   "dividendsAsOf": null
-  },
-  {
    "symbol": "TVO",
    "name": "น้ำมันพืชไทย",
    "pairId": 102809,
@@ -1730,6 +1706,30 @@
     "2025"
    ],
    "dividendsAsOf": "2026-12-16T09:01:19.494754+00:00"
+  },
+  {
+   "symbol": "TVO_n",
+   "name": "น้ำมันพืชไทย",
+   "pairId": 1140499,
+   "path": "/equities/thai-vegetable-oil-pcl",
+   "sector": "Consumer Non-Cyclicals",
+   "industry": "Food & Tobacco",
+   "sourcePrice": 28.100000381469727,
+   "sourceChangePercent": -1.06,
+   "marketCap": 24990000000,
+   "peRatio": 8.69,
+   "pegRatio": 0.63,
+   "currency": "THB",
+   "price": 28.1,
+   "changePercent": -1.06,
+   "divYield": null,
+   "avgYield5y": null,
+   "dpsLastYear": null,
+   "dpsPrevFY": null,
+   "divPayments": [],
+   "dpsByYear": {},
+   "yieldYearsUsed": [],
+   "dividendsAsOf": null
   },
   {
    "symbol": "SIRI",
