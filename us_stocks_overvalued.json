@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-15T20:59:59.000Z",
-    "fetchedAt": "2026-12-16T18:05:47.685978+07:00"
+    "fetchedAt": "2026-12-16T18:49:00.057491+07:00"
   },
   {
     "id": "13994",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-15T20:59:59.000Z",
-    "fetchedAt": "2026-12-16T18:05:47.685978+07:00"
+    "fetchedAt": "2026-12-16T18:49:00.057491+07:00"
   },
   {
     "id": "41268",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-15T20:59:59.000Z",
-    "fetchedAt": "2026-12-16T18:05:47.685978+07:00"
+    "fetchedAt": "2026-12-16T18:49:00.057491+07:00"
   },
   {
     "id": "1169889",
@@ -98,8 +98,8 @@
     "price": 57.02,
     "currency": "USD",
     "currencySymbol": "$",
-    "fairValue": 36.37,
-    "fairValueUpside": -36.21,
+    "fairValue": 36.38,
+    "fairValueUpside": -36.2,
     "peRatio": -155.53,
     "evEbitda": -178.61,
     "marketCap": 36040000000,
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-15T20:59:59.000Z",
-    "fetchedAt": "2026-12-16T18:05:47.685978+07:00"
+    "fetchedAt": "2026-12-16T18:49:00.057491+07:00"
   },
   {
     "id": "1114321",
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-15T20:59:59.000Z",
-    "fetchedAt": "2026-12-16T18:05:47.685978+07:00"
+    "fetchedAt": "2026-12-16T18:49:00.057491+07:00"
   },
   {
     "id": "13852",
@@ -177,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-15T20:59:59.000Z",
-    "fetchedAt": "2026-12-16T18:05:47.685978+07:00"
+    "fetchedAt": "2026-12-16T18:49:00.057491+07:00"
   },
   {
     "id": "261",
@@ -207,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-15T20:59:59.000Z",
-    "fetchedAt": "2026-12-16T18:05:47.685978+07:00"
+    "fetchedAt": "2026-12-16T18:49:00.057491+07:00"
   },
   {
     "id": "13848",
@@ -237,7 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-15T20:59:59.000Z",
-    "fetchedAt": "2026-12-16T18:05:47.685978+07:00"
+    "fetchedAt": "2026-12-16T18:49:00.057491+07:00"
   },
   {
     "id": "13067",
@@ -267,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-15T20:59:59.000Z",
-    "fetchedAt": "2026-12-16T18:05:47.685978+07:00"
+    "fetchedAt": "2026-12-16T18:49:00.057491+07:00"
   },
   {
     "id": "20299",
@@ -297,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-15T20:59:59.000Z",
-    "fetchedAt": "2026-12-16T18:05:47.685978+07:00"
+    "fetchedAt": "2026-12-16T18:49:00.057491+07:00"
   },
   {
     "id": "7997",
@@ -327,7 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-15T20:59:59.000Z",
-    "fetchedAt": "2026-12-16T18:05:47.685978+07:00"
+    "fetchedAt": "2026-12-16T18:49:00.057491+07:00"
   },
   {
     "id": "20486",
@@ -357,7 +357,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-15T20:59:59.000Z",
-    "fetchedAt": "2026-12-16T18:05:47.685978+07:00"
+    "fetchedAt": "2026-12-16T18:49:00.057491+07:00"
+  },
+  {
+    "id": "8193",
+    "symbol": "GE",
+    "name": "GE Aerospace",
+    "shortName": "GE Aerospace",
+    "link": "https://www.investing.com/equities/general-electric",
+    "price": 329.15,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "fairValue": 264.24,
+    "fairValueUpside": -19.72,
+    "peRatio": 37.84,
+    "evEbitda": 28.47,
+    "marketCap": 340130000000,
+    "marketCapFormatted": "340.13 พันล้าน",
+    "epsGrowth5y": -1.27,
+    "changeOneDayPercent": -2.73,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "มูลค่าตามจริง",
+    "financialGrowthHealth": "ดีมาก",
+    "financialProfitabilityHealth": "ดีเยี่ยม",
+    "analystRatings": "ซื้อทันที",
+    "flagCode": "US",
+    "flagName": "United States",
+    "market": "US",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-15T20:59:59.000Z",
+    "sourceUpdatedTime": "2026-12-15T20:59:59.000Z",
+    "fetchedAt": "2026-12-16T18:49:00.057491+07:00"
   },
   {
     "id": "8158",
@@ -387,7 +417,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-15T20:59:59.000Z",
-    "fetchedAt": "2026-12-16T18:05:47.685978+07:00"
+    "fetchedAt": "2026-12-16T18:49:00.057491+07:00"
   },
   {
     "id": "13866",
@@ -417,7 +447,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-15T20:59:59.000Z",
-    "fetchedAt": "2026-12-16T18:05:47.685978+07:00"
+    "fetchedAt": "2026-12-16T18:49:00.057491+07:00"
   },
   {
     "id": "7881",
@@ -447,7 +477,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-15T20:59:59.000Z",
-    "fetchedAt": "2026-12-16T18:05:47.685978+07:00"
+    "fetchedAt": "2026-12-16T18:49:00.057491+07:00"
   },
   {
     "id": "20164",
@@ -477,7 +507,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-15T20:59:59.000Z",
-    "fetchedAt": "2026-12-16T18:05:47.685978+07:00"
+    "fetchedAt": "2026-12-16T18:49:00.057491+07:00"
   },
   {
     "id": "255",
@@ -507,37 +537,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-15T20:59:59.000Z",
-    "fetchedAt": "2026-12-16T18:05:47.685978+07:00"
-  },
-  {
-    "id": "6408",
-    "symbol": "AAPL",
-    "name": "Apple Inc",
-    "shortName": "Apple",
-    "link": "https://www.investing.com/equities/apple-computer-inc",
-    "price": 327.68,
-    "currency": "USD",
-    "currencySymbol": "$",
-    "fairValue": 277.17,
-    "fairValueUpside": -15.41,
-    "peRatio": 36.72,
-    "evEbitda": 28.45,
-    "marketCap": 4760000000000,
-    "marketCapFormatted": "4.76 ล้านล้าน",
-    "epsGrowth5y": 0.14,
-    "changeOneDayPercent": -1.5,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "ดี",
-    "financialGrowthHealth": "ดีมาก",
-    "financialProfitabilityHealth": "ดีเยี่ยม",
-    "analystRatings": "ซื้อ",
-    "flagCode": "US",
-    "flagName": "United States",
-    "market": "US",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-15T20:59:59.000Z",
-    "sourceUpdatedTime": "2026-12-15T20:59:59.000Z",
-    "fetchedAt": "2026-12-16T18:05:47.685978+07:00"
+    "fetchedAt": "2026-12-16T18:49:00.057491+07:00"
   },
   {
     "id": "7976",
@@ -567,7 +567,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-15T20:59:59.000Z",
-    "fetchedAt": "2026-12-16T18:05:47.685978+07:00"
+    "fetchedAt": "2026-12-16T18:49:00.057491+07:00"
   },
   {
     "id": "20488",
@@ -597,7 +597,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-15T20:59:59.000Z",
-    "fetchedAt": "2026-12-16T18:05:47.685978+07:00"
+    "fetchedAt": "2026-12-16T18:49:00.057491+07:00"
   },
   {
     "id": "8136",
@@ -627,7 +627,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-15T20:59:59.000Z",
-    "fetchedAt": "2026-12-16T18:05:47.685978+07:00"
+    "fetchedAt": "2026-12-16T18:49:00.057491+07:00"
   },
   {
     "id": "6443",
@@ -657,7 +657,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-15T20:59:59.000Z",
-    "fetchedAt": "2026-12-16T18:05:47.685978+07:00"
+    "fetchedAt": "2026-12-16T18:49:00.057491+07:00"
   },
   {
     "id": "6407",
@@ -687,7 +687,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-15T20:59:59.000Z",
-    "fetchedAt": "2026-12-16T18:05:47.685978+07:00"
+    "fetchedAt": "2026-12-16T18:49:00.057491+07:00"
   },
   {
     "id": "239",
@@ -717,7 +717,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-15T20:59:59.000Z",
-    "fetchedAt": "2026-12-16T18:05:47.685978+07:00"
+    "fetchedAt": "2026-12-16T18:49:00.057491+07:00"
   },
   {
     "id": "24282",
@@ -728,7 +728,7 @@
     "price": 367.68,
     "currency": "USD",
     "currencySymbol": "$",
-    "fairValue": 314.91,
+    "fairValue": 314.92,
     "fairValueUpside": -14.35,
     "peRatio": 41.25,
     "evEbitda": 26.4,
@@ -747,7 +747,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-15T20:59:59.000Z",
-    "fetchedAt": "2026-12-16T18:05:47.685978+07:00"
+    "fetchedAt": "2026-12-16T18:49:00.057491+07:00"
   },
   {
     "id": "19695",
@@ -777,7 +777,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-15T20:59:59.000Z",
-    "fetchedAt": "2026-12-16T18:05:47.685978+07:00"
+    "fetchedAt": "2026-12-16T18:49:00.057491+07:00"
   },
   {
     "id": "276",
@@ -807,7 +807,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-15T20:59:59.000Z",
-    "fetchedAt": "2026-12-16T18:05:47.685978+07:00"
+    "fetchedAt": "2026-12-16T18:49:00.057491+07:00"
   },
   {
     "id": "8104",
@@ -837,7 +837,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-15T20:59:59.000Z",
-    "fetchedAt": "2026-12-16T18:05:47.685978+07:00"
+    "fetchedAt": "2026-12-16T18:49:00.057491+07:00"
   },
   {
     "id": "29723",
@@ -867,29 +867,29 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-15T20:59:59.000Z",
-    "fetchedAt": "2026-12-16T18:05:47.685978+07:00"
+    "fetchedAt": "2026-12-16T18:49:00.057491+07:00"
   },
   {
-    "id": "8016",
-    "symbol": "CMS",
-    "name": "CMS Energy Corporation",
-    "shortName": "CMS Energy",
-    "link": "https://www.investing.com/equities/cms-energy-corp",
-    "price": 68.49,
+    "id": "7923",
+    "symbol": "PLD",
+    "name": "Prologis Inc",
+    "shortName": "Prologis",
+    "link": "https://www.investing.com/equities/prologis",
+    "price": 127.22,
     "currency": "USD",
     "currencySymbol": "$",
-    "fairValue": 59.24,
-    "fairValueUpside": -13.51,
-    "peRatio": 24.66,
-    "evEbitda": 13.54,
-    "marketCap": 21480000000,
-    "marketCapFormatted": "21.48 พันล้าน",
-    "epsGrowth5y": 0.05,
-    "changeOneDayPercent": -1.69,
-    "financialHealth": "มูลค่าตามจริง",
-    "financialCashFlowHealth": "มูลค่าตามจริง",
-    "financialGrowthHealth": "มูลค่าตามจริง",
-    "financialProfitabilityHealth": "ดี",
+    "fairValue": 110.01,
+    "fairValueUpside": -13.53,
+    "peRatio": 28.21,
+    "evEbitda": 21.33,
+    "marketCap": 123390000000,
+    "marketCapFormatted": "123.39 พันล้าน",
+    "epsGrowth5y": 0.25,
+    "changeOneDayPercent": 0.07,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "ดีมาก",
+    "financialGrowthHealth": "ดีมาก",
+    "financialProfitabilityHealth": "ดีมาก",
     "analystRatings": "ซื้อ",
     "flagCode": "US",
     "flagName": "United States",
@@ -897,6 +897,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-15T20:59:59.000Z",
-    "fetchedAt": "2026-12-16T18:05:47.685978+07:00"
+    "fetchedAt": "2026-12-16T18:49:00.057491+07:00"
   }
 ]
