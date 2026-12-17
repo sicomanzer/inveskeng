@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-15T10:49:59.000Z",
-    "fetchedAt": "2026-12-17T09:35:27.109379+07:00"
+    "fetchedAt": "2026-12-17T09:46:14.203586+07:00"
   },
   {
     "id": "102683",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-15T10:49:59.000Z",
-    "fetchedAt": "2026-12-17T09:35:27.109379+07:00"
+    "fetchedAt": "2026-12-17T09:46:14.203586+07:00"
   },
   {
     "id": "1165537",
@@ -87,37 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-15T10:49:59.000Z",
-    "fetchedAt": "2026-12-17T09:35:27.109379+07:00"
-  },
-  {
-    "id": "102451",
-    "symbol": "CCET",
-    "name": "Cal-Comp Electronics Thailand PCL",
-    "shortName": "Cal-Comp Electronics",
-    "link": "https://www.investing.com/equities/cal-comp-elec",
-    "price": 6.04,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 4.6392998695373535,
-    "fairValueUpside": -23.190000653266907,
-    "peRatio": 26.690000534057617,
-    "evEbitda": 14.93392276763916,
-    "marketCap": 63120000000,
-    "marketCapFormatted": "63.12B",
-    "epsGrowth5y": 0.5412642359733582,
-    "changeOneDayPercent": -1.31,
-    "financialHealth": "FAIR",
-    "financialCashFlowHealth": "WEAK",
-    "financialGrowthHealth": "FAIR",
-    "financialProfitabilityHealth": "GOOD",
-    "analystRatings": "NEUTRAL",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-15T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-12-15T10:49:59.000Z",
-    "fetchedAt": "2026-12-17T09:35:27.109379+07:00"
+    "fetchedAt": "2026-12-17T09:46:14.203586+07:00"
   },
   {
     "id": "986147",
@@ -147,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-15T10:49:59.000Z",
-    "fetchedAt": "2026-12-17T09:35:27.109379+07:00"
+    "fetchedAt": "2026-12-17T09:46:14.203586+07:00"
   },
   {
     "id": "1130942",
@@ -177,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-15T10:49:59.000Z",
-    "fetchedAt": "2026-12-17T09:35:27.109379+07:00"
+    "fetchedAt": "2026-12-17T09:46:14.203586+07:00"
   },
   {
     "id": "102567",
@@ -207,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-15T10:49:59.000Z",
-    "fetchedAt": "2026-12-17T09:35:27.109379+07:00"
+    "fetchedAt": "2026-12-17T09:46:14.203586+07:00"
   },
   {
     "id": "102561",
@@ -237,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-15T10:49:59.000Z",
-    "fetchedAt": "2026-12-17T09:35:27.109379+07:00"
+    "fetchedAt": "2026-12-17T09:46:14.203586+07:00"
   },
   {
     "id": "102714",
@@ -267,67 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-15T10:49:59.000Z",
-    "fetchedAt": "2026-12-17T09:35:27.109379+07:00"
-  },
-  {
-    "id": "102560",
-    "symbol": "KBANK",
-    "name": "Kasikornbank PCL",
-    "shortName": "Kasikornbank",
-    "link": "https://www.investing.com/equities/kasikornbank",
-    "price": 243.0,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 212.03790283203125,
-    "fairValueUpside": -12.73999959230423,
-    "peRatio": 11.239999771118164,
-    "evEbitda": null,
-    "marketCap": 571300000000,
-    "marketCapFormatted": "571.30B",
-    "epsGrowth5y": 0.0825149193406105,
-    "changeOneDayPercent": -2.02,
-    "financialHealth": "GOOD",
-    "financialCashFlowHealth": "FAIR",
-    "financialGrowthHealth": "GOOD",
-    "financialProfitabilityHealth": "GOOD",
-    "analystRatings": "STRONG_BUY",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-15T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-12-15T10:49:59.000Z",
-    "fetchedAt": "2026-12-17T09:35:27.109379+07:00"
-  },
-  {
-    "id": "1008691",
-    "symbol": "WHAUP",
-    "name": "Wha Utilities and Power PCL",
-    "shortName": "Wha Utilities",
-    "link": "https://www.investing.com/equities/wha-utilities-and-power-pcl",
-    "price": 6.36,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 5.65939998626709,
-    "fairValueUpside": -11.020000278949738,
-    "peRatio": 17.139999389648438,
-    "evEbitda": 14.094317436218262,
-    "marketCap": 24330000000,
-    "marketCapFormatted": "24.33B",
-    "epsGrowth5y": 0.31616318225860596,
-    "changeOneDayPercent": 0.63,
-    "financialHealth": "GOOD",
-    "financialCashFlowHealth": "GOOD",
-    "financialGrowthHealth": "GREAT",
-    "financialProfitabilityHealth": "GOOD",
-    "analystRatings": "STRONG_BUY",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-15T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-12-15T10:49:59.000Z",
-    "fetchedAt": "2026-12-17T09:35:27.109379+07:00"
+    "fetchedAt": "2026-12-17T09:46:14.203586+07:00"
   },
   {
     "id": "986220",
@@ -357,6 +267,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-15T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-15T10:49:59.000Z",
-    "fetchedAt": "2026-12-17T09:35:27.109379+07:00"
+    "fetchedAt": "2026-12-17T09:46:14.203586+07:00"
   }
 ]
