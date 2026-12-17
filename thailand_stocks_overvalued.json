@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-17T09:37:25.000Z",
     "sourceUpdatedTime": "2026-12-17T09:37:25.000Z",
-    "fetchedAt": "2026-12-17T17:51:43.224656+07:00"
+    "fetchedAt": "2026-12-17T18:02:32.279645+07:00"
   },
   {
     "id": "1165537",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-17T09:37:25.000Z",
     "sourceUpdatedTime": "2026-12-17T09:37:25.000Z",
-    "fetchedAt": "2026-12-17T17:51:43.224656+07:00"
+    "fetchedAt": "2026-12-17T18:02:32.279645+07:00"
   },
   {
     "id": "102451",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-17T09:37:25.000Z",
     "sourceUpdatedTime": "2026-12-17T09:37:25.000Z",
-    "fetchedAt": "2026-12-17T17:51:43.224656+07:00"
+    "fetchedAt": "2026-12-17T18:02:32.279645+07:00"
   },
   {
     "id": "102683",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-17T09:37:25.000Z",
     "sourceUpdatedTime": "2026-12-17T09:37:25.000Z",
-    "fetchedAt": "2026-12-17T17:51:43.224656+07:00"
+    "fetchedAt": "2026-12-17T18:02:32.279645+07:00"
   },
   {
     "id": "986147",
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-17T09:37:25.000Z",
     "sourceUpdatedTime": "2026-12-17T09:37:25.000Z",
-    "fetchedAt": "2026-12-17T17:51:43.224656+07:00"
+    "fetchedAt": "2026-12-17T18:02:32.279645+07:00"
   },
   {
     "id": "102561",
@@ -177,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-17T09:37:25.000Z",
     "sourceUpdatedTime": "2026-12-17T09:37:25.000Z",
-    "fetchedAt": "2026-12-17T17:51:43.224656+07:00"
+    "fetchedAt": "2026-12-17T18:02:32.279645+07:00"
   },
   {
     "id": "102567",
@@ -207,7 +207,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-17T09:37:25.000Z",
     "sourceUpdatedTime": "2026-12-17T09:37:25.000Z",
-    "fetchedAt": "2026-12-17T17:51:43.224656+07:00"
+    "fetchedAt": "2026-12-17T18:02:32.279645+07:00"
+  },
+  {
+    "id": "1130942",
+    "symbol": "CPNREITu",
+    "name": "Cpn Retail Growth Leasehold REIT Unit",
+    "shortName": "Cpn Retail Growth Leasehold REIT Unt",
+    "link": "https://www.investing.com/equities/cpn-retail-growth-leasehold-reit",
+    "price": 13.05,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 10.747699737548828,
+    "fairValueUpside": -17.640000581741333,
+    "peRatio": 11.520000457763672,
+    "evEbitda": null,
+    "marketCap": 47980000000,
+    "marketCapFormatted": "47.98B",
+    "epsGrowth5y": 5.6928486824035645,
+    "changeOneDayPercent": -1.51,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "GOOD",
+    "financialGrowthHealth": "GOOD",
+    "financialProfitabilityHealth": "GREAT",
+    "analystRatings": "BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-17T09:37:25.000Z",
+    "sourceUpdatedTime": "2026-12-17T09:37:25.000Z",
+    "fetchedAt": "2026-12-17T18:02:32.279645+07:00"
   },
   {
     "id": "102714",
@@ -237,37 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-17T09:37:25.000Z",
     "sourceUpdatedTime": "2026-12-17T09:37:25.000Z",
-    "fetchedAt": "2026-12-17T17:51:43.224656+07:00"
-  },
-  {
-    "id": "102560",
-    "symbol": "KBANK",
-    "name": "Kasikornbank PCL",
-    "shortName": "Kasikornbank",
-    "link": "https://www.investing.com/equities/kasikornbank",
-    "price": 243.0,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 212.03790283203125,
-    "fairValueUpside": -12.73999959230423,
-    "peRatio": 11.239999771118164,
-    "evEbitda": null,
-    "marketCap": 571300000000,
-    "marketCapFormatted": "571.30B",
-    "epsGrowth5y": 0.0825149193406105,
-    "changeOneDayPercent": 0.0,
-    "financialHealth": "GOOD",
-    "financialCashFlowHealth": "FAIR",
-    "financialGrowthHealth": "GOOD",
-    "financialProfitabilityHealth": "GOOD",
-    "analystRatings": "STRONG_BUY",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-17T09:37:25.000Z",
-    "sourceUpdatedTime": "2026-12-17T09:37:25.000Z",
-    "fetchedAt": "2026-12-17T17:51:43.224656+07:00"
+    "fetchedAt": "2026-12-17T18:02:32.279645+07:00"
   },
   {
     "id": "102869",
@@ -297,6 +297,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-17T09:37:25.000Z",
     "sourceUpdatedTime": "2026-12-17T09:37:25.000Z",
-    "fetchedAt": "2026-12-17T17:51:43.224656+07:00"
+    "fetchedAt": "2026-12-17T18:02:32.279645+07:00"
   }
 ]
