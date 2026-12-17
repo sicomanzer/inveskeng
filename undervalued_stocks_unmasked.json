@@ -27,7 +27,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
+    "fetchedAt": "2026-12-17T18:59:46.289378+07:00"
   },
   {
     "id": "6448",
@@ -57,7 +57,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
+    "fetchedAt": "2026-12-17T18:59:46.289378+07:00"
   },
   {
     "id": "8042",
@@ -69,7 +69,7 @@
     "currency": "USD",
     "currencySymbol": "$",
     "fairValue": 39.36,
-    "fairValueUpside": 71.26,
+    "fairValueUpside": 71.29,
     "peRatio": 3.46,
     "evEbitda": 8.62,
     "marketCap": 11850000000,
@@ -87,7 +87,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
+    "fetchedAt": "2026-12-17T18:59:46.289378+07:00"
   },
   {
     "id": "6373",
@@ -98,8 +98,8 @@
     "price": 201.28,
     "currency": "USD",
     "currencySymbol": "$",
-    "fairValue": 338.6,
-    "fairValueUpside": 68.23,
+    "fairValue": 338.63,
+    "fairValueUpside": 68.24,
     "peRatio": 11.03,
     "evEbitda": 7.99,
     "marketCap": 78340000000,
@@ -117,37 +117,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
-  },
-  {
-    "id": "41239",
-    "symbol": "NOW",
-    "name": "ServiceNow Inc",
-    "shortName": "ServiceNow Inc",
-    "link": "https://www.investing.com/equities/servicenow-inc",
-    "price": 75.91,
-    "currency": "USD",
-    "currencySymbol": "$",
-    "fairValue": 127.38,
-    "fairValueUpside": 67.81,
-    "peRatio": 54.81,
-    "evEbitda": 23.33,
-    "marketCap": 78790000000,
-    "marketCapFormatted": "78.79 พันล้าน",
-    "epsGrowth5y": 1.21,
-    "changeOneDayPercent": -1.76,
-    "financialHealth": "มูลค่าตามจริง",
-    "financialCashFlowHealth": "ดี",
-    "financialGrowthHealth": "ดีมาก",
-    "financialProfitabilityHealth": "ดีมาก",
-    "analystRatings": "ซื้อทันที",
-    "flagCode": "US",
-    "flagName": "United States",
-    "market": "US",
-    "valuationType": "undervalued",
-    "lastUpdateTime": "2026-12-16T20:59:59.000Z",
-    "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
+    "fetchedAt": "2026-12-17T18:59:46.289378+07:00"
   },
   {
     "id": "32341",
@@ -158,8 +128,8 @@
     "price": 146.25,
     "currency": "USD",
     "currencySymbol": "$",
-    "fairValue": 242.79,
-    "fairValueUpside": 66.01,
+    "fairValue": 242.82,
+    "fairValueUpside": 66.03,
     "peRatio": 18.37,
     "evEbitda": 9.18,
     "marketCap": 7460000000,
@@ -177,7 +147,37 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
+    "fetchedAt": "2026-12-17T18:59:46.289378+07:00"
+  },
+  {
+    "id": "41239",
+    "symbol": "NOW",
+    "name": "ServiceNow Inc",
+    "shortName": "ServiceNow Inc",
+    "link": "https://www.investing.com/equities/servicenow-inc",
+    "price": 75.91,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "fairValue": 124.95,
+    "fairValueUpside": 64.6,
+    "peRatio": 54.81,
+    "evEbitda": 23.33,
+    "marketCap": 78790000000,
+    "marketCapFormatted": "78.79 พันล้าน",
+    "epsGrowth5y": 1.21,
+    "changeOneDayPercent": -1.76,
+    "financialHealth": "มูลค่าตามจริง",
+    "financialCashFlowHealth": "ดี",
+    "financialGrowthHealth": "ดีมาก",
+    "financialProfitabilityHealth": "ดีมาก",
+    "analystRatings": "ซื้อทันที",
+    "flagCode": "US",
+    "flagName": "United States",
+    "market": "US",
+    "valuationType": "undervalued",
+    "lastUpdateTime": "2026-12-16T20:59:59.000Z",
+    "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
+    "fetchedAt": "2026-12-17T18:59:46.289378+07:00"
   },
   {
     "id": "8294",
@@ -207,7 +207,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
+    "fetchedAt": "2026-12-17T18:59:46.289378+07:00"
   },
   {
     "id": "15828",
@@ -237,7 +237,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
+    "fetchedAt": "2026-12-17T18:59:46.289378+07:00"
   },
   {
     "id": "17195",
@@ -267,7 +267,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
+    "fetchedAt": "2026-12-17T18:59:46.289378+07:00"
   },
   {
     "id": "32381",
@@ -297,7 +297,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
+    "fetchedAt": "2026-12-17T18:59:46.289378+07:00"
   },
   {
     "id": "1220843",
@@ -327,7 +327,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
+    "fetchedAt": "2026-12-17T18:59:46.289378+07:00"
   },
   {
     "id": "8201",
@@ -357,7 +357,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
+    "fetchedAt": "2026-12-17T18:59:46.289378+07:00"
   },
   {
     "id": "7884",
@@ -368,8 +368,8 @@
     "price": 220.9,
     "currency": "USD",
     "currencySymbol": "$",
-    "fairValue": 340.37,
-    "fairValueUpside": 54.08,
+    "fairValue": 340.41,
+    "fairValueUpside": 54.1,
     "peRatio": 16.09,
     "evEbitda": 10.69,
     "marketCap": 130490000000,
@@ -387,37 +387,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
-  },
-  {
-    "id": "39135",
-    "symbol": "IT",
-    "name": "Gartner Inc",
-    "shortName": "Gartner",
-    "link": "https://www.investing.com/equities/gartner",
-    "price": 172.58,
-    "currency": "USD",
-    "currencySymbol": "$",
-    "fairValue": 265.38,
-    "fairValueUpside": 53.77,
-    "peRatio": 12.18,
-    "evEbitda": 9.13,
-    "marketCap": 10890000000,
-    "marketCapFormatted": "10.89 พันล้าน",
-    "epsGrowth5y": 0.28,
-    "changeOneDayPercent": 2.14,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "ดี",
-    "financialGrowthHealth": "มูลค่าตามจริง",
-    "financialProfitabilityHealth": "ดีเยี่ยม",
-    "analystRatings": "ถือหุ้นไว้",
-    "flagCode": "US",
-    "flagName": "United States",
-    "market": "US",
-    "valuationType": "undervalued",
-    "lastUpdateTime": "2026-12-16T20:59:59.000Z",
-    "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
+    "fetchedAt": "2026-12-17T18:59:46.289378+07:00"
   },
   {
     "id": "39152",
@@ -447,7 +417,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
+    "fetchedAt": "2026-12-17T18:59:46.289378+07:00"
   },
   {
     "id": "32524",
@@ -477,7 +447,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
+    "fetchedAt": "2026-12-17T18:59:46.289378+07:00"
   },
   {
     "id": "32361",
@@ -507,37 +477,37 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
+    "fetchedAt": "2026-12-17T18:59:46.289378+07:00"
   },
   {
-    "id": "32331",
-    "symbol": "APTV",
-    "name": "Aptiv PLC",
-    "shortName": "Aptiv",
-    "link": "https://www.investing.com/equities/delphi-automotive",
-    "price": 34.95,
+    "id": "41176",
+    "symbol": "ZTS",
+    "name": "Zoetis Inc",
+    "shortName": "Zoetis Inc",
+    "link": "https://www.investing.com/equities/zoetis-inc",
+    "price": 76.37,
     "currency": "USD",
     "currencySymbol": "$",
-    "fairValue": 52.92,
-    "fairValueUpside": 51.41,
-    "peRatio": 6.43,
-    "evEbitda": 3.45,
-    "marketCap": 7070000000,
-    "marketCapFormatted": "7.07 พันล้าน",
-    "epsGrowth5y": 1.54,
-    "changeOneDayPercent": 2.28,
+    "fairValue": 114.8,
+    "fairValueUpside": 50.32,
+    "peRatio": 13.04,
+    "evEbitda": 10.12,
+    "marketCap": 31030000000,
+    "marketCapFormatted": "31.03 พันล้าน",
+    "epsGrowth5y": 0.1,
+    "changeOneDayPercent": -1.61,
     "financialHealth": "ดี",
-    "financialCashFlowHealth": "มูลค่าตามจริง",
+    "financialCashFlowHealth": "ดี",
     "financialGrowthHealth": "ดี",
-    "financialProfitabilityHealth": "ดีมาก",
-    "analystRatings": "ซื้อ",
+    "financialProfitabilityHealth": "ดีเยี่ยม",
+    "analystRatings": "ถือหุ้นไว้",
     "flagCode": "US",
     "flagName": "United States",
     "market": "US",
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
+    "fetchedAt": "2026-12-17T18:59:46.289378+07:00"
   },
   {
     "id": "6370",
@@ -567,7 +537,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
+    "fetchedAt": "2026-12-17T18:59:46.289378+07:00"
   },
   {
     "id": "956170",
@@ -597,7 +567,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
+    "fetchedAt": "2026-12-17T18:59:46.289378+07:00"
   },
   {
     "id": "40062",
@@ -627,7 +597,37 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
+    "fetchedAt": "2026-12-17T18:59:46.289378+07:00"
+  },
+  {
+    "id": "32331",
+    "symbol": "APTV",
+    "name": "Aptiv PLC",
+    "shortName": "Aptiv",
+    "link": "https://www.investing.com/equities/delphi-automotive",
+    "price": 34.95,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "fairValue": 51.8,
+    "fairValueUpside": 48.22,
+    "peRatio": 6.43,
+    "evEbitda": 3.45,
+    "marketCap": 7070000000,
+    "marketCapFormatted": "7.07 พันล้าน",
+    "epsGrowth5y": 1.54,
+    "changeOneDayPercent": 2.28,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "มูลค่าตามจริง",
+    "financialGrowthHealth": "ดี",
+    "financialProfitabilityHealth": "ดีมาก",
+    "analystRatings": "ซื้อ",
+    "flagCode": "US",
+    "flagName": "United States",
+    "market": "US",
+    "valuationType": "undervalued",
+    "lastUpdateTime": "2026-12-16T20:59:59.000Z",
+    "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
+    "fetchedAt": "2026-12-17T18:59:46.289378+07:00"
   },
   {
     "id": "39251",
@@ -638,8 +638,8 @@
     "price": 44.88,
     "currency": "USD",
     "currencySymbol": "$",
-    "fairValue": 66.53,
-    "fairValueUpside": 48.25,
+    "fairValue": 66.49,
+    "fairValueUpside": 48.14,
     "peRatio": 10.79,
     "evEbitda": 5.22,
     "marketCap": 14510000000,
@@ -657,7 +657,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
+    "fetchedAt": "2026-12-17T18:59:46.289378+07:00"
   },
   {
     "id": "6516",
@@ -687,7 +687,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
+    "fetchedAt": "2026-12-17T18:59:46.289378+07:00"
   },
   {
     "id": "6454",
@@ -717,7 +717,37 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
+    "fetchedAt": "2026-12-17T18:59:46.289378+07:00"
+  },
+  {
+    "id": "6480",
+    "symbol": "TROW",
+    "name": "T. Rowe Price Group Inc",
+    "shortName": "T Rowe",
+    "link": "https://www.investing.com/equities/t-rowe-price-gp",
+    "price": 92.1,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "fairValue": 134.79,
+    "fairValueUpside": 46.35,
+    "peRatio": 9.33,
+    "evEbitda": 3.94,
+    "marketCap": 19650000000,
+    "marketCapFormatted": "19.65 พันล้าน",
+    "epsGrowth5y": -0.0,
+    "changeOneDayPercent": -0.21,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "ดีมาก",
+    "financialGrowthHealth": "มูลค่าตามจริง",
+    "financialProfitabilityHealth": "ดีเยี่ยม",
+    "analystRatings": "ถือหุ้นไว้",
+    "flagCode": "US",
+    "flagName": "United States",
+    "market": "US",
+    "valuationType": "undervalued",
+    "lastUpdateTime": "2026-12-16T20:59:59.000Z",
+    "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
+    "fetchedAt": "2026-12-17T18:59:46.289378+07:00"
   },
   {
     "id": "1115848",
@@ -747,7 +777,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
+    "fetchedAt": "2026-12-17T18:59:46.289378+07:00"
   },
   {
     "id": "13569",
@@ -777,7 +807,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
+    "fetchedAt": "2026-12-17T18:59:46.289378+07:00"
   },
   {
     "id": "13850",
@@ -807,7 +837,37 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
+    "fetchedAt": "2026-12-17T18:59:46.289378+07:00"
+  },
+  {
+    "id": "39135",
+    "symbol": "IT",
+    "name": "Gartner Inc",
+    "shortName": "Gartner",
+    "link": "https://www.investing.com/equities/gartner",
+    "price": 172.58,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "fairValue": 249.84,
+    "fairValueUpside": 44.77,
+    "peRatio": 12.18,
+    "evEbitda": 9.13,
+    "marketCap": 10890000000,
+    "marketCapFormatted": "10.89 พันล้าน",
+    "epsGrowth5y": 0.28,
+    "changeOneDayPercent": 2.14,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "ดี",
+    "financialGrowthHealth": "มูลค่าตามจริง",
+    "financialProfitabilityHealth": "ดีเยี่ยม",
+    "analystRatings": "ถือหุ้นไว้",
+    "flagCode": "US",
+    "flagName": "United States",
+    "market": "US",
+    "valuationType": "undervalued",
+    "lastUpdateTime": "2026-12-16T20:59:59.000Z",
+    "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
+    "fetchedAt": "2026-12-17T18:59:46.289378+07:00"
   },
   {
     "id": "7889",
@@ -818,8 +878,8 @@
     "price": 247.4,
     "currency": "USD",
     "currencySymbol": "$",
-    "fairValue": 358.03,
-    "fairValueUpside": 44.72,
+    "fairValue": 358.06,
+    "fairValueUpside": 44.73,
     "peRatio": 10.96,
     "evEbitda": 5.76,
     "marketCap": 65190000000,
@@ -837,66 +897,6 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
-  },
-  {
-    "id": "39277",
-    "symbol": "GPN",
-    "name": "Global Payments Inc",
-    "shortName": "Global Payments",
-    "link": "https://www.investing.com/equities/global-payments",
-    "price": 85.04,
-    "currency": "USD",
-    "currencySymbol": "$",
-    "fairValue": 121.24,
-    "fairValueUpside": 42.57,
-    "peRatio": 165.48,
-    "evEbitda": 8.48,
-    "marketCap": 22500000000,
-    "marketCapFormatted": "22.5 พันล้าน",
-    "epsGrowth5y": 1.74,
-    "changeOneDayPercent": -0.16,
-    "financialHealth": "มูลค่าตามจริง",
-    "financialCashFlowHealth": "มูลค่าตามจริง",
-    "financialGrowthHealth": "แย่",
-    "financialProfitabilityHealth": "มูลค่าตามจริง",
-    "analystRatings": "ซื้อ",
-    "flagCode": "US",
-    "flagName": "United States",
-    "market": "US",
-    "valuationType": "undervalued",
-    "lastUpdateTime": "2026-12-16T20:59:59.000Z",
-    "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
-  },
-  {
-    "id": "16942",
-    "symbol": "PODD",
-    "name": "Insulet Corporation",
-    "shortName": "Insulet",
-    "link": "https://www.investing.com/equities/insulet-corp",
-    "price": 138.91,
-    "currency": "USD",
-    "currencySymbol": "$",
-    "fairValue": 197.9,
-    "fairValueUpside": 42.47,
-    "peRatio": 22.64,
-    "evEbitda": 14.14,
-    "marketCap": 9640000000,
-    "marketCapFormatted": "9.64 พันล้าน",
-    "epsGrowth5y": 22.48,
-    "changeOneDayPercent": -1.59,
-    "financialHealth": "ดีมาก",
-    "financialCashFlowHealth": "ดีมาก",
-    "financialGrowthHealth": "ดีเยี่ยม",
-    "financialProfitabilityHealth": "ดีเยี่ยม",
-    "analystRatings": "ซื้อ",
-    "flagCode": "US",
-    "flagName": "United States",
-    "market": "US",
-    "valuationType": "undervalued",
-    "lastUpdateTime": "2026-12-16T20:59:59.000Z",
-    "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
+    "fetchedAt": "2026-12-17T18:59:46.289378+07:00"
   }
 ]
