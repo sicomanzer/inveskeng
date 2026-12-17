@@ -27,7 +27,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T11:38:40.260066+07:00"
+    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
   },
   {
     "id": "6448",
@@ -57,7 +57,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T11:38:40.260066+07:00"
+    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
   },
   {
     "id": "8042",
@@ -87,7 +87,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T11:38:40.260066+07:00"
+    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
   },
   {
     "id": "6373",
@@ -117,7 +117,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T11:38:40.260066+07:00"
+    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
   },
   {
     "id": "41239",
@@ -147,7 +147,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T11:38:40.260066+07:00"
+    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
   },
   {
     "id": "32341",
@@ -177,7 +177,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T11:38:40.260066+07:00"
+    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
   },
   {
     "id": "8294",
@@ -207,7 +207,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T11:38:40.260066+07:00"
+    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
   },
   {
     "id": "15828",
@@ -237,7 +237,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T11:38:40.260066+07:00"
+    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
   },
   {
     "id": "17195",
@@ -267,7 +267,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T11:38:40.260066+07:00"
+    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
   },
   {
     "id": "32381",
@@ -297,7 +297,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T11:38:40.260066+07:00"
+    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
   },
   {
     "id": "1220843",
@@ -327,7 +327,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T11:38:40.260066+07:00"
+    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
   },
   {
     "id": "8201",
@@ -357,7 +357,37 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T11:38:40.260066+07:00"
+    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
+  },
+  {
+    "id": "7884",
+    "symbol": "ACN",
+    "name": "Accenture plc",
+    "shortName": "Accenture",
+    "link": "https://www.investing.com/equities/accenture-ltd",
+    "price": 220.9,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "fairValue": 340.37,
+    "fairValueUpside": 54.08,
+    "peRatio": 16.09,
+    "evEbitda": 10.69,
+    "marketCap": 130490000000,
+    "marketCapFormatted": "130.49 พันล้าน",
+    "epsGrowth5y": 0.08,
+    "changeOneDayPercent": -3.02,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "ดี",
+    "financialGrowthHealth": "มูลค่าตามจริง",
+    "financialProfitabilityHealth": "ดีเยี่ยม",
+    "analystRatings": "ซื้อ",
+    "flagCode": "US",
+    "flagName": "United States",
+    "market": "US",
+    "valuationType": "undervalued",
+    "lastUpdateTime": "2026-12-16T20:59:59.000Z",
+    "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
+    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
   },
   {
     "id": "39135",
@@ -387,7 +417,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T11:38:40.260066+07:00"
+    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
   },
   {
     "id": "39152",
@@ -417,7 +447,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T11:38:40.260066+07:00"
+    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
   },
   {
     "id": "32524",
@@ -447,7 +477,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T11:38:40.260066+07:00"
+    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
   },
   {
     "id": "32361",
@@ -477,7 +507,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T11:38:40.260066+07:00"
+    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
   },
   {
     "id": "32331",
@@ -507,37 +537,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T11:38:40.260066+07:00"
-  },
-  {
-    "id": "41176",
-    "symbol": "ZTS",
-    "name": "Zoetis Inc",
-    "shortName": "Zoetis Inc",
-    "link": "https://www.investing.com/equities/zoetis-inc",
-    "price": 76.37,
-    "currency": "USD",
-    "currencySymbol": "$",
-    "fairValue": 114.8,
-    "fairValueUpside": 50.32,
-    "peRatio": 13.04,
-    "evEbitda": 10.12,
-    "marketCap": 31030000000,
-    "marketCapFormatted": "31.03 พันล้าน",
-    "epsGrowth5y": 0.1,
-    "changeOneDayPercent": -1.61,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "ดี",
-    "financialGrowthHealth": "ดี",
-    "financialProfitabilityHealth": "ดีเยี่ยม",
-    "analystRatings": "ถือหุ้นไว้",
-    "flagCode": "US",
-    "flagName": "United States",
-    "market": "US",
-    "valuationType": "undervalued",
-    "lastUpdateTime": "2026-12-16T20:59:59.000Z",
-    "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T11:38:40.260066+07:00"
+    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
   },
   {
     "id": "6370",
@@ -567,7 +567,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T11:38:40.260066+07:00"
+    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
   },
   {
     "id": "956170",
@@ -597,7 +597,37 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T11:38:40.260066+07:00"
+    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
+  },
+  {
+    "id": "40062",
+    "symbol": "FANG",
+    "name": "Diamondback Energy Inc",
+    "shortName": "Diamondback",
+    "link": "https://www.investing.com/equities/diamondback-energy-inc",
+    "price": 162.59,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "fairValue": 242.72,
+    "fairValueUpside": 49.28,
+    "peRatio": 22.62,
+    "evEbitda": 5.19,
+    "marketCap": 45390000000,
+    "marketCapFormatted": "45.39 พันล้าน",
+    "epsGrowth5y": 0.64,
+    "changeOneDayPercent": -0.16,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "ดี",
+    "financialGrowthHealth": "ดี",
+    "financialProfitabilityHealth": "ดี",
+    "analystRatings": "ซื้อทันที",
+    "flagCode": "US",
+    "flagName": "United States",
+    "market": "US",
+    "valuationType": "undervalued",
+    "lastUpdateTime": "2026-12-16T20:59:59.000Z",
+    "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
+    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
   },
   {
     "id": "39251",
@@ -627,7 +657,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T11:38:40.260066+07:00"
+    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
   },
   {
     "id": "6516",
@@ -650,14 +680,14 @@
     "financialCashFlowHealth": "มูลค่าตามจริง",
     "financialGrowthHealth": "มูลค่าตามจริง",
     "financialProfitabilityHealth": "ดีมาก",
-    "analystRatings": "ถือหุ้นไว้",
+    "analystRatings": "ซื้อ",
     "flagCode": "US",
     "flagName": "United States",
     "market": "US",
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T11:38:40.260066+07:00"
+    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
   },
   {
     "id": "6454",
@@ -687,37 +717,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T11:38:40.260066+07:00"
-  },
-  {
-    "id": "6480",
-    "symbol": "TROW",
-    "name": "T. Rowe Price Group Inc",
-    "shortName": "T Rowe",
-    "link": "https://www.investing.com/equities/t-rowe-price-gp",
-    "price": 92.1,
-    "currency": "USD",
-    "currencySymbol": "$",
-    "fairValue": 134.78,
-    "fairValueUpside": 46.34,
-    "peRatio": 9.33,
-    "evEbitda": 3.94,
-    "marketCap": 19650000000,
-    "marketCapFormatted": "19.65 พันล้าน",
-    "epsGrowth5y": -0.0,
-    "changeOneDayPercent": -0.21,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "ดีมาก",
-    "financialGrowthHealth": "มูลค่าตามจริง",
-    "financialProfitabilityHealth": "ดีเยี่ยม",
-    "analystRatings": "ถือหุ้นไว้",
-    "flagCode": "US",
-    "flagName": "United States",
-    "market": "US",
-    "valuationType": "undervalued",
-    "lastUpdateTime": "2026-12-16T20:59:59.000Z",
-    "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T11:38:40.260066+07:00"
+    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
   },
   {
     "id": "1115848",
@@ -747,7 +747,37 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T11:38:40.260066+07:00"
+    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
+  },
+  {
+    "id": "13569",
+    "symbol": "FSLR",
+    "name": "First Solar Inc",
+    "shortName": "First Solar",
+    "link": "https://www.investing.com/equities/first-solar-inc",
+    "price": 140.54,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "fairValue": 204.54,
+    "fairValueUpside": 45.54,
+    "peRatio": 8.11,
+    "evEbitda": 5.74,
+    "marketCap": 15110000000,
+    "marketCapFormatted": "15.11 พันล้าน",
+    "epsGrowth5y": 2.68,
+    "changeOneDayPercent": 1.7,
+    "financialHealth": "ดีมาก",
+    "financialCashFlowHealth": "ดี",
+    "financialGrowthHealth": "ดีเยี่ยม",
+    "financialProfitabilityHealth": "ดีมาก",
+    "analystRatings": "ซื้อ",
+    "flagCode": "US",
+    "flagName": "United States",
+    "market": "US",
+    "valuationType": "undervalued",
+    "lastUpdateTime": "2026-12-16T20:59:59.000Z",
+    "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
+    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
   },
   {
     "id": "13850",
@@ -777,7 +807,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T11:38:40.260066+07:00"
+    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
   },
   {
     "id": "7889",
@@ -807,7 +837,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T11:38:40.260066+07:00"
+    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
   },
   {
     "id": "39277",
@@ -837,27 +867,27 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T11:38:40.260066+07:00"
+    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
   },
   {
-    "id": "6449",
-    "symbol": "EXPE",
-    "name": "Expedia Inc",
-    "shortName": "Expedia",
-    "link": "https://www.investing.com/equities/expedia",
-    "price": 229.88,
+    "id": "16942",
+    "symbol": "PODD",
+    "name": "Insulet Corporation",
+    "shortName": "Insulet",
+    "link": "https://www.investing.com/equities/insulet-corp",
+    "price": 138.91,
     "currency": "USD",
     "currencySymbol": "$",
-    "fairValue": 327.28,
-    "fairValueUpside": 42.37,
-    "peRatio": 13.66,
-    "evEbitda": 9.75,
-    "marketCap": 27260000000,
-    "marketCapFormatted": "27.26 พันล้าน",
-    "epsGrowth5y": 0.87,
-    "changeOneDayPercent": 0.45,
+    "fairValue": 197.9,
+    "fairValueUpside": 42.47,
+    "peRatio": 22.64,
+    "evEbitda": 14.14,
+    "marketCap": 9640000000,
+    "marketCapFormatted": "9.64 พันล้าน",
+    "epsGrowth5y": 22.48,
+    "changeOneDayPercent": -1.59,
     "financialHealth": "ดีมาก",
-    "financialCashFlowHealth": "ดี",
+    "financialCashFlowHealth": "ดีมาก",
     "financialGrowthHealth": "ดีเยี่ยม",
     "financialProfitabilityHealth": "ดีเยี่ยม",
     "analystRatings": "ซื้อ",
@@ -867,36 +897,6 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-16T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T11:38:40.260066+07:00"
-  },
-  {
-    "id": "8063",
-    "symbol": "TAP",
-    "name": "Molson Coors Beverage Company Class B",
-    "shortName": "Molson Coors B",
-    "link": "https://www.investing.com/equities/molson-coors",
-    "price": 36.53,
-    "currency": "USD",
-    "currencySymbol": "$",
-    "fairValue": 51.92,
-    "fairValueUpside": 42.13,
-    "peRatio": 7.79,
-    "evEbitda": 5.8,
-    "marketCap": 6790000000,
-    "marketCapFormatted": "6.79 พันล้าน",
-    "epsGrowth5y": 1.8,
-    "changeOneDayPercent": -0.11,
-    "financialHealth": "มูลค่าตามจริง",
-    "financialCashFlowHealth": "ดี",
-    "financialGrowthHealth": "มูลค่าตามจริง",
-    "financialProfitabilityHealth": "ดี",
-    "analystRatings": "ถือหุ้นไว้",
-    "flagCode": "US",
-    "flagName": "United States",
-    "market": "US",
-    "valuationType": "undervalued",
-    "lastUpdateTime": "2026-12-16T20:59:59.000Z",
-    "sourceUpdatedTime": "2026-12-16T20:59:59.000Z",
-    "fetchedAt": "2026-12-17T11:38:40.260066+07:00"
+    "fetchedAt": "2026-12-17T13:05:18.561653+07:00"
   }
 ]
