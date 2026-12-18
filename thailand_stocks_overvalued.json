@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:20:15.424913+07:00"
+    "fetchedAt": "2026-12-18T19:31:55.449240+07:00"
   },
   {
     "id": "1165537",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:20:15.424913+07:00"
+    "fetchedAt": "2026-12-18T19:31:55.449240+07:00"
   },
   {
     "id": "102683",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:20:15.424913+07:00"
+    "fetchedAt": "2026-12-18T19:31:55.449240+07:00"
   },
   {
     "id": "102451",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:20:15.424913+07:00"
+    "fetchedAt": "2026-12-18T19:31:55.449240+07:00"
   },
   {
     "id": "102561",
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:20:15.424913+07:00"
+    "fetchedAt": "2026-12-18T19:31:55.449240+07:00"
   },
   {
     "id": "102567",
@@ -177,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:20:15.424913+07:00"
+    "fetchedAt": "2026-12-18T19:31:55.449240+07:00"
   },
   {
     "id": "1130942",
@@ -207,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:20:15.424913+07:00"
+    "fetchedAt": "2026-12-18T19:31:55.449240+07:00"
   },
   {
     "id": "102714",
@@ -237,29 +237,29 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:20:15.424913+07:00"
+    "fetchedAt": "2026-12-18T19:31:55.449240+07:00"
   },
   {
-    "id": "102560",
-    "symbol": "KBANK",
-    "name": "Kasikornbank PCL",
-    "shortName": "Kasikornbank",
-    "link": "https://www.investing.com/equities/kasikornbank",
-    "price": 243.0,
+    "id": "102869",
+    "symbol": "WHA",
+    "name": "WHA Corporation PCL",
+    "shortName": "WHA Corp",
+    "link": "https://www.investing.com/equities/wha-corporatio",
+    "price": 4.38,
     "currency": "THB",
     "currencySymbol": "฿",
-    "fairValue": 212.03790283203125,
-    "fairValueUpside": -12.73999959230423,
-    "peRatio": 11.239999771118164,
-    "evEbitda": null,
-    "marketCap": 571300000000,
-    "marketCapFormatted": "571.30B",
-    "epsGrowth5y": 0.0825149193406105,
-    "changeOneDayPercent": 0.0,
-    "financialHealth": "GOOD",
+    "fairValue": 3.8522000312805176,
+    "fairValueUpside": -12.049999833106995,
+    "peRatio": 14.979999542236328,
+    "evEbitda": 16.238351821899414,
+    "marketCap": 65470000000,
+    "marketCapFormatted": "65.47B",
+    "epsGrowth5y": 0.16825425624847412,
+    "changeOneDayPercent": 0.46,
+    "financialHealth": "FAIR",
     "financialCashFlowHealth": "FAIR",
-    "financialGrowthHealth": "GOOD",
-    "financialProfitabilityHealth": "GOOD",
+    "financialGrowthHealth": "WEAK",
+    "financialProfitabilityHealth": "GREAT",
     "analystRatings": "STRONG_BUY",
     "flagCode": "TH",
     "flagName": "Thailand",
@@ -267,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:20:15.424913+07:00"
+    "fetchedAt": "2026-12-18T19:31:55.449240+07:00"
   },
   {
     "id": "986220",
@@ -297,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:20:15.424913+07:00"
+    "fetchedAt": "2026-12-18T19:31:55.449240+07:00"
   },
   {
     "id": "1008691",
@@ -327,6 +327,36 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:20:15.424913+07:00"
+    "fetchedAt": "2026-12-18T19:31:55.449240+07:00"
+  },
+  {
+    "id": "102817",
+    "symbol": "GST",
+    "name": "Gulf Space Technology Public Company limited",
+    "shortName": "Gulf Space Tech Public",
+    "link": "https://www.investing.com/equities/thaicom",
+    "price": 8.56,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 7.702000141143799,
+    "fairValueUpside": -10.019999742507935,
+    "peRatio": 15.199999809265137,
+    "evEbitda": 13.12496566772461,
+    "marketCap": 9640000000,
+    "marketCapFormatted": "9.64B",
+    "epsGrowth5y": 1.5204097032546997,
+    "changeOneDayPercent": 6.2,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "FAIR",
+    "financialGrowthHealth": "FAIR",
+    "financialProfitabilityHealth": "GOOD",
+    "analystRatings": "BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-18T09:38:20.000Z",
+    "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
+    "fetchedAt": "2026-12-18T19:31:55.449240+07:00"
   }
 ]
