@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:43:09.857891+07:00"
+    "fetchedAt": "2026-12-18T19:53:36.726001+07:00"
   },
   {
     "id": "1165537",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:43:09.857891+07:00"
+    "fetchedAt": "2026-12-18T19:53:36.726001+07:00"
   },
   {
     "id": "102683",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:43:09.857891+07:00"
+    "fetchedAt": "2026-12-18T19:53:36.726001+07:00"
   },
   {
     "id": "102451",
@@ -102,8 +102,8 @@
     "fairValueUpside": -23.919999599456787,
     "peRatio": 26.959999084472656,
     "evEbitda": 14.93392276763916,
-    "marketCap": 52830000000,
-    "marketCapFormatted": "52.83B",
+    "marketCap": 52810000000,
+    "marketCapFormatted": "52.81B",
     "epsGrowth5y": 0.5412642359733582,
     "changeOneDayPercent": 0.0,
     "financialHealth": "FAIR",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:43:09.857891+07:00"
+    "fetchedAt": "2026-12-18T19:53:36.726001+07:00"
   },
   {
     "id": "986147",
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:43:09.857891+07:00"
+    "fetchedAt": "2026-12-18T19:53:36.726001+07:00"
   },
   {
     "id": "102561",
@@ -177,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:43:09.857891+07:00"
+    "fetchedAt": "2026-12-18T19:53:36.726001+07:00"
   },
   {
     "id": "102567",
@@ -192,8 +192,8 @@
     "fairValueUpside": -18.529999256134033,
     "peRatio": 10.779999732971191,
     "evEbitda": null,
-    "marketCap": 91420000000,
-    "marketCapFormatted": "91.42B",
+    "marketCap": 91390000000,
+    "marketCapFormatted": "91.39B",
     "epsGrowth5y": 0.11424321681261063,
     "changeOneDayPercent": 0.96,
     "financialHealth": "GOOD",
@@ -207,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:43:09.857891+07:00"
+    "fetchedAt": "2026-12-18T19:53:36.726001+07:00"
   },
   {
     "id": "1130942",
@@ -237,7 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:43:09.857891+07:00"
+    "fetchedAt": "2026-12-18T19:53:36.726001+07:00"
   },
   {
     "id": "102714",
@@ -267,7 +267,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:43:09.857891+07:00"
+    "fetchedAt": "2026-12-18T19:53:36.726001+07:00"
+  },
+  {
+    "id": "102560",
+    "symbol": "KBANK",
+    "name": "Kasikornbank PCL",
+    "shortName": "Kasikornbank",
+    "link": "https://www.investing.com/equities/kasikornbank",
+    "price": 243.0,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 212.03790283203125,
+    "fairValueUpside": -12.73999959230423,
+    "peRatio": 11.239999771118164,
+    "evEbitda": null,
+    "marketCap": 571300000000,
+    "marketCapFormatted": "571.30B",
+    "epsGrowth5y": 0.0825149193406105,
+    "changeOneDayPercent": 0.0,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "FAIR",
+    "financialGrowthHealth": "GOOD",
+    "financialProfitabilityHealth": "GOOD",
+    "analystRatings": "STRONG_BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-18T09:38:20.000Z",
+    "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
+    "fetchedAt": "2026-12-18T19:53:36.726001+07:00"
   },
   {
     "id": "102869",
@@ -297,7 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:43:09.857891+07:00"
+    "fetchedAt": "2026-12-18T19:53:36.726001+07:00"
   },
   {
     "id": "986220",
@@ -312,8 +342,8 @@
     "fairValueUpside": -10.859999805688858,
     "peRatio": 11.390000343322754,
     "evEbitda": 11.072721481323242,
-    "marketCap": 63100000000,
-    "marketCapFormatted": "63.10B",
+    "marketCap": 63070000000,
+    "marketCapFormatted": "63.07B",
     "epsGrowth5y": -0.025386979803442955,
     "changeOneDayPercent": 2.19,
     "financialHealth": "GOOD",
@@ -327,7 +357,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:43:09.857891+07:00"
+    "fetchedAt": "2026-12-18T19:53:36.726001+07:00"
   },
   {
     "id": "1008691",
@@ -357,7 +387,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:43:09.857891+07:00"
+    "fetchedAt": "2026-12-18T19:53:36.726001+07:00"
   },
   {
     "id": "102817",
@@ -372,8 +402,8 @@
     "fairValueUpside": -10.019999742507935,
     "peRatio": 15.199999809265137,
     "evEbitda": 13.12496566772461,
-    "marketCap": 9640000000,
-    "marketCapFormatted": "9.64B",
+    "marketCap": 9630000000,
+    "marketCapFormatted": "9.63B",
     "epsGrowth5y": 1.5204097032546997,
     "changeOneDayPercent": 6.2,
     "financialHealth": "GOOD",
@@ -387,6 +417,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:43:09.857891+07:00"
+    "fetchedAt": "2026-12-18T19:53:36.726001+07:00"
   }
 ]
