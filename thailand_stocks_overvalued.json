@@ -15,7 +15,7 @@
     "marketCap": 11710000000,
     "marketCapFormatted": "11.71B",
     "epsGrowth5y": 0.3331032395362854,
-    "changeOneDayPercent": 0.57,
+    "changeOneDayPercent": 0.0,
     "financialHealth": "GOOD",
     "financialCashFlowHealth": "GOOD",
     "financialGrowthHealth": "FAIR",
@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-17T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-17T10:49:59.000Z",
-    "fetchedAt": "2026-12-18T09:55:13.768481+07:00"
+    "fetchedAt": "2026-12-18T10:06:00.872843+07:00"
   },
   {
     "id": "1165537",
@@ -45,7 +45,7 @@
     "marketCap": 9010000000,
     "marketCapFormatted": "9.01B",
     "epsGrowth5y": 0.0514681413769722,
-    "changeOneDayPercent": 2.28,
+    "changeOneDayPercent": 0.0,
     "financialHealth": "GOOD",
     "financialCashFlowHealth": "WEAK",
     "financialGrowthHealth": "GREAT",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-17T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-17T10:49:59.000Z",
-    "fetchedAt": "2026-12-18T09:55:13.768481+07:00"
+    "fetchedAt": "2026-12-18T10:06:00.872843+07:00"
   },
   {
     "id": "102451",
@@ -75,7 +75,7 @@
     "marketCap": 63750000000,
     "marketCapFormatted": "63.75B",
     "epsGrowth5y": 0.5412642359733582,
-    "changeOneDayPercent": 0.99,
+    "changeOneDayPercent": 0.0,
     "financialHealth": "FAIR",
     "financialCashFlowHealth": "WEAK",
     "financialGrowthHealth": "FAIR",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-17T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-17T10:49:59.000Z",
-    "fetchedAt": "2026-12-18T09:55:13.768481+07:00"
+    "fetchedAt": "2026-12-18T10:06:00.872843+07:00"
   },
   {
     "id": "102683",
@@ -105,7 +105,7 @@
     "marketCap": 74170000000,
     "marketCapFormatted": "74.17B",
     "epsGrowth5y": -0.0839277133345604,
-    "changeOneDayPercent": -4.48,
+    "changeOneDayPercent": 0.0,
     "financialHealth": "GOOD",
     "financialCashFlowHealth": "GOOD",
     "financialGrowthHealth": "FAIR",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-17T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-17T10:49:59.000Z",
-    "fetchedAt": "2026-12-18T09:55:13.768481+07:00"
+    "fetchedAt": "2026-12-18T10:06:00.872843+07:00"
   },
   {
     "id": "986147",
@@ -135,7 +135,7 @@
     "marketCap": 100650000000,
     "marketCapFormatted": "100.65B",
     "epsGrowth5y": 0.2806616425514221,
-    "changeOneDayPercent": -2.33,
+    "changeOneDayPercent": 0.0,
     "financialHealth": "FAIR",
     "financialCashFlowHealth": "FAIR",
     "financialGrowthHealth": "FAIR",
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-17T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-17T10:49:59.000Z",
-    "fetchedAt": "2026-12-18T09:55:13.768481+07:00"
+    "fetchedAt": "2026-12-18T10:06:00.872843+07:00"
   },
   {
     "id": "102561",
@@ -165,7 +165,7 @@
     "marketCap": 67380000000,
     "marketCapFormatted": "67.38B",
     "epsGrowth5y": -0.009749066084623337,
-    "changeOneDayPercent": 1.33,
+    "changeOneDayPercent": 0.0,
     "financialHealth": "FAIR",
     "financialCashFlowHealth": "GREAT",
     "financialGrowthHealth": "FAIR",
@@ -177,37 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-17T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-17T10:49:59.000Z",
-    "fetchedAt": "2026-12-18T09:55:13.768481+07:00"
-  },
-  {
-    "id": "102567",
-    "symbol": "KKP",
-    "name": "Kiatnakin Phatra Bank Public Company Limited",
-    "shortName": "Kiatnakin",
-    "link": "https://www.investing.com/equities/kiatnakin-bank",
-    "price": 104.0,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 85.54570007324219,
-    "fairValueUpside": -17.739999294281006,
-    "peRatio": 10.729999542236328,
-    "evEbitda": null,
-    "marketCap": 89490000000,
-    "marketCapFormatted": "89.49B",
-    "epsGrowth5y": 0.11424321681261063,
-    "changeOneDayPercent": 0.0,
-    "financialHealth": "GOOD",
-    "financialCashFlowHealth": "FAIR",
-    "financialGrowthHealth": "GOOD",
-    "financialProfitabilityHealth": "GREAT",
-    "analystRatings": "BUY",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-17T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-12-17T10:49:59.000Z",
-    "fetchedAt": "2026-12-18T09:55:13.768481+07:00"
+    "fetchedAt": "2026-12-18T10:06:00.872843+07:00"
   },
   {
     "id": "1130942",
@@ -225,7 +195,7 @@
     "marketCap": 47260000000,
     "marketCapFormatted": "47.26B",
     "epsGrowth5y": 5.6928486824035645,
-    "changeOneDayPercent": -1.51,
+    "changeOneDayPercent": 0.0,
     "financialHealth": "GOOD",
     "financialCashFlowHealth": "GOOD",
     "financialGrowthHealth": "GOOD",
@@ -237,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-17T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-17T10:49:59.000Z",
-    "fetchedAt": "2026-12-18T09:55:13.768481+07:00"
+    "fetchedAt": "2026-12-18T10:06:00.872843+07:00"
   },
   {
     "id": "102714",
@@ -267,7 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-17T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-17T10:49:59.000Z",
-    "fetchedAt": "2026-12-18T09:55:13.768481+07:00"
+    "fetchedAt": "2026-12-18T10:06:00.872843+07:00"
   },
   {
     "id": "102560",
@@ -297,36 +267,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-17T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-17T10:49:59.000Z",
-    "fetchedAt": "2026-12-18T09:55:13.768481+07:00"
-  },
-  {
-    "id": "102869",
-    "symbol": "WHA",
-    "name": "WHA Corporation PCL",
-    "shortName": "WHA Corp",
-    "link": "https://www.investing.com/equities/wha-corporatio",
-    "price": 4.36,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 3.8522000312805176,
-    "fairValueUpside": -11.649999767541885,
-    "peRatio": 14.920000076293945,
-    "evEbitda": 16.238351821899414,
-    "marketCap": 65170000000,
-    "marketCapFormatted": "65.17B",
-    "epsGrowth5y": 0.16825425624847412,
-    "changeOneDayPercent": -1.36,
-    "financialHealth": "FAIR",
-    "financialCashFlowHealth": "FAIR",
-    "financialGrowthHealth": "WEAK",
-    "financialProfitabilityHealth": "GREAT",
-    "analystRatings": "STRONG_BUY",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-17T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-12-17T10:49:59.000Z",
-    "fetchedAt": "2026-12-18T09:55:13.768481+07:00"
+    "fetchedAt": "2026-12-18T10:06:00.872843+07:00"
   }
 ]
