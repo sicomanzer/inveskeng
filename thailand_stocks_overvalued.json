@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:31:55.449240+07:00"
+    "fetchedAt": "2026-12-18T19:43:09.857891+07:00"
   },
   {
     "id": "1165537",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:31:55.449240+07:00"
+    "fetchedAt": "2026-12-18T19:43:09.857891+07:00"
   },
   {
     "id": "102683",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:31:55.449240+07:00"
+    "fetchedAt": "2026-12-18T19:43:09.857891+07:00"
   },
   {
     "id": "102451",
@@ -117,7 +117,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:31:55.449240+07:00"
+    "fetchedAt": "2026-12-18T19:43:09.857891+07:00"
+  },
+  {
+    "id": "986147",
+    "symbol": "BEM",
+    "name": "Bangkok Expressway and Metro PCL",
+    "shortName": "BEM",
+    "link": "https://www.investing.com/equities/bangkok-expressway-and-metro",
+    "price": 6.72,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 5.440499782562256,
+    "fairValueUpside": -19.040000438690186,
+    "peRatio": 26.59000015258789,
+    "evEbitda": 21.950761795043945,
+    "marketCap": 100650000000,
+    "marketCapFormatted": "100.65B",
+    "epsGrowth5y": 0.2806616425514221,
+    "changeOneDayPercent": 0.0,
+    "financialHealth": "FAIR",
+    "financialCashFlowHealth": "FAIR",
+    "financialGrowthHealth": "FAIR",
+    "financialProfitabilityHealth": "GREAT",
+    "analystRatings": "STRONG_BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-18T09:38:20.000Z",
+    "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
+    "fetchedAt": "2026-12-18T19:43:09.857891+07:00"
   },
   {
     "id": "102561",
@@ -147,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:31:55.449240+07:00"
+    "fetchedAt": "2026-12-18T19:43:09.857891+07:00"
   },
   {
     "id": "102567",
@@ -177,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:31:55.449240+07:00"
+    "fetchedAt": "2026-12-18T19:43:09.857891+07:00"
   },
   {
     "id": "1130942",
@@ -207,7 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:31:55.449240+07:00"
+    "fetchedAt": "2026-12-18T19:43:09.857891+07:00"
   },
   {
     "id": "102714",
@@ -237,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:31:55.449240+07:00"
+    "fetchedAt": "2026-12-18T19:43:09.857891+07:00"
   },
   {
     "id": "102869",
@@ -267,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:31:55.449240+07:00"
+    "fetchedAt": "2026-12-18T19:43:09.857891+07:00"
   },
   {
     "id": "986220",
@@ -297,7 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:31:55.449240+07:00"
+    "fetchedAt": "2026-12-18T19:43:09.857891+07:00"
   },
   {
     "id": "1008691",
@@ -327,7 +357,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:31:55.449240+07:00"
+    "fetchedAt": "2026-12-18T19:43:09.857891+07:00"
   },
   {
     "id": "102817",
@@ -357,6 +387,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T09:38:20.000Z",
     "sourceUpdatedTime": "2026-12-18T09:38:20.000Z",
-    "fetchedAt": "2026-12-18T19:31:55.449240+07:00"
+    "fetchedAt": "2026-12-18T19:43:09.857891+07:00"
   }
 ]
