@@ -8,8 +8,8 @@
     "price": 7.02,
     "currency": "THB",
     "currencySymbol": "฿",
-    "fairValue": 5.201000213623047,
-    "fairValueUpside": -25.909999012947083,
+    "fairValue": 5.201700210571289,
+    "fairValueUpside": -25.90000033378601,
     "peRatio": 22.0,
     "evEbitda": 6.74913215637207,
     "marketCap": 11580000000,
@@ -27,7 +27,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-19T23:22:54.844645+07:00"
+    "fetchedAt": "2026-12-20T05:15:43.455169+07:00"
+  },
+  {
+    "id": "1165537",
+    "symbol": "PROSPECTu",
+    "name": "Prospect Logistics and Industrial Freehold and Leasehold Real Estate Investment",
+    "shortName": "Prospect",
+    "link": "https://www.investing.com/equities/prospect-logistics-and-industrial",
+    "price": 9.0,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 6.712699890136719,
+    "fairValueUpside": -25.40999948978424,
+    "peRatio": 14.84000015258789,
+    "evEbitda": null,
+    "marketCap": 9030000000,
+    "marketCapFormatted": "9.03B",
+    "epsGrowth5y": 0.0514681413769722,
+    "changeOneDayPercent": 0.22,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "WEAK",
+    "financialGrowthHealth": "GREAT",
+    "financialProfitabilityHealth": "GREAT",
+    "analystRatings": "NEUTRAL",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-18T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
+    "fetchedAt": "2026-12-20T05:15:43.455169+07:00"
   },
   {
     "id": "102683",
@@ -57,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-19T23:22:54.844645+07:00"
+    "fetchedAt": "2026-12-20T05:15:43.455169+07:00"
   },
   {
     "id": "102451",
@@ -87,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-19T23:22:54.844645+07:00"
+    "fetchedAt": "2026-12-20T05:15:43.455169+07:00"
   },
   {
     "id": "1130942",
@@ -117,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-19T23:22:54.844645+07:00"
+    "fetchedAt": "2026-12-20T05:15:43.455169+07:00"
   },
   {
     "id": "986147",
@@ -147,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-19T23:22:54.844645+07:00"
+    "fetchedAt": "2026-12-20T05:15:43.455169+07:00"
   },
   {
     "id": "102561",
@@ -177,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-19T23:22:54.844645+07:00"
+    "fetchedAt": "2026-12-20T05:15:43.455169+07:00"
   },
   {
     "id": "102567",
@@ -207,7 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-19T23:22:54.844645+07:00"
+    "fetchedAt": "2026-12-20T05:15:43.455169+07:00"
   },
   {
     "id": "102714",
@@ -237,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-19T23:22:54.844645+07:00"
+    "fetchedAt": "2026-12-20T05:15:43.455169+07:00"
   },
   {
     "id": "102560",
@@ -267,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-19T23:22:54.844645+07:00"
+    "fetchedAt": "2026-12-20T05:15:43.455169+07:00"
   },
   {
     "id": "102869",
@@ -278,8 +308,8 @@
     "price": 4.38,
     "currency": "THB",
     "currencySymbol": "฿",
-    "fairValue": 3.852400064468384,
-    "fairValueUpside": -12.049999833106995,
+    "fairValue": 3.8526999950408936,
+    "fairValueUpside": -12.039999663829803,
     "peRatio": 14.979999542236328,
     "evEbitda": 16.238351821899414,
     "marketCap": 65470000000,
@@ -297,7 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-19T23:22:54.844645+07:00"
+    "fetchedAt": "2026-12-20T05:15:43.455169+07:00"
   },
   {
     "id": "986220",
@@ -308,8 +338,8 @@
     "price": 14.0,
     "currency": "THB",
     "currencySymbol": "฿",
-    "fairValue": 12.483099937438965,
-    "fairValueUpside": -10.840000212192535,
+    "fairValue": 12.486499786376953,
+    "fairValueUpside": -10.809999704360962,
     "peRatio": 11.390000343322754,
     "evEbitda": 11.072721481323242,
     "marketCap": 62980000000,
@@ -327,7 +357,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-19T23:22:54.844645+07:00"
+    "fetchedAt": "2026-12-20T05:15:43.455169+07:00"
   },
   {
     "id": "1008691",
@@ -357,6 +387,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-19T23:22:54.844645+07:00"
+    "fetchedAt": "2026-12-20T05:15:43.455169+07:00"
   }
 ]
