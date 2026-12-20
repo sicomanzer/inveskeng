@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T18:24:31.708261+07:00"
+    "fetchedAt": "2026-12-20T18:35:19.458516+07:00"
   },
   {
     "id": "1165537",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T18:24:31.708261+07:00"
+    "fetchedAt": "2026-12-20T18:35:19.458516+07:00"
   },
   {
     "id": "102451",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T18:24:31.708261+07:00"
+    "fetchedAt": "2026-12-20T18:35:19.458516+07:00"
   },
   {
     "id": "102683",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T18:24:31.708261+07:00"
+    "fetchedAt": "2026-12-20T18:35:19.458516+07:00"
   },
   {
     "id": "1130942",
@@ -147,7 +147,67 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T18:24:31.708261+07:00"
+    "fetchedAt": "2026-12-20T18:35:19.458516+07:00"
+  },
+  {
+    "id": "102567",
+    "symbol": "KKP",
+    "name": "Kiatnakin Phatra Bank Public Company Limited",
+    "shortName": "Kiatnakin",
+    "link": "https://www.investing.com/equities/kiatnakin-bank",
+    "price": 105.0,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 85.54570007324219,
+    "fairValueUpside": -18.529999256134033,
+    "peRatio": 10.760000228881836,
+    "evEbitda": null,
+    "marketCap": 90360000000,
+    "marketCapFormatted": "90.36B",
+    "epsGrowth5y": 0.11424321681261063,
+    "changeOneDayPercent": 0.96,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "FAIR",
+    "financialGrowthHealth": "GOOD",
+    "financialProfitabilityHealth": "GREAT",
+    "analystRatings": "BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-18T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
+    "fetchedAt": "2026-12-20T18:35:19.458516+07:00"
+  },
+  {
+    "id": "986147",
+    "symbol": "BEM",
+    "name": "Bangkok Expressway and Metro PCL",
+    "shortName": "BEM",
+    "link": "https://www.investing.com/equities/bangkok-expressway-and-metro",
+    "price": 6.72,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 5.491399765014648,
+    "fairValueUpside": -18.279999494552612,
+    "peRatio": 26.59000015258789,
+    "evEbitda": 21.950761795043945,
+    "marketCap": 100650000000,
+    "marketCapFormatted": "100.65B",
+    "epsGrowth5y": 0.2806616425514221,
+    "changeOneDayPercent": 0.0,
+    "financialHealth": "FAIR",
+    "financialCashFlowHealth": "FAIR",
+    "financialGrowthHealth": "FAIR",
+    "financialProfitabilityHealth": "GREAT",
+    "analystRatings": "STRONG_BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-18T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
+    "fetchedAt": "2026-12-20T18:35:19.458516+07:00"
   },
   {
     "id": "102561",
@@ -177,37 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T18:24:31.708261+07:00"
-  },
-  {
-    "id": "102714",
-    "symbol": "SIRI",
-    "name": "Sansiri PCL",
-    "shortName": "Sansiri",
-    "link": "https://www.investing.com/equities/sansiri",
-    "price": 1.43,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 1.2244999408721924,
-    "fairValueUpside": -14.37000036239624,
-    "peRatio": 5.789999961853027,
-    "evEbitda": 19.18386459350586,
-    "marketCap": 25140000000,
-    "marketCapFormatted": "25.14B",
-    "epsGrowth5y": 0.3030032515525818,
-    "changeOneDayPercent": 0.7,
-    "financialHealth": "GOOD",
-    "financialCashFlowHealth": "FAIR",
-    "financialGrowthHealth": "FAIR",
-    "financialProfitabilityHealth": "GOOD",
-    "analystRatings": "STRONG_BUY",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-18T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T18:24:31.708261+07:00"
+    "fetchedAt": "2026-12-20T18:35:19.458516+07:00"
   },
   {
     "id": "102560",
@@ -237,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T18:24:31.708261+07:00"
+    "fetchedAt": "2026-12-20T18:35:19.458516+07:00"
   },
   {
     "id": "102869",
@@ -267,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T18:24:31.708261+07:00"
+    "fetchedAt": "2026-12-20T18:35:19.458516+07:00"
   },
   {
     "id": "986220",
@@ -297,7 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T18:24:31.708261+07:00"
+    "fetchedAt": "2026-12-20T18:35:19.458516+07:00"
   },
   {
     "id": "1008691",
@@ -327,6 +357,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T18:24:31.708261+07:00"
+    "fetchedAt": "2026-12-20T18:35:19.458516+07:00"
   }
 ]
