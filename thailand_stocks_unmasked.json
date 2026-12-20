@@ -27,7 +27,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T06:25:28.896703+07:00"
+    "fetchedAt": "2026-12-20T06:57:38.674472+07:00"
   },
   {
     "id": "102554",
@@ -57,7 +57,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T06:25:28.896703+07:00"
+    "fetchedAt": "2026-12-20T06:57:38.674472+07:00"
   },
   {
     "id": "102518",
@@ -87,7 +87,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T06:25:28.896703+07:00"
+    "fetchedAt": "2026-12-20T06:57:38.674472+07:00"
   },
   {
     "id": "1177382",
@@ -117,7 +117,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T06:25:28.896703+07:00"
+    "fetchedAt": "2026-12-20T06:57:38.674472+07:00"
   },
   {
     "id": "102498",
@@ -147,7 +147,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T06:25:28.896703+07:00"
+    "fetchedAt": "2026-12-20T06:57:38.674472+07:00"
   },
   {
     "id": "1056157",
@@ -177,7 +177,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T06:25:28.896703+07:00"
+    "fetchedAt": "2026-12-20T06:57:38.674472+07:00"
   },
   {
     "id": "1052357",
@@ -207,7 +207,37 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T06:25:28.896703+07:00"
+    "fetchedAt": "2026-12-20T06:57:38.674472+07:00"
+  },
+  {
+    "id": "102829",
+    "symbol": "TTA",
+    "name": "Thoresen Thai Agencies PCL",
+    "shortName": "Thoresen Thai Agencies",
+    "link": "https://www.investing.com/equities/thoresen-thai",
+    "price": 4.48,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 6.73,
+    "fairValueUpside": 50.3,
+    "peRatio": 5.4,
+    "evEbitda": 1.64,
+    "marketCap": 8090000000,
+    "marketCapFormatted": "8.09 พันล้าน",
+    "epsGrowth5y": 0.98,
+    "changeOneDayPercent": 0.0,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "ดีมาก",
+    "financialGrowthHealth": "ดี",
+    "financialProfitabilityHealth": "ดี",
+    "analystRatings": "ซื้อทันที",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "undervalued",
+    "lastUpdateTime": "2026-12-18T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
+    "fetchedAt": "2026-12-20T06:57:38.674472+07:00"
   },
   {
     "id": "1043086",
@@ -237,7 +267,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T06:25:28.896703+07:00"
+    "fetchedAt": "2026-12-20T06:57:38.674472+07:00"
   },
   {
     "id": "1115209",
@@ -267,7 +297,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T06:25:28.896703+07:00"
+    "fetchedAt": "2026-12-20T06:57:38.674472+07:00"
   },
   {
     "id": "1173246",
@@ -297,7 +327,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T06:25:28.896703+07:00"
+    "fetchedAt": "2026-12-20T06:57:38.674472+07:00"
   },
   {
     "id": "1153457",
@@ -327,7 +357,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T06:25:28.896703+07:00"
+    "fetchedAt": "2026-12-20T06:57:38.674472+07:00"
   },
   {
     "id": "102430",
@@ -357,7 +387,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T06:25:28.896703+07:00"
+    "fetchedAt": "2026-12-20T06:57:38.674472+07:00"
   },
   {
     "id": "1198524",
@@ -387,7 +417,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T06:25:28.896703+07:00"
+    "fetchedAt": "2026-12-20T06:57:38.674472+07:00"
   },
   {
     "id": "102740",
@@ -417,7 +447,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T06:25:28.896703+07:00"
+    "fetchedAt": "2026-12-20T06:57:38.674472+07:00"
   },
   {
     "id": "943699",
@@ -447,7 +477,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T06:25:28.896703+07:00"
+    "fetchedAt": "2026-12-20T06:57:38.674472+07:00"
   },
   {
     "id": "1167326",
@@ -477,7 +507,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T06:25:28.896703+07:00"
+    "fetchedAt": "2026-12-20T06:57:38.674472+07:00"
   },
   {
     "id": "986211",
@@ -507,7 +537,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T06:25:28.896703+07:00"
+    "fetchedAt": "2026-12-20T06:57:38.674472+07:00"
   },
   {
     "id": "102674",
@@ -537,7 +567,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T06:25:28.896703+07:00"
+    "fetchedAt": "2026-12-20T06:57:38.674472+07:00"
   },
   {
     "id": "102743",
@@ -567,37 +597,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T06:25:28.896703+07:00"
-  },
-  {
-    "id": "102602",
-    "symbol": "MBK",
-    "name": "MBK PCL",
-    "shortName": "MBK PCL",
-    "link": "https://www.investing.com/equities/mbk",
-    "price": 20.3,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 29.26,
-    "fairValueUpside": 44.14,
-    "peRatio": 6.84,
-    "evEbitda": 5.19,
-    "marketCap": 28370000000,
-    "marketCapFormatted": "28.37 พันล้าน",
-    "epsGrowth5y": 0.63,
-    "changeOneDayPercent": -0.98,
-    "financialHealth": "ดีมาก",
-    "financialCashFlowHealth": "ดีมาก",
-    "financialGrowthHealth": "ดีมาก",
-    "financialProfitabilityHealth": "ดีเยี่ยม",
-    "analystRatings": "ซื้อทันที",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "undervalued",
-    "lastUpdateTime": "2026-12-18T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T06:25:28.896703+07:00"
+    "fetchedAt": "2026-12-20T06:57:38.674472+07:00"
   },
   {
     "id": "102790",
@@ -627,7 +627,37 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T06:25:28.896703+07:00"
+    "fetchedAt": "2026-12-20T06:57:38.674472+07:00"
+  },
+  {
+    "id": "986274",
+    "symbol": "LHHOTELu",
+    "name": "LH Hotel Leasehold Real Estate Investment Trust",
+    "shortName": "LH Hotel Leasehold RE",
+    "link": "https://www.investing.com/equities/lh-hotel-leasehold-real-estate",
+    "price": 13.15,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 18.87,
+    "fairValueUpside": 43.53,
+    "peRatio": 13.06,
+    "evEbitda": 0.0,
+    "marketCap": 13790000000,
+    "marketCapFormatted": "13.79 พันล้าน",
+    "epsGrowth5y": 1.38,
+    "changeOneDayPercent": -0.75,
+    "financialHealth": "ดีมาก",
+    "financialCashFlowHealth": "ดีมาก",
+    "financialGrowthHealth": "ดี",
+    "financialProfitabilityHealth": "ดีมาก",
+    "analystRatings": "ซื้อ",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "undervalued",
+    "lastUpdateTime": "2026-12-18T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
+    "fetchedAt": "2026-12-20T06:57:38.674472+07:00"
   },
   {
     "id": "1213360",
@@ -657,7 +687,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T06:25:28.896703+07:00"
+    "fetchedAt": "2026-12-20T06:57:38.674472+07:00"
   },
   {
     "id": "1187007",
@@ -687,7 +717,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T06:25:28.896703+07:00"
+    "fetchedAt": "2026-12-20T06:57:38.674472+07:00"
   },
   {
     "id": "102457",
@@ -717,37 +747,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T06:25:28.896703+07:00"
-  },
-  {
-    "id": "102726",
-    "symbol": "SCCC",
-    "name": "Siam City Cement PCL",
-    "shortName": "Siam City Cement",
-    "link": "https://www.investing.com/equities/siam-city",
-    "price": 153.0,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 216.17,
-    "fairValueUpside": 41.29,
-    "peRatio": 10.92,
-    "evEbitda": 5.76,
-    "marketCap": 45590000000,
-    "marketCapFormatted": "45.59 พันล้าน",
-    "epsGrowth5y": 0.26,
-    "changeOneDayPercent": 0.0,
-    "financialHealth": "ดีมาก",
-    "financialCashFlowHealth": "ดี",
-    "financialGrowthHealth": "ดีมาก",
-    "financialProfitabilityHealth": "ดีมาก",
-    "analystRatings": "ซื้อทันที",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "undervalued",
-    "lastUpdateTime": "2026-12-18T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T06:25:28.896703+07:00"
+    "fetchedAt": "2026-12-20T06:57:38.674472+07:00"
   },
   {
     "id": "1196441",
@@ -777,7 +777,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T06:25:28.896703+07:00"
+    "fetchedAt": "2026-12-20T06:57:38.674472+07:00"
   },
   {
     "id": "102731",
@@ -807,7 +807,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T06:25:28.896703+07:00"
+    "fetchedAt": "2026-12-20T06:57:38.674472+07:00"
   },
   {
     "id": "102753",
@@ -837,7 +837,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T06:25:28.896703+07:00"
+    "fetchedAt": "2026-12-20T06:57:38.674472+07:00"
   },
   {
     "id": "102398",
@@ -867,7 +867,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T06:25:28.896703+07:00"
+    "fetchedAt": "2026-12-20T06:57:38.674472+07:00"
   },
   {
     "id": "102617",
@@ -897,6 +897,6 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T06:25:28.896703+07:00"
+    "fetchedAt": "2026-12-20T06:57:38.674472+07:00"
   }
 ]
