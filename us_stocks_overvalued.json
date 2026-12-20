@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-18T20:59:59.000Z",
-    "fetchedAt": "2026-12-20T06:31:50.240550+07:00"
+    "fetchedAt": "2026-12-20T07:59:17.910959+07:00"
   },
   {
     "id": "1114321",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-18T20:59:59.000Z",
-    "fetchedAt": "2026-12-20T06:31:50.240550+07:00"
+    "fetchedAt": "2026-12-20T07:59:17.910959+07:00"
   },
   {
     "id": "41268",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-18T20:59:59.000Z",
-    "fetchedAt": "2026-12-20T06:31:50.240550+07:00"
+    "fetchedAt": "2026-12-20T07:59:17.910959+07:00"
   },
   {
     "id": "1169889",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-18T20:59:59.000Z",
-    "fetchedAt": "2026-12-20T06:31:50.240550+07:00"
+    "fetchedAt": "2026-12-20T07:59:17.910959+07:00"
   },
   {
     "id": "13994",
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-18T20:59:59.000Z",
-    "fetchedAt": "2026-12-20T06:31:50.240550+07:00"
+    "fetchedAt": "2026-12-20T07:59:17.910959+07:00"
   },
   {
     "id": "261",
@@ -158,8 +158,8 @@
     "price": 622.73,
     "currency": "USD",
     "currencySymbol": "$",
-    "fairValue": 400.4,
-    "fairValueUpside": -35.7,
+    "fairValue": 405.3,
+    "fairValueUpside": -34.91,
     "peRatio": 34.85,
     "evEbitda": 25.18,
     "marketCap": 165410000000,
@@ -177,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-18T20:59:59.000Z",
-    "fetchedAt": "2026-12-20T06:31:50.240550+07:00"
+    "fetchedAt": "2026-12-20T07:59:17.910959+07:00"
   },
   {
     "id": "13852",
@@ -207,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-18T20:59:59.000Z",
-    "fetchedAt": "2026-12-20T06:31:50.240550+07:00"
+    "fetchedAt": "2026-12-20T07:59:17.910959+07:00"
   },
   {
     "id": "13848",
@@ -237,7 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-18T20:59:59.000Z",
-    "fetchedAt": "2026-12-20T06:31:50.240550+07:00"
+    "fetchedAt": "2026-12-20T07:59:17.910959+07:00"
   },
   {
     "id": "13067",
@@ -267,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-18T20:59:59.000Z",
-    "fetchedAt": "2026-12-20T06:31:50.240550+07:00"
+    "fetchedAt": "2026-12-20T07:59:17.910959+07:00"
   },
   {
     "id": "8193",
@@ -297,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-18T20:59:59.000Z",
-    "fetchedAt": "2026-12-20T06:31:50.240550+07:00"
+    "fetchedAt": "2026-12-20T07:59:17.910959+07:00"
   },
   {
     "id": "8158",
@@ -327,37 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-18T20:59:59.000Z",
-    "fetchedAt": "2026-12-20T06:31:50.240550+07:00"
-  },
-  {
-    "id": "20486",
-    "symbol": "DLR",
-    "name": "Digital Realty Trust Inc",
-    "shortName": "Digital Realty",
-    "link": "https://www.investing.com/equities/digital-realty-trust-inc",
-    "price": 172.85,
-    "currency": "USD",
-    "currencySymbol": "$",
-    "fairValue": 133.39,
-    "fairValueUpside": -22.83,
-    "peRatio": 72.65,
-    "evEbitda": 23.95,
-    "marketCap": 66270000000,
-    "marketCapFormatted": "66.27 พันล้าน",
-    "epsGrowth5y": 0.8,
-    "changeOneDayPercent": 0.41,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "ดีมาก",
-    "financialGrowthHealth": "ดีมาก",
-    "financialProfitabilityHealth": "มูลค่าตามจริง",
-    "analystRatings": "ซื้อทันที",
-    "flagCode": "US",
-    "flagName": "United States",
-    "market": "US",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-18T20:59:59.000Z",
-    "sourceUpdatedTime": "2026-12-18T20:59:59.000Z",
-    "fetchedAt": "2026-12-20T06:31:50.240550+07:00"
+    "fetchedAt": "2026-12-20T07:59:17.910959+07:00"
   },
   {
     "id": "7881",
@@ -387,7 +357,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-18T20:59:59.000Z",
-    "fetchedAt": "2026-12-20T06:31:50.240550+07:00"
+    "fetchedAt": "2026-12-20T07:59:17.910959+07:00"
   },
   {
     "id": "20299",
@@ -417,7 +387,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-18T20:59:59.000Z",
-    "fetchedAt": "2026-12-20T06:31:50.240550+07:00"
+    "fetchedAt": "2026-12-20T07:59:17.910959+07:00"
+  },
+  {
+    "id": "20486",
+    "symbol": "DLR",
+    "name": "Digital Realty Trust Inc",
+    "shortName": "Digital Realty",
+    "link": "https://www.investing.com/equities/digital-realty-trust-inc",
+    "price": 172.85,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "fairValue": 134.31,
+    "fairValueUpside": -22.3,
+    "peRatio": 72.65,
+    "evEbitda": 23.95,
+    "marketCap": 66270000000,
+    "marketCapFormatted": "66.27 พันล้าน",
+    "epsGrowth5y": 0.8,
+    "changeOneDayPercent": 0.41,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "ดีมาก",
+    "financialGrowthHealth": "ดีมาก",
+    "financialProfitabilityHealth": "มูลค่าตามจริง",
+    "analystRatings": "ซื้อทันที",
+    "flagCode": "US",
+    "flagName": "United States",
+    "market": "US",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-18T20:59:59.000Z",
+    "sourceUpdatedTime": "2026-12-18T20:59:59.000Z",
+    "fetchedAt": "2026-12-20T07:59:17.910959+07:00"
   },
   {
     "id": "13866",
@@ -447,7 +447,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-18T20:59:59.000Z",
-    "fetchedAt": "2026-12-20T06:31:50.240550+07:00"
+    "fetchedAt": "2026-12-20T07:59:17.910959+07:00"
   },
   {
     "id": "20164",
@@ -477,7 +477,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-18T20:59:59.000Z",
-    "fetchedAt": "2026-12-20T06:31:50.240550+07:00"
+    "fetchedAt": "2026-12-20T07:59:17.910959+07:00"
   },
   {
     "id": "255",
@@ -507,7 +507,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-18T20:59:59.000Z",
-    "fetchedAt": "2026-12-20T06:31:50.240550+07:00"
+    "fetchedAt": "2026-12-20T07:59:17.910959+07:00"
   },
   {
     "id": "7997",
@@ -537,7 +537,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-18T20:59:59.000Z",
-    "fetchedAt": "2026-12-20T06:31:50.240550+07:00"
+    "fetchedAt": "2026-12-20T07:59:17.910959+07:00"
   },
   {
     "id": "8104",
@@ -567,7 +567,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-18T20:59:59.000Z",
-    "fetchedAt": "2026-12-20T06:31:50.240550+07:00"
+    "fetchedAt": "2026-12-20T07:59:17.910959+07:00"
   },
   {
     "id": "8147",
@@ -597,7 +597,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-18T20:59:59.000Z",
-    "fetchedAt": "2026-12-20T06:31:50.240550+07:00"
+    "fetchedAt": "2026-12-20T07:59:17.910959+07:00"
   },
   {
     "id": "19695",
@@ -627,7 +627,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-18T20:59:59.000Z",
-    "fetchedAt": "2026-12-20T06:31:50.240550+07:00"
+    "fetchedAt": "2026-12-20T07:59:17.910959+07:00"
   },
   {
     "id": "238",
@@ -657,7 +657,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-18T20:59:59.000Z",
-    "fetchedAt": "2026-12-20T06:31:50.240550+07:00"
+    "fetchedAt": "2026-12-20T07:59:17.910959+07:00"
   },
   {
     "id": "8122",
@@ -687,7 +687,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-18T20:59:59.000Z",
-    "fetchedAt": "2026-12-20T06:31:50.240550+07:00"
+    "fetchedAt": "2026-12-20T07:59:17.910959+07:00"
   },
   {
     "id": "6408",
@@ -717,7 +717,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-18T20:59:59.000Z",
-    "fetchedAt": "2026-12-20T06:31:50.240550+07:00"
+    "fetchedAt": "2026-12-20T07:59:17.910959+07:00"
   },
   {
     "id": "1206256",
@@ -747,7 +747,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-18T20:59:59.000Z",
-    "fetchedAt": "2026-12-20T06:31:50.240550+07:00"
+    "fetchedAt": "2026-12-20T07:59:17.910959+07:00"
   },
   {
     "id": "7976",
@@ -777,7 +777,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-18T20:59:59.000Z",
-    "fetchedAt": "2026-12-20T06:31:50.240550+07:00"
+    "fetchedAt": "2026-12-20T07:59:17.910959+07:00"
   },
   {
     "id": "8136",
@@ -807,7 +807,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-18T20:59:59.000Z",
-    "fetchedAt": "2026-12-20T06:31:50.240550+07:00"
+    "fetchedAt": "2026-12-20T07:59:17.910959+07:00"
+  },
+  {
+    "id": "8279",
+    "symbol": "RVTY",
+    "name": "Revvity Inc",
+    "shortName": "Revvity",
+    "link": "https://www.investing.com/equities/perkinelmer",
+    "price": 158.05,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "fairValue": 130.02,
+    "fairValueUpside": -17.74,
+    "peRatio": 70.38,
+    "evEbitda": 20.64,
+    "marketCap": 17590000000,
+    "marketCapFormatted": "17.59 พันล้าน",
+    "epsGrowth5y": -0.15,
+    "changeOneDayPercent": 0.29,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "ดีมาก",
+    "financialGrowthHealth": "ดี",
+    "financialProfitabilityHealth": "ดีมาก",
+    "analystRatings": "ซื้อ",
+    "flagCode": "US",
+    "flagName": "United States",
+    "market": "US",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-18T20:59:59.000Z",
+    "sourceUpdatedTime": "2026-12-18T20:59:59.000Z",
+    "fetchedAt": "2026-12-20T07:59:17.910959+07:00"
   },
   {
     "id": "276",
@@ -837,7 +867,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-18T20:59:59.000Z",
-    "fetchedAt": "2026-12-20T06:31:50.240550+07:00"
+    "fetchedAt": "2026-12-20T07:59:17.910959+07:00"
   },
   {
     "id": "6443",
@@ -867,36 +897,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-18T20:59:59.000Z",
-    "fetchedAt": "2026-12-20T06:31:50.240550+07:00"
-  },
-  {
-    "id": "8942",
-    "symbol": "A",
-    "name": "Agilent Technologies Inc",
-    "shortName": "Agilent Technologies",
-    "link": "https://www.investing.com/equities/agilent-tech",
-    "price": 184.58,
-    "currency": "USD",
-    "currencySymbol": "$",
-    "fairValue": 152.72,
-    "fairValueUpside": -17.26,
-    "peRatio": 36.01,
-    "evEbitda": 26.01,
-    "marketCap": 52200000000,
-    "marketCapFormatted": "52.2 พันล้าน",
-    "epsGrowth5y": 0.11,
-    "changeOneDayPercent": -0.33,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "ดีมาก",
-    "financialGrowthHealth": "มูลค่าตามจริง",
-    "financialProfitabilityHealth": "ดีเยี่ยม",
-    "analystRatings": "ซื้อ",
-    "flagCode": "US",
-    "flagName": "United States",
-    "market": "US",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-18T20:59:59.000Z",
-    "sourceUpdatedTime": "2026-12-18T20:59:59.000Z",
-    "fetchedAt": "2026-12-20T06:31:50.240550+07:00"
+    "fetchedAt": "2026-12-20T07:59:17.910959+07:00"
   }
 ]
