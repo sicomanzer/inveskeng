@@ -9,7 +9,7 @@
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 3.32,
-    "fairValueUpside": 62.66,
+    "fairValueUpside": 62.68,
     "peRatio": 2.82,
     "evEbitda": 2.3,
     "marketCap": 41640000000,
@@ -27,7 +27,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T10:45:47.245129+07:00"
+    "fetchedAt": "2026-12-20T17:52:57.657369+07:00"
   },
   {
     "id": "102554",
@@ -39,7 +39,7 @@
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 14.77,
-    "fairValueUpside": 62.62,
+    "fairValueUpside": 62.64,
     "peRatio": 14.1,
     "evEbitda": 9.69,
     "marketCap": 13250000000,
@@ -57,7 +57,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T10:45:47.245129+07:00"
+    "fetchedAt": "2026-12-20T17:52:57.657369+07:00"
   },
   {
     "id": "102518",
@@ -87,7 +87,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T10:45:47.245129+07:00"
+    "fetchedAt": "2026-12-20T17:52:57.657369+07:00"
   },
   {
     "id": "1177382",
@@ -117,7 +117,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T10:45:47.245129+07:00"
+    "fetchedAt": "2026-12-20T17:52:57.657369+07:00"
   },
   {
     "id": "102498",
@@ -129,7 +129,7 @@
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 1.43,
-    "fairValueUpside": 53.27,
+    "fairValueUpside": 53.28,
     "peRatio": 6.67,
     "evEbitda": 3.37,
     "marketCap": 1370000000,
@@ -147,7 +147,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T10:45:47.245129+07:00"
+    "fetchedAt": "2026-12-20T17:52:57.657369+07:00"
   },
   {
     "id": "1056157",
@@ -177,37 +177,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T10:45:47.245129+07:00"
-  },
-  {
-    "id": "1052357",
-    "symbol": "TOA",
-    "name": "TOA Paint Thailand PCL",
-    "shortName": "TOA Paint",
-    "link": "https://www.investing.com/equities/toa-paint",
-    "price": 15.2,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 23.1,
-    "fairValueUpside": 51.99,
-    "peRatio": 9.29,
-    "evEbitda": 5.14,
-    "marketCap": 29470000000,
-    "marketCapFormatted": "29.47 พันล้าน",
-    "epsGrowth5y": 0.15,
-    "changeOneDayPercent": 0.0,
-    "financialHealth": "ดีมาก",
-    "financialCashFlowHealth": "ดีเยี่ยม",
-    "financialGrowthHealth": "ดีมาก",
-    "financialProfitabilityHealth": "ดีเยี่ยม",
-    "analystRatings": "ซื้อ",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "undervalued",
-    "lastUpdateTime": "2026-12-18T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T10:45:47.245129+07:00"
+    "fetchedAt": "2026-12-20T17:52:57.657369+07:00"
   },
   {
     "id": "102829",
@@ -237,7 +207,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T10:45:47.245129+07:00"
+    "fetchedAt": "2026-12-20T17:52:57.657369+07:00"
   },
   {
     "id": "1043086",
@@ -267,7 +237,37 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T10:45:47.245129+07:00"
+    "fetchedAt": "2026-12-20T17:52:57.657369+07:00"
+  },
+  {
+    "id": "1052357",
+    "symbol": "TOA",
+    "name": "TOA Paint Thailand PCL",
+    "shortName": "TOA Paint",
+    "link": "https://www.investing.com/equities/toa-paint",
+    "price": 15.2,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 22.83,
+    "fairValueUpside": 50.2,
+    "peRatio": 9.29,
+    "evEbitda": 5.14,
+    "marketCap": 29470000000,
+    "marketCapFormatted": "29.47 พันล้าน",
+    "epsGrowth5y": 0.15,
+    "changeOneDayPercent": 0.0,
+    "financialHealth": "ดีมาก",
+    "financialCashFlowHealth": "ดีเยี่ยม",
+    "financialGrowthHealth": "ดีมาก",
+    "financialProfitabilityHealth": "ดีเยี่ยม",
+    "analystRatings": "ซื้อ",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "undervalued",
+    "lastUpdateTime": "2026-12-18T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
+    "fetchedAt": "2026-12-20T17:52:57.657369+07:00"
   },
   {
     "id": "1115209",
@@ -279,7 +279,7 @@
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 12.17,
-    "fairValueUpside": 49.53,
+    "fairValueUpside": 49.54,
     "peRatio": 9.22,
     "evEbitda": 6.27,
     "marketCap": 7650000000,
@@ -297,7 +297,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T10:45:47.245129+07:00"
+    "fetchedAt": "2026-12-20T17:52:57.657369+07:00"
   },
   {
     "id": "1173246",
@@ -327,7 +327,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T10:45:47.245129+07:00"
+    "fetchedAt": "2026-12-20T17:52:57.657369+07:00"
   },
   {
     "id": "1153457",
@@ -357,7 +357,37 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T10:45:47.245129+07:00"
+    "fetchedAt": "2026-12-20T17:52:57.657369+07:00"
+  },
+  {
+    "id": "102430",
+    "symbol": "SCAP",
+    "name": "Srisawad Capital 1969 PCL",
+    "shortName": "Srisawad Capital",
+    "link": "https://www.investing.com/equities/bangkok-first",
+    "price": 1.45,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 2.16,
+    "fairValueUpside": 48.67,
+    "peRatio": 5.74,
+    "evEbitda": 0.0,
+    "marketCap": 9820000000,
+    "marketCapFormatted": "9.82 พันล้าน",
+    "epsGrowth5y": -0.03,
+    "changeOneDayPercent": 0.0,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "ดีมาก",
+    "financialGrowthHealth": "ดี",
+    "financialProfitabilityHealth": "ดีมาก",
+    "analystRatings": "ซื้อทันที",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "undervalued",
+    "lastUpdateTime": "2026-12-18T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
+    "fetchedAt": "2026-12-20T17:52:57.657369+07:00"
   },
   {
     "id": "1198524",
@@ -387,7 +417,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T10:45:47.245129+07:00"
+    "fetchedAt": "2026-12-20T17:52:57.657369+07:00"
   },
   {
     "id": "102740",
@@ -399,7 +429,7 @@
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 15.47,
-    "fairValueUpside": 46.64,
+    "fairValueUpside": 46.65,
     "peRatio": 15.48,
     "evEbitda": 7.97,
     "marketCap": 8600000000,
@@ -417,7 +447,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T10:45:47.245129+07:00"
+    "fetchedAt": "2026-12-20T17:52:57.657369+07:00"
   },
   {
     "id": "943699",
@@ -447,7 +477,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T10:45:47.245129+07:00"
+    "fetchedAt": "2026-12-20T17:52:57.657369+07:00"
   },
   {
     "id": "1167326",
@@ -477,7 +507,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T10:45:47.245129+07:00"
+    "fetchedAt": "2026-12-20T17:52:57.657369+07:00"
   },
   {
     "id": "986211",
@@ -489,7 +519,7 @@
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 8.0,
-    "fairValueUpside": 45.42,
+    "fairValueUpside": 45.44,
     "peRatio": 13.59,
     "evEbitda": 10.56,
     "marketCap": 7530000000,
@@ -507,7 +537,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T10:45:47.245129+07:00"
+    "fetchedAt": "2026-12-20T17:52:57.657369+07:00"
   },
   {
     "id": "102674",
@@ -537,7 +567,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T10:45:47.245129+07:00"
+    "fetchedAt": "2026-12-20T17:52:57.657369+07:00"
   },
   {
     "id": "102743",
@@ -548,8 +578,8 @@
     "price": 22.65,
     "currency": "THB",
     "currencySymbol": "฿",
-    "fairValue": 32.66,
-    "fairValueUpside": 44.17,
+    "fairValue": 32.68,
+    "fairValueUpside": 44.28,
     "peRatio": 7.27,
     "evEbitda": 8.07,
     "marketCap": 7930000000,
@@ -567,37 +597,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T10:45:47.245129+07:00"
-  },
-  {
-    "id": "102602",
-    "symbol": "MBK",
-    "name": "MBK PCL",
-    "shortName": "MBK PCL",
-    "link": "https://www.investing.com/equities/mbk",
-    "price": 20.3,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 29.26,
-    "fairValueUpside": 44.14,
-    "peRatio": 6.84,
-    "evEbitda": 5.19,
-    "marketCap": 28370000000,
-    "marketCapFormatted": "28.37 พันล้าน",
-    "epsGrowth5y": 0.63,
-    "changeOneDayPercent": -0.98,
-    "financialHealth": "ดีมาก",
-    "financialCashFlowHealth": "ดีมาก",
-    "financialGrowthHealth": "ดีมาก",
-    "financialProfitabilityHealth": "ดีเยี่ยม",
-    "analystRatings": "ซื้อทันที",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "undervalued",
-    "lastUpdateTime": "2026-12-18T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T10:45:47.245129+07:00"
+    "fetchedAt": "2026-12-20T17:52:57.657369+07:00"
   },
   {
     "id": "102790",
@@ -627,37 +627,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T10:45:47.245129+07:00"
-  },
-  {
-    "id": "986274",
-    "symbol": "LHHOTELu",
-    "name": "LH Hotel Leasehold Real Estate Investment Trust",
-    "shortName": "LH Hotel Leasehold RE",
-    "link": "https://www.investing.com/equities/lh-hotel-leasehold-real-estate",
-    "price": 13.15,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 18.87,
-    "fairValueUpside": 43.53,
-    "peRatio": 13.06,
-    "evEbitda": 0.0,
-    "marketCap": 13790000000,
-    "marketCapFormatted": "13.79 พันล้าน",
-    "epsGrowth5y": 1.38,
-    "changeOneDayPercent": -0.75,
-    "financialHealth": "ดีมาก",
-    "financialCashFlowHealth": "ดีมาก",
-    "financialGrowthHealth": "ดี",
-    "financialProfitabilityHealth": "ดีมาก",
-    "analystRatings": "ซื้อ",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "undervalued",
-    "lastUpdateTime": "2026-12-18T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T10:45:47.245129+07:00"
+    "fetchedAt": "2026-12-20T17:52:57.657369+07:00"
   },
   {
     "id": "1213360",
@@ -687,7 +657,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T10:45:47.245129+07:00"
+    "fetchedAt": "2026-12-20T17:52:57.657369+07:00"
   },
   {
     "id": "1187007",
@@ -717,7 +687,37 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T10:45:47.245129+07:00"
+    "fetchedAt": "2026-12-20T17:52:57.657369+07:00"
+  },
+  {
+    "id": "102726",
+    "symbol": "SCCC",
+    "name": "Siam City Cement PCL",
+    "shortName": "Siam City Cement",
+    "link": "https://www.investing.com/equities/siam-city",
+    "price": 153.0,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 216.29,
+    "fairValueUpside": 41.37,
+    "peRatio": 10.92,
+    "evEbitda": 5.76,
+    "marketCap": 45590000000,
+    "marketCapFormatted": "45.59 พันล้าน",
+    "epsGrowth5y": 0.26,
+    "changeOneDayPercent": 0.0,
+    "financialHealth": "ดีมาก",
+    "financialCashFlowHealth": "ดี",
+    "financialGrowthHealth": "ดีมาก",
+    "financialProfitabilityHealth": "ดีมาก",
+    "analystRatings": "ซื้อทันที",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "undervalued",
+    "lastUpdateTime": "2026-12-18T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
+    "fetchedAt": "2026-12-20T17:52:57.657369+07:00"
   },
   {
     "id": "102457",
@@ -747,29 +747,29 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T10:45:47.245129+07:00"
+    "fetchedAt": "2026-12-20T17:52:57.657369+07:00"
   },
   {
-    "id": "102726",
-    "symbol": "SCCC",
-    "name": "Siam City Cement PCL",
-    "shortName": "Siam City Cement",
-    "link": "https://www.investing.com/equities/siam-city",
-    "price": 153.0,
+    "id": "1196441",
+    "symbol": "KLINIQ",
+    "name": "Klinique Medical Clinic PCL",
+    "shortName": "Klinique Medical Clinic PCL",
+    "link": "https://www.investing.com/equities/klinique-medical-clinic-pcl",
+    "price": 35.8,
     "currency": "THB",
     "currencySymbol": "฿",
-    "fairValue": 216.17,
-    "fairValueUpside": 41.29,
-    "peRatio": 10.92,
-    "evEbitda": 5.76,
-    "marketCap": 45590000000,
-    "marketCapFormatted": "45.59 พันล้าน",
-    "epsGrowth5y": 0.26,
-    "changeOneDayPercent": 0.0,
+    "fairValue": 50.47,
+    "fairValueUpside": 40.96,
+    "peRatio": null,
+    "evEbitda": 10.82,
+    "marketCap": 7880000000,
+    "marketCapFormatted": "7.88 พันล้าน",
+    "epsGrowth5y": 0.16,
+    "changeOneDayPercent": 0.56,
     "financialHealth": "ดีมาก",
     "financialCashFlowHealth": "ดี",
-    "financialGrowthHealth": "ดีมาก",
-    "financialProfitabilityHealth": "ดีมาก",
+    "financialGrowthHealth": "ดีเยี่ยม",
+    "financialProfitabilityHealth": "ดีเยี่ยม",
     "analystRatings": "ซื้อทันที",
     "flagCode": "TH",
     "flagName": "Thailand",
@@ -777,7 +777,37 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T10:45:47.245129+07:00"
+    "fetchedAt": "2026-12-20T17:52:57.657369+07:00"
+  },
+  {
+    "id": "102602",
+    "symbol": "MBK",
+    "name": "MBK PCL",
+    "shortName": "MBK PCL",
+    "link": "https://www.investing.com/equities/mbk",
+    "price": 20.3,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 28.5,
+    "fairValueUpside": 40.39,
+    "peRatio": 6.84,
+    "evEbitda": 5.19,
+    "marketCap": 28370000000,
+    "marketCapFormatted": "28.37 พันล้าน",
+    "epsGrowth5y": 0.63,
+    "changeOneDayPercent": -0.98,
+    "financialHealth": "ดีมาก",
+    "financialCashFlowHealth": "ดีมาก",
+    "financialGrowthHealth": "ดีมาก",
+    "financialProfitabilityHealth": "ดีเยี่ยม",
+    "analystRatings": "ซื้อทันที",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "undervalued",
+    "lastUpdateTime": "2026-12-18T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
+    "fetchedAt": "2026-12-20T17:52:57.657369+07:00"
   },
   {
     "id": "102731",
@@ -789,7 +819,7 @@
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 9.81,
-    "fairValueUpside": 39.76,
+    "fairValueUpside": 39.78,
     "peRatio": 14.36,
     "evEbitda": 10.08,
     "marketCap": 39330000000,
@@ -807,37 +837,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T10:45:47.245129+07:00"
-  },
-  {
-    "id": "102753",
-    "symbol": "SAWAD",
-    "name": "Srisawad Corporation PCL",
-    "shortName": "Srisawad",
-    "link": "https://www.investing.com/equities/srisawad-power",
-    "price": 20.6,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 28.73,
-    "fairValueUpside": 39.49,
-    "peRatio": 6.22,
-    "evEbitda": 0.0,
-    "marketCap": 34230000000,
-    "marketCapFormatted": "34.23 พันล้าน",
-    "epsGrowth5y": 0.02,
-    "changeOneDayPercent": 0.0,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "ดี",
-    "financialGrowthHealth": "มูลค่าตามจริง",
-    "financialProfitabilityHealth": "ดีมาก",
-    "analystRatings": "ซื้อ",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "undervalued",
-    "lastUpdateTime": "2026-12-18T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T10:45:47.245129+07:00"
+    "fetchedAt": "2026-12-20T17:52:57.657369+07:00"
   },
   {
     "id": "102398",
@@ -867,7 +867,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T10:45:47.245129+07:00"
+    "fetchedAt": "2026-12-20T17:52:57.657369+07:00"
   },
   {
     "id": "102617",
@@ -897,6 +897,6 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T10:45:47.245129+07:00"
+    "fetchedAt": "2026-12-20T17:52:57.657369+07:00"
   }
 ]
