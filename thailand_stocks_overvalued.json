@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T17:31:54.978360+07:00"
+    "fetchedAt": "2026-12-20T17:42:52.980336+07:00"
   },
   {
     "id": "1165537",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T17:31:54.978360+07:00"
+    "fetchedAt": "2026-12-20T17:42:52.980336+07:00"
   },
   {
     "id": "102451",
@@ -68,8 +68,8 @@
     "price": 6.1,
     "currency": "THB",
     "currencySymbol": "฿",
-    "fairValue": 4.64169979095459,
-    "fairValueUpside": -23.909999430179596,
+    "fairValue": 4.642300128936768,
+    "fairValueUpside": -23.899999260902405,
     "peRatio": 26.959999084472656,
     "evEbitda": 14.93392276763916,
     "marketCap": 63750000000,
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T17:31:54.978360+07:00"
+    "fetchedAt": "2026-12-20T17:42:52.980336+07:00"
   },
   {
     "id": "102683",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T17:31:54.978360+07:00"
+    "fetchedAt": "2026-12-20T17:42:52.980336+07:00"
   },
   {
     "id": "1130942",
@@ -128,7 +128,7 @@
     "price": 13.05,
     "currency": "THB",
     "currencySymbol": "฿",
-    "fairValue": 10.222700119018555,
+    "fairValue": 10.222599983215332,
     "fairValueUpside": -21.67000025510788,
     "peRatio": 11.520000457763672,
     "evEbitda": null,
@@ -147,37 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T17:31:54.978360+07:00"
-  },
-  {
-    "id": "986147",
-    "symbol": "BEM",
-    "name": "Bangkok Expressway and Metro PCL",
-    "shortName": "BEM",
-    "link": "https://www.investing.com/equities/bangkok-expressway-and-metro",
-    "price": 6.72,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 5.441800117492676,
-    "fairValueUpside": -19.020000100135803,
-    "peRatio": 26.59000015258789,
-    "evEbitda": 21.950761795043945,
-    "marketCap": 100650000000,
-    "marketCapFormatted": "100.65B",
-    "epsGrowth5y": 0.2806616425514221,
-    "changeOneDayPercent": 0.0,
-    "financialHealth": "FAIR",
-    "financialCashFlowHealth": "FAIR",
-    "financialGrowthHealth": "FAIR",
-    "financialProfitabilityHealth": "GREAT",
-    "analystRatings": "STRONG_BUY",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-18T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T17:31:54.978360+07:00"
+    "fetchedAt": "2026-12-20T17:42:52.980336+07:00"
   },
   {
     "id": "102567",
@@ -207,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T17:31:54.978360+07:00"
+    "fetchedAt": "2026-12-20T17:42:52.980336+07:00"
   },
   {
     "id": "102561",
@@ -237,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T17:31:54.978360+07:00"
+    "fetchedAt": "2026-12-20T17:42:52.980336+07:00"
   },
   {
     "id": "102714",
@@ -267,7 +237,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T17:31:54.978360+07:00"
+    "fetchedAt": "2026-12-20T17:42:52.980336+07:00"
+  },
+  {
+    "id": "102560",
+    "symbol": "KBANK",
+    "name": "Kasikornbank PCL",
+    "shortName": "Kasikornbank",
+    "link": "https://www.investing.com/equities/kasikornbank",
+    "price": 243.0,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 212.03790283203125,
+    "fairValueUpside": -12.73999959230423,
+    "peRatio": 11.239999771118164,
+    "evEbitda": null,
+    "marketCap": 571300000000,
+    "marketCapFormatted": "571.30B",
+    "epsGrowth5y": 0.0825149193406105,
+    "changeOneDayPercent": 0.0,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "FAIR",
+    "financialGrowthHealth": "GOOD",
+    "financialProfitabilityHealth": "GOOD",
+    "analystRatings": "STRONG_BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-18T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
+    "fetchedAt": "2026-12-20T17:42:52.980336+07:00"
   },
   {
     "id": "102869",
@@ -297,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T17:31:54.978360+07:00"
+    "fetchedAt": "2026-12-20T17:42:52.980336+07:00"
   },
   {
     "id": "986220",
@@ -327,7 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T17:31:54.978360+07:00"
+    "fetchedAt": "2026-12-20T17:42:52.980336+07:00"
   },
   {
     "id": "1008691",
@@ -357,6 +357,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T17:31:54.978360+07:00"
+    "fetchedAt": "2026-12-20T17:42:52.980336+07:00"
   }
 ]
