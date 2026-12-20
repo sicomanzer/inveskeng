@@ -8,10 +8,10 @@
     "price": 7.02,
     "currency": "THB",
     "currencySymbol": "฿",
-    "fairValue": 5.201700210571289,
-    "fairValueUpside": -25.90000033378601,
+    "fairValue": 5.202400207519531,
+    "fairValueUpside": -25.8899986743927,
     "peRatio": 22.0,
-    "evEbitda": 6.74913215637207,
+    "evEbitda": 6.788918972015381,
     "marketCap": 11580000000,
     "marketCapFormatted": "11.58B",
     "epsGrowth5y": 0.3331032395362854,
@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T21:49:42.380680+07:00"
+    "fetchedAt": "2026-12-21T03:38:38.566144+07:00"
   },
   {
     "id": "1165537",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T21:49:42.380680+07:00"
+    "fetchedAt": "2026-12-21T03:38:38.566144+07:00"
   },
   {
     "id": "102451",
@@ -71,7 +71,7 @@
     "fairValue": 4.642300128936768,
     "fairValueUpside": -23.899999260902405,
     "peRatio": 26.959999084472656,
-    "evEbitda": 14.93392276763916,
+    "evEbitda": 15.155673027038574,
     "marketCap": 63750000000,
     "marketCapFormatted": "63.75B",
     "epsGrowth5y": 0.5412642359733582,
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T21:49:42.380680+07:00"
+    "fetchedAt": "2026-12-21T03:38:38.566144+07:00"
   },
   {
     "id": "102683",
@@ -101,7 +101,7 @@
     "fairValue": 27.19729995727539,
     "fairValueUpside": -23.819999396800995,
     "peRatio": 13.789999961853027,
-    "evEbitda": 31.904644012451172,
+    "evEbitda": 32.050193786621094,
     "marketCap": 77650000000,
     "marketCapFormatted": "77.65B",
     "epsGrowth5y": -0.0839277133345604,
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T21:49:42.380680+07:00"
+    "fetchedAt": "2026-12-21T03:38:38.566144+07:00"
   },
   {
     "id": "1130942",
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T21:49:42.380680+07:00"
+    "fetchedAt": "2026-12-21T03:38:38.566144+07:00"
   },
   {
     "id": "102567",
@@ -177,7 +177,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T21:49:42.380680+07:00"
+    "fetchedAt": "2026-12-21T03:38:38.566144+07:00"
+  },
+  {
+    "id": "986147",
+    "symbol": "BEM",
+    "name": "Bangkok Expressway and Metro PCL",
+    "shortName": "BEM",
+    "link": "https://www.investing.com/equities/bangkok-expressway-and-metro",
+    "price": 6.72,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 5.491399765014648,
+    "fairValueUpside": -18.279999494552612,
+    "peRatio": 26.59000015258789,
+    "evEbitda": 21.950761795043945,
+    "marketCap": 100650000000,
+    "marketCapFormatted": "100.65B",
+    "epsGrowth5y": 0.2806616425514221,
+    "changeOneDayPercent": 0.0,
+    "financialHealth": "FAIR",
+    "financialCashFlowHealth": "FAIR",
+    "financialGrowthHealth": "FAIR",
+    "financialProfitabilityHealth": "GREAT",
+    "analystRatings": "STRONG_BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-18T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
+    "fetchedAt": "2026-12-21T03:38:38.566144+07:00"
   },
   {
     "id": "102561",
@@ -191,12 +221,12 @@
     "fairValue": 48.32270050048828,
     "fairValueUpside": -15.960000455379486,
     "peRatio": 60.790000915527344,
-    "evEbitda": 30.433528900146484,
+    "evEbitda": 33.95534896850586,
     "marketCap": 67970000000,
     "marketCapFormatted": "67.97B",
     "epsGrowth5y": -0.009749066084623337,
     "changeOneDayPercent": 0.88,
-    "financialHealth": "FAIR",
+    "financialHealth": "GOOD",
     "financialCashFlowHealth": "GREAT",
     "financialGrowthHealth": "FAIR",
     "financialProfitabilityHealth": "GOOD",
@@ -207,7 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T21:49:42.380680+07:00"
+    "fetchedAt": "2026-12-21T03:38:38.566144+07:00"
   },
   {
     "id": "102714",
@@ -237,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T21:49:42.380680+07:00"
+    "fetchedAt": "2026-12-21T03:38:38.566144+07:00"
   },
   {
     "id": "102560",
@@ -267,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T21:49:42.380680+07:00"
+    "fetchedAt": "2026-12-21T03:38:38.566144+07:00"
   },
   {
     "id": "102869",
@@ -281,7 +311,7 @@
     "fairValue": 3.8526999950408936,
     "fairValueUpside": -12.039999663829803,
     "peRatio": 14.979999542236328,
-    "evEbitda": 16.238351821899414,
+    "evEbitda": 16.291555404663086,
     "marketCap": 65470000000,
     "marketCapFormatted": "65.47B",
     "epsGrowth5y": 0.16825425624847412,
@@ -297,7 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T21:49:42.380680+07:00"
+    "fetchedAt": "2026-12-21T03:38:38.566144+07:00"
   },
   {
     "id": "986220",
@@ -308,10 +338,10 @@
     "price": 14.0,
     "currency": "THB",
     "currencySymbol": "฿",
-    "fairValue": 12.487000465393066,
-    "fairValueUpside": -10.809999704360962,
+    "fairValue": 12.489700317382812,
+    "fairValueUpside": -10.79000011086464,
     "peRatio": 11.390000343322754,
-    "evEbitda": 11.072721481323242,
+    "evEbitda": 10.961318969726562,
     "marketCap": 62980000000,
     "marketCapFormatted": "62.98B",
     "epsGrowth5y": -0.025386979803442955,
@@ -327,7 +357,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T21:49:42.380680+07:00"
+    "fetchedAt": "2026-12-21T03:38:38.566144+07:00"
   },
   {
     "id": "1008691",
@@ -357,6 +387,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T21:49:42.380680+07:00"
+    "fetchedAt": "2026-12-21T03:38:38.566144+07:00"
   }
 ]
