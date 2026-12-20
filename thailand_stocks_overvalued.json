@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T19:07:04.576727+07:00"
+    "fetchedAt": "2026-12-20T19:18:18.891697+07:00"
   },
   {
     "id": "1165537",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T19:07:04.576727+07:00"
+    "fetchedAt": "2026-12-20T19:18:18.891697+07:00"
   },
   {
     "id": "102451",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T19:07:04.576727+07:00"
+    "fetchedAt": "2026-12-20T19:18:18.891697+07:00"
   },
   {
     "id": "102683",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T19:07:04.576727+07:00"
+    "fetchedAt": "2026-12-20T19:18:18.891697+07:00"
   },
   {
     "id": "1130942",
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T19:07:04.576727+07:00"
+    "fetchedAt": "2026-12-20T19:18:18.891697+07:00"
   },
   {
     "id": "102567",
@@ -177,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T19:07:04.576727+07:00"
+    "fetchedAt": "2026-12-20T19:18:18.891697+07:00"
   },
   {
     "id": "986147",
@@ -207,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T19:07:04.576727+07:00"
+    "fetchedAt": "2026-12-20T19:18:18.891697+07:00"
   },
   {
     "id": "102561",
@@ -237,7 +237,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T19:07:04.576727+07:00"
+    "fetchedAt": "2026-12-20T19:18:18.891697+07:00"
+  },
+  {
+    "id": "102714",
+    "symbol": "SIRI",
+    "name": "Sansiri PCL",
+    "shortName": "Sansiri",
+    "link": "https://www.investing.com/equities/sansiri",
+    "price": 1.43,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 1.2244999408721924,
+    "fairValueUpside": -14.37000036239624,
+    "peRatio": 5.789999961853027,
+    "evEbitda": 19.18386459350586,
+    "marketCap": 25140000000,
+    "marketCapFormatted": "25.14B",
+    "epsGrowth5y": 0.3030032515525818,
+    "changeOneDayPercent": 0.7,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "FAIR",
+    "financialGrowthHealth": "FAIR",
+    "financialProfitabilityHealth": "GOOD",
+    "analystRatings": "STRONG_BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-18T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
+    "fetchedAt": "2026-12-20T19:18:18.891697+07:00"
   },
   {
     "id": "102560",
@@ -267,37 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T19:07:04.576727+07:00"
-  },
-  {
-    "id": "102869",
-    "symbol": "WHA",
-    "name": "WHA Corporation PCL",
-    "shortName": "WHA Corp",
-    "link": "https://www.investing.com/equities/wha-corporatio",
-    "price": 4.38,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 3.8526999950408936,
-    "fairValueUpside": -12.039999663829803,
-    "peRatio": 14.979999542236328,
-    "evEbitda": 16.238351821899414,
-    "marketCap": 65470000000,
-    "marketCapFormatted": "65.47B",
-    "epsGrowth5y": 0.16825425624847412,
-    "changeOneDayPercent": 0.46,
-    "financialHealth": "FAIR",
-    "financialCashFlowHealth": "FAIR",
-    "financialGrowthHealth": "WEAK",
-    "financialProfitabilityHealth": "GREAT",
-    "analystRatings": "STRONG_BUY",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-18T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T19:07:04.576727+07:00"
+    "fetchedAt": "2026-12-20T19:18:18.891697+07:00"
   },
   {
     "id": "986220",
@@ -327,7 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T19:07:04.576727+07:00"
+    "fetchedAt": "2026-12-20T19:18:18.891697+07:00"
   },
   {
     "id": "1008691",
@@ -357,6 +357,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-18T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-18T10:49:59.000Z",
-    "fetchedAt": "2026-12-20T19:07:04.576727+07:00"
+    "fetchedAt": "2026-12-20T19:18:18.891697+07:00"
   }
 ]
