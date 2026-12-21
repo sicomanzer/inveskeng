@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T05:21:44.196137+07:00"
+    "fetchedAt": "2026-12-22T05:32:10.736761+07:00"
   },
   {
     "id": "1209591",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T05:21:44.196137+07:00"
+    "fetchedAt": "2026-12-22T05:32:10.736761+07:00"
   },
   {
     "id": "102683",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T05:21:44.196137+07:00"
+    "fetchedAt": "2026-12-22T05:32:10.736761+07:00"
   },
   {
     "id": "102567",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T05:21:44.196137+07:00"
+    "fetchedAt": "2026-12-22T05:32:10.736761+07:00"
   },
   {
     "id": "986147",
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T05:21:44.196137+07:00"
+    "fetchedAt": "2026-12-22T05:32:10.736761+07:00"
   },
   {
     "id": "102561",
@@ -177,7 +177,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T05:21:44.196137+07:00"
+    "fetchedAt": "2026-12-22T05:32:10.736761+07:00"
+  },
+  {
+    "id": "1130942",
+    "symbol": "CPNREITu",
+    "name": "Cpn Retail Growth Leasehold REIT Unit",
+    "shortName": "Cpn Retail Growth Leasehold REIT Unt",
+    "link": "https://www.investing.com/equities/cpn-retail-growth-leasehold-reit",
+    "price": 13.0,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 10.760700225830078,
+    "fairValueUpside": -17.229999601840973,
+    "peRatio": 11.520000457763672,
+    "evEbitda": null,
+    "marketCap": 47070000000,
+    "marketCapFormatted": "47.07B",
+    "epsGrowth5y": 5.6928486824035645,
+    "changeOneDayPercent": -0.38,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "GOOD",
+    "financialGrowthHealth": "GOOD",
+    "financialProfitabilityHealth": "GREAT",
+    "analystRatings": "BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-21T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
+    "fetchedAt": "2026-12-22T05:32:10.736761+07:00"
   },
   {
     "id": "102714",
@@ -207,7 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T05:21:44.196137+07:00"
+    "fetchedAt": "2026-12-22T05:32:10.736761+07:00"
   },
   {
     "id": "102560",
@@ -237,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T05:21:44.196137+07:00"
+    "fetchedAt": "2026-12-22T05:32:10.736761+07:00"
   },
   {
     "id": "102869",
@@ -267,7 +297,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T05:21:44.196137+07:00"
+    "fetchedAt": "2026-12-22T05:32:10.736761+07:00"
+  },
+  {
+    "id": "102817",
+    "symbol": "GST",
+    "name": "Gulf Space Technology Public Company limited",
+    "shortName": "Gulf Space Tech Public",
+    "link": "https://www.investing.com/equities/thaicom",
+    "price": 8.7,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 7.763999938964844,
+    "fairValueUpside": -10.760000348091125,
+    "peRatio": 15.4399995803833,
+    "evEbitda": 13.409849166870117,
+    "marketCap": 9620000000,
+    "marketCapFormatted": "9.62B",
+    "epsGrowth5y": 1.5204097032546997,
+    "changeOneDayPercent": 1.64,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "FAIR",
+    "financialGrowthHealth": "FAIR",
+    "financialProfitabilityHealth": "GOOD",
+    "analystRatings": "BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-21T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
+    "fetchedAt": "2026-12-22T05:32:10.736761+07:00"
   },
   {
     "id": "1008691",
@@ -297,7 +357,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T05:21:44.196137+07:00"
+    "fetchedAt": "2026-12-22T05:32:10.736761+07:00"
   },
   {
     "id": "986220",
@@ -327,6 +387,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T05:21:44.196137+07:00"
+    "fetchedAt": "2026-12-22T05:32:10.736761+07:00"
   }
 ]
