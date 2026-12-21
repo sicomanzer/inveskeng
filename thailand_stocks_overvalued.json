@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T03:03:50.906093+07:00"
+    "fetchedAt": "2026-12-22T03:14:41.175923+07:00"
   },
   {
     "id": "1209591",
@@ -38,8 +38,8 @@
     "price": 6.88,
     "currency": "THB",
     "currencySymbol": "฿",
-    "fairValue": 5.202400207519531,
-    "fairValueUpside": -24.379999935626984,
+    "fairValue": 5.203100204467773,
+    "fairValueUpside": -24.369999766349792,
     "peRatio": 22.0,
     "evEbitda": 6.788918972015381,
     "marketCap": 11350000000,
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T03:03:50.906093+07:00"
+    "fetchedAt": "2026-12-22T03:14:41.175923+07:00"
   },
   {
     "id": "102683",
@@ -87,7 +87,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T03:03:50.906093+07:00"
+    "fetchedAt": "2026-12-22T03:14:41.175923+07:00"
+  },
+  {
+    "id": "102567",
+    "symbol": "KKP",
+    "name": "Kiatnakin Phatra Bank Public Company Limited",
+    "shortName": "Kiatnakin",
+    "link": "https://www.investing.com/equities/kiatnakin-bank",
+    "price": 107.0,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 85.54570007324219,
+    "fairValueUpside": -20.04999965429306,
+    "peRatio": 10.760000228881836,
+    "evEbitda": null,
+    "marketCap": 91250000000,
+    "marketCapFormatted": "91.25B",
+    "epsGrowth5y": 0.11424321681261063,
+    "changeOneDayPercent": 1.9,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "FAIR",
+    "financialGrowthHealth": "GOOD",
+    "financialProfitabilityHealth": "GREAT",
+    "analystRatings": "BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-21T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
+    "fetchedAt": "2026-12-22T03:14:41.175923+07:00"
   },
   {
     "id": "986147",
@@ -117,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T03:03:50.906093+07:00"
+    "fetchedAt": "2026-12-22T03:14:41.175923+07:00"
   },
   {
     "id": "102561",
@@ -147,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T03:03:50.906093+07:00"
+    "fetchedAt": "2026-12-22T03:14:41.175923+07:00"
   },
   {
     "id": "1130942",
@@ -177,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T03:03:50.906093+07:00"
+    "fetchedAt": "2026-12-22T03:14:41.175923+07:00"
   },
   {
     "id": "102714",
@@ -207,7 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T03:03:50.906093+07:00"
+    "fetchedAt": "2026-12-22T03:14:41.175923+07:00"
   },
   {
     "id": "102560",
@@ -237,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T03:03:50.906093+07:00"
+    "fetchedAt": "2026-12-22T03:14:41.175923+07:00"
   },
   {
     "id": "102869",
@@ -267,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T03:03:50.906093+07:00"
+    "fetchedAt": "2026-12-22T03:14:41.175923+07:00"
   },
   {
     "id": "102817",
@@ -297,7 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T03:03:50.906093+07:00"
+    "fetchedAt": "2026-12-22T03:14:41.175923+07:00"
   },
   {
     "id": "1008691",
@@ -327,36 +357,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T03:03:50.906093+07:00"
-  },
-  {
-    "id": "986220",
-    "symbol": "TU",
-    "name": "Thai Union Group PCL",
-    "shortName": "Thai Union",
-    "link": "https://www.investing.com/equities/thai-union-group-pcl",
-    "price": 13.9,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 12.493599891662598,
-    "fairValueUpside": -10.119999945163727,
-    "peRatio": 11.3100004196167,
-    "evEbitda": 10.961318969726562,
-    "marketCap": 62970000000,
-    "marketCapFormatted": "62.97B",
-    "epsGrowth5y": -0.025386979803442955,
-    "changeOneDayPercent": -0.71,
-    "financialHealth": "GOOD",
-    "financialCashFlowHealth": "FAIR",
-    "financialGrowthHealth": "FAIR",
-    "financialProfitabilityHealth": "GOOD",
-    "analystRatings": "-",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-21T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T03:03:50.906093+07:00"
+    "fetchedAt": "2026-12-22T03:14:41.175923+07:00"
   }
 ]
