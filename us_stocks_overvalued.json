@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T04:16:03.346597+07:00"
+    "fetchedAt": "2026-12-22T04:47:23.505862+07:00"
   },
   {
     "id": "1169889",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T04:16:03.346597+07:00"
+    "fetchedAt": "2026-12-22T04:47:23.505862+07:00"
   },
   {
     "id": "41268",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T04:16:03.346597+07:00"
+    "fetchedAt": "2026-12-22T04:47:23.505862+07:00"
   },
   {
     "id": "1114321",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T04:16:03.346597+07:00"
+    "fetchedAt": "2026-12-22T04:47:23.505862+07:00"
   },
   {
     "id": "13994",
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T04:16:03.346597+07:00"
+    "fetchedAt": "2026-12-22T04:47:23.505862+07:00"
   },
   {
     "id": "261",
@@ -159,7 +159,7 @@
     "currency": "USD",
     "currencySymbol": "$",
     "fairValue": 405.46,
-    "fairValueUpside": -35.36,
+    "fairValueUpside": -35.34,
     "peRatio": 34.96,
     "evEbitda": 27.12,
     "marketCap": 169120000000,
@@ -177,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T04:16:03.346597+07:00"
+    "fetchedAt": "2026-12-22T04:47:23.505862+07:00"
   },
   {
     "id": "13852",
@@ -189,7 +189,7 @@
     "currency": "USD",
     "currencySymbol": "$",
     "fairValue": 76.32,
-    "fairValueUpside": -31.95,
+    "fairValueUpside": -31.96,
     "peRatio": 73.47,
     "evEbitda": 20.49,
     "marketCap": 33390000000,
@@ -207,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T04:16:03.346597+07:00"
+    "fetchedAt": "2026-12-22T04:47:23.505862+07:00"
   },
   {
     "id": "13848",
@@ -219,7 +219,7 @@
     "currency": "USD",
     "currencySymbol": "$",
     "fairValue": 181.28,
-    "fairValueUpside": -29.05,
+    "fairValueUpside": -29.07,
     "peRatio": 110.18,
     "evEbitda": 55.8,
     "marketCap": 187420000000,
@@ -237,37 +237,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T04:16:03.346597+07:00"
+    "fetchedAt": "2026-12-22T04:47:23.505862+07:00"
   },
   {
-    "id": "8193",
-    "symbol": "GE",
-    "name": "GE Aerospace",
-    "shortName": "GE Aerospace",
-    "link": "https://www.investing.com/equities/general-electric",
-    "price": 349.22,
+    "id": "255",
+    "symbol": "F",
+    "name": "Ford Motor Company",
+    "shortName": "Ford Motor",
+    "link": "https://www.investing.com/equities/ford-motor-co",
+    "price": 12.5,
     "currency": "USD",
     "currencySymbol": "$",
-    "fairValue": 254.8,
-    "fairValueUpside": -27.06,
-    "peRatio": 39.77,
-    "evEbitda": 27.87,
-    "marketCap": 360830000000,
-    "marketCapFormatted": "360.83 พันล้าน",
-    "epsGrowth5y": -1.27,
-    "changeOneDayPercent": 2.88,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "มูลค่าตามจริง",
-    "financialGrowthHealth": "ดีมาก",
-    "financialProfitabilityHealth": "ดีเยี่ยม",
-    "analystRatings": "ซื้อทันที",
+    "fairValue": 9.36,
+    "fairValueUpside": -25.15,
+    "peRatio": -6.32,
+    "evEbitda": 23.61,
+    "marketCap": 49880000000,
+    "marketCapFormatted": "49.88 พันล้าน",
+    "epsGrowth5y": 0.58,
+    "changeOneDayPercent": 5.31,
+    "financialHealth": "มูลค่าตามจริง",
+    "financialCashFlowHealth": "แย่",
+    "financialGrowthHealth": "แย่",
+    "financialProfitabilityHealth": "แย่",
+    "analystRatings": "ซื้อ",
     "flagCode": "US",
     "flagName": "United States",
     "market": "US",
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T04:16:03.346597+07:00"
+    "fetchedAt": "2026-12-22T04:47:23.505862+07:00"
   },
   {
     "id": "7881",
@@ -279,7 +279,7 @@
     "currency": "USD",
     "currencySymbol": "$",
     "fairValue": 374.29,
-    "fairValueUpside": -23.17,
+    "fairValueUpside": -23.14,
     "peRatio": 437.13,
     "evEbitda": 29.82,
     "marketCap": 47880000000,
@@ -297,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T04:16:03.346597+07:00"
+    "fetchedAt": "2026-12-22T04:47:23.505862+07:00"
   },
   {
     "id": "20299",
@@ -309,7 +309,7 @@
     "currency": "USD",
     "currencySymbol": "$",
     "fairValue": 423.74,
-    "fairValueUpside": -22.55,
+    "fairValueUpside": -22.56,
     "peRatio": 40.83,
     "evEbitda": 23.26,
     "marketCap": 38910000000,
@@ -327,7 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T04:16:03.346597+07:00"
+    "fetchedAt": "2026-12-22T04:47:23.505862+07:00"
   },
   {
     "id": "13866",
@@ -357,7 +357,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T04:16:03.346597+07:00"
+    "fetchedAt": "2026-12-22T04:47:23.505862+07:00"
   },
   {
     "id": "20164",
@@ -369,7 +369,7 @@
     "currency": "USD",
     "currencySymbol": "$",
     "fairValue": 272.29,
-    "fairValueUpside": -22.2,
+    "fairValueUpside": -22.22,
     "peRatio": 421.63,
     "evEbitda": 20.97,
     "marketCap": 16760000000,
@@ -387,7 +387,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T04:16:03.346597+07:00"
+    "fetchedAt": "2026-12-22T04:47:23.505862+07:00"
   },
   {
     "id": "20486",
@@ -399,7 +399,7 @@
     "currency": "USD",
     "currencySymbol": "$",
     "fairValue": 134.31,
-    "fairValueUpside": -22.12,
+    "fairValueUpside": -22.1,
     "peRatio": 72.4,
     "evEbitda": 25.09,
     "marketCap": 66400000000,
@@ -417,7 +417,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T04:16:03.346597+07:00"
+    "fetchedAt": "2026-12-22T04:47:23.505862+07:00"
   },
   {
     "id": "8158",
@@ -429,7 +429,7 @@
     "currency": "USD",
     "currencySymbol": "$",
     "fairValue": 250.03,
-    "fairValueUpside": -22.0,
+    "fairValueUpside": -22.01,
     "peRatio": 33.76,
     "evEbitda": 21.77,
     "marketCap": 62260000000,
@@ -447,7 +447,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T04:16:03.346597+07:00"
+    "fetchedAt": "2026-12-22T04:47:23.505862+07:00"
   },
   {
     "id": "238",
@@ -459,7 +459,7 @@
     "currency": "USD",
     "currencySymbol": "$",
     "fairValue": 127.94,
-    "fairValueUpside": -20.63,
+    "fairValueUpside": -20.62,
     "peRatio": 17.28,
     "evEbitda": 75.4,
     "marketCap": 127740000000,
@@ -477,7 +477,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T04:16:03.346597+07:00"
+    "fetchedAt": "2026-12-22T04:47:23.505862+07:00"
   },
   {
     "id": "7997",
@@ -488,7 +488,7 @@
     "price": 121.66,
     "currency": "USD",
     "currencySymbol": "$",
-    "fairValue": 96.78,
+    "fairValue": 96.79,
     "fairValueUpside": -20.45,
     "peRatio": 46.59,
     "evEbitda": 22.68,
@@ -507,7 +507,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T04:16:03.346597+07:00"
+    "fetchedAt": "2026-12-22T04:47:23.505862+07:00"
   },
   {
     "id": "8122",
@@ -537,7 +537,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T04:16:03.346597+07:00"
+    "fetchedAt": "2026-12-22T04:47:23.505862+07:00"
   },
   {
     "id": "8104",
@@ -567,7 +567,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T04:16:03.346597+07:00"
+    "fetchedAt": "2026-12-22T04:47:23.505862+07:00"
   },
   {
     "id": "6408",
@@ -597,7 +597,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T04:16:03.346597+07:00"
+    "fetchedAt": "2026-12-22T04:47:23.505862+07:00"
   },
   {
     "id": "1206256",
@@ -627,7 +627,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T04:16:03.346597+07:00"
+    "fetchedAt": "2026-12-22T04:47:23.505862+07:00"
   },
   {
     "id": "7976",
@@ -639,7 +639,7 @@
     "currency": "USD",
     "currencySymbol": "$",
     "fairValue": 772.5,
-    "fairValueUpside": -18.35,
+    "fairValueUpside": -18.34,
     "peRatio": 32.52,
     "evEbitda": 22.7,
     "marketCap": 119300000000,
@@ -657,37 +657,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T04:16:03.346597+07:00"
-  },
-  {
-    "id": "8942",
-    "symbol": "A",
-    "name": "Agilent Technologies Inc",
-    "shortName": "Agilent Technologies",
-    "link": "https://www.investing.com/equities/agilent-tech",
-    "price": 186.86,
-    "currency": "USD",
-    "currencySymbol": "$",
-    "fairValue": 152.75,
-    "fairValueUpside": -18.23,
-    "peRatio": 36.26,
-    "evEbitda": 27.21,
-    "marketCap": 52680000000,
-    "marketCapFormatted": "52.68 พันล้าน",
-    "epsGrowth5y": 0.11,
-    "changeOneDayPercent": 1.24,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "ดีมาก",
-    "financialGrowthHealth": "มูลค่าตามจริง",
-    "financialProfitabilityHealth": "ดีเยี่ยม",
-    "analystRatings": "ซื้อ",
-    "flagCode": "US",
-    "flagName": "United States",
-    "market": "US",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-21T20:59:59.000Z",
-    "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T04:16:03.346597+07:00"
+    "fetchedAt": "2026-12-22T04:47:23.505862+07:00"
   },
   {
     "id": "8147",
@@ -699,7 +669,7 @@
     "currency": "USD",
     "currencySymbol": "$",
     "fairValue": 590.02,
-    "fairValueUpside": -18.22,
+    "fairValueUpside": -18.23,
     "peRatio": 38.14,
     "evEbitda": 24.68,
     "marketCap": 267340000000,
@@ -717,7 +687,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T04:16:03.346597+07:00"
+    "fetchedAt": "2026-12-22T04:47:23.505862+07:00"
   },
   {
     "id": "276",
@@ -729,7 +699,7 @@
     "currency": "USD",
     "currencySymbol": "$",
     "fairValue": 459.53,
-    "fairValueUpside": -17.99,
+    "fairValueUpside": -17.97,
     "peRatio": 45.05,
     "evEbitda": 27.91,
     "marketCap": 92660000000,
@@ -747,7 +717,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T04:16:03.346597+07:00"
+    "fetchedAt": "2026-12-22T04:47:23.505862+07:00"
   },
   {
     "id": "8136",
@@ -777,28 +747,28 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T04:16:03.346597+07:00"
+    "fetchedAt": "2026-12-22T04:47:23.505862+07:00"
   },
   {
-    "id": "39219",
-    "symbol": "AME",
-    "name": "Ametek Inc",
-    "shortName": "Ametek",
-    "link": "https://www.investing.com/equities/ametek-inc",
-    "price": 241.49,
+    "id": "260",
+    "symbol": "CSCO",
+    "name": "Cisco Systems Inc",
+    "shortName": "Cisco",
+    "link": "https://www.investing.com/equities/cisco-sys-inc",
+    "price": 131.5,
     "currency": "USD",
     "currencySymbol": "$",
-    "fairValue": 199.89,
-    "fairValueUpside": -17.24,
-    "peRatio": 33.99,
-    "evEbitda": 23.49,
-    "marketCap": 55390000000,
-    "marketCapFormatted": "55.39 พันล้าน",
-    "epsGrowth5y": 0.13,
-    "changeOneDayPercent": 0.62,
+    "fairValue": 109.26,
+    "fairValueUpside": -16.91,
+    "peRatio": 35.25,
+    "evEbitda": 25.7,
+    "marketCap": 518270000000,
+    "marketCapFormatted": "518.27 พันล้าน",
+    "epsGrowth5y": 0.07,
+    "changeOneDayPercent": 0.4,
     "financialHealth": "ดี",
-    "financialCashFlowHealth": "ดีมาก",
-    "financialGrowthHealth": "ดีมาก",
+    "financialCashFlowHealth": "ดี",
+    "financialGrowthHealth": "มูลค่าตามจริง",
     "financialProfitabilityHealth": "ดีเยี่ยม",
     "analystRatings": "ซื้อ",
     "flagCode": "US",
@@ -807,28 +777,58 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T04:16:03.346597+07:00"
+    "fetchedAt": "2026-12-22T04:47:23.505862+07:00"
   },
   {
-    "id": "958233",
-    "symbol": "LITE",
-    "name": "Lumentum Holdings Inc",
-    "shortName": "Lumentum Holdings Inc",
-    "link": "https://www.investing.com/equities/lumentum-holdings-inc",
-    "price": 688.78,
+    "id": "29723",
+    "symbol": "WAB",
+    "name": "Westinghouse Air Brake Technologies Corp",
+    "shortName": "Westinghouse Air Brake",
+    "link": "https://www.investing.com/equities/westinghouse-air-brake-tech",
+    "price": 284.15,
     "currency": "USD",
     "currencySymbol": "$",
-    "fairValue": 570.55,
-    "fairValueUpside": -17.17,
-    "peRatio": -8.34,
-    "evEbitda": 54.01,
-    "marketCap": 62420000000,
-    "marketCapFormatted": "62.42 พันล้าน",
-    "epsGrowth5y": -16.66,
-    "changeOneDayPercent": -0.35,
+    "fairValue": 237.4,
+    "fairValueUpside": -16.45,
+    "peRatio": 35.36,
+    "evEbitda": 19.43,
+    "marketCap": 47690000000,
+    "marketCapFormatted": "47.69 พันล้าน",
+    "epsGrowth5y": 0.27,
+    "changeOneDayPercent": 0.54,
     "financialHealth": "ดี",
     "financialCashFlowHealth": "ดี",
     "financialGrowthHealth": "ดีมาก",
+    "financialProfitabilityHealth": "ดีมาก",
+    "analystRatings": "ซื้อ",
+    "flagCode": "US",
+    "flagName": "United States",
+    "market": "US",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-21T20:59:59.000Z",
+    "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
+    "fetchedAt": "2026-12-22T04:47:23.505862+07:00"
+  },
+  {
+    "id": "239",
+    "symbol": "GM",
+    "name": "General Motors Company",
+    "shortName": "General Motors",
+    "link": "https://www.investing.com/equities/gen-motors",
+    "price": 91.43,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "fairValue": 76.46,
+    "fairValueUpside": -16.37,
+    "peRatio": 21.47,
+    "evEbitda": 9.14,
+    "marketCap": 77120000000,
+    "marketCapFormatted": "77.12 พันล้าน",
+    "epsGrowth5y": -0.08,
+    "changeOneDayPercent": 7.44,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "มูลค่าตามจริง",
+    "financialGrowthHealth": "มูลค่าตามจริง",
     "financialProfitabilityHealth": "มูลค่าตามจริง",
     "analystRatings": "ซื้อ",
     "flagCode": "US",
@@ -837,58 +837,58 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T04:16:03.346597+07:00"
+    "fetchedAt": "2026-12-22T04:47:23.505862+07:00"
   },
   {
-    "id": "1152784",
-    "symbol": "DDOG",
-    "name": "Datadog Inc",
-    "shortName": "Datadog",
-    "link": "https://www.investing.com/equities/datadog-inc",
-    "price": 204.14,
+    "id": "8016",
+    "symbol": "CMS",
+    "name": "CMS Energy Corporation",
+    "shortName": "CMS Energy",
+    "link": "https://www.investing.com/equities/cms-energy-corp",
+    "price": 69.1,
     "currency": "USD",
     "currencySymbol": "$",
-    "fairValue": 169.24,
-    "fairValueUpside": -17.1,
-    "peRatio": 285.2,
-    "evEbitda": 407.63,
-    "marketCap": 73730000000,
-    "marketCapFormatted": "73.73 พันล้าน",
-    "epsGrowth5y": -5.0,
-    "changeOneDayPercent": 0.5,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "ดีมาก",
-    "financialGrowthHealth": "ดีเยี่ยม",
-    "financialProfitabilityHealth": "มูลค่าตามจริง",
-    "analystRatings": "ซื้อทันที",
+    "fairValue": 58.09,
+    "fairValueUpside": -15.93,
+    "peRatio": 24.72,
+    "evEbitda": 13.51,
+    "marketCap": 21670000000,
+    "marketCapFormatted": "21.67 พันล้าน",
+    "epsGrowth5y": 0.05,
+    "changeOneDayPercent": 0.25,
+    "financialHealth": "มูลค่าตามจริง",
+    "financialCashFlowHealth": "มูลค่าตามจริง",
+    "financialGrowthHealth": "มูลค่าตามจริง",
+    "financialProfitabilityHealth": "ดี",
+    "analystRatings": "ซื้อ",
     "flagCode": "US",
     "flagName": "United States",
     "market": "US",
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T04:16:03.346597+07:00"
+    "fetchedAt": "2026-12-22T04:47:23.505862+07:00"
   },
   {
-    "id": "6443",
-    "symbol": "COST",
-    "name": "Costco Wholesale Corp",
-    "shortName": "Costco",
-    "link": "https://www.investing.com/equities/costco-whsl-corp-new",
-    "price": 1030.56,
+    "id": "8268",
+    "symbol": "TXN",
+    "name": "Texas Instruments Incorporated",
+    "shortName": "Texas Instruments",
+    "link": "https://www.investing.com/equities/texas-instru",
+    "price": 299.03,
     "currency": "USD",
     "currencySymbol": "$",
-    "fairValue": 858.44,
-    "fairValueUpside": -16.7,
-    "peRatio": 47.25,
-    "evEbitda": 31.02,
-    "marketCap": 457320000000,
-    "marketCapFormatted": "457.32 พันล้าน",
-    "epsGrowth5y": 0.14,
-    "changeOneDayPercent": -1.0,
+    "fairValue": 251.78,
+    "fairValueUpside": -15.8,
+    "peRatio": 38.49,
+    "evEbitda": 26.09,
+    "marketCap": 273160000000,
+    "marketCapFormatted": "273.16 พันล้าน",
+    "epsGrowth5y": 0.01,
+    "changeOneDayPercent": -0.29,
     "financialHealth": "ดี",
-    "financialCashFlowHealth": "ดี",
-    "financialGrowthHealth": "ดีมาก",
+    "financialCashFlowHealth": "ดีมาก",
+    "financialGrowthHealth": "ดี",
     "financialProfitabilityHealth": "ดีเยี่ยม",
     "analystRatings": "ซื้อ",
     "flagCode": "US",
@@ -897,6 +897,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T04:16:03.346597+07:00"
+    "fetchedAt": "2026-12-22T04:47:23.505862+07:00"
   }
 ]
