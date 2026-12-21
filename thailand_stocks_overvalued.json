@@ -9,7 +9,7 @@
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 4.642300128936768,
-    "fairValueUpside": -25.119999051094055,
+    "fairValueUpside": -24.879999458789825,
     "peRatio": 27.309999465942383,
     "evEbitda": 15.155673027038574,
     "marketCap": 64580000000,
@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T09:38:51.000Z",
     "sourceUpdatedTime": "2026-12-21T09:38:51.000Z",
-    "fetchedAt": "2026-12-21T16:57:21.912087+07:00"
+    "fetchedAt": "2026-12-21T17:08:23.275151+07:00"
   },
   {
     "id": "1165537",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T09:38:51.000Z",
     "sourceUpdatedTime": "2026-12-21T09:38:51.000Z",
-    "fetchedAt": "2026-12-21T16:57:21.912087+07:00"
+    "fetchedAt": "2026-12-21T17:08:23.275151+07:00"
   },
   {
     "id": "1209591",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T09:38:51.000Z",
     "sourceUpdatedTime": "2026-12-21T09:38:51.000Z",
-    "fetchedAt": "2026-12-21T16:57:21.912087+07:00"
+    "fetchedAt": "2026-12-21T17:08:23.275151+07:00"
   },
   {
     "id": "1130942",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T09:38:51.000Z",
     "sourceUpdatedTime": "2026-12-21T09:38:51.000Z",
-    "fetchedAt": "2026-12-21T16:57:21.912087+07:00"
+    "fetchedAt": "2026-12-21T17:08:23.275151+07:00"
   },
   {
     "id": "102683",
@@ -129,11 +129,11 @@
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 27.19729995727539,
-    "fairValueUpside": -21.170000731945038,
+    "fairValueUpside": -20.93999981880188,
     "peRatio": 13.289999961853027,
     "evEbitda": 32.050193786621094,
-    "marketCap": 75040000000,
-    "marketCapFormatted": "75.04B",
+    "marketCap": 74820000000,
+    "marketCapFormatted": "74.82B",
     "epsGrowth5y": -0.0839277133345604,
     "changeOneDayPercent": -3.64,
     "financialHealth": "GOOD",
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T09:38:51.000Z",
     "sourceUpdatedTime": "2026-12-21T09:38:51.000Z",
-    "fetchedAt": "2026-12-21T16:57:21.912087+07:00"
+    "fetchedAt": "2026-12-21T17:08:23.275151+07:00"
   },
   {
     "id": "102567",
@@ -159,11 +159,11 @@
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 85.54570007324219,
-    "fairValueUpside": -19.679999351501465,
+    "fairValueUpside": -20.04999965429306,
     "peRatio": 10.859999656677246,
     "evEbitda": null,
-    "marketCap": 91650000000,
-    "marketCapFormatted": "91.65B",
+    "marketCap": 92080000000,
+    "marketCapFormatted": "92.08B",
     "epsGrowth5y": 0.11424321681261063,
     "changeOneDayPercent": 1.9,
     "financialHealth": "GOOD",
@@ -177,37 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T09:38:51.000Z",
     "sourceUpdatedTime": "2026-12-21T09:38:51.000Z",
-    "fetchedAt": "2026-12-21T16:57:21.912087+07:00"
-  },
-  {
-    "id": "102561",
-    "symbol": "KCE",
-    "name": "KCE Electronics PCL",
-    "shortName": "KCE Electronics",
-    "link": "https://www.investing.com/equities/kce-elec",
-    "price": 59.5,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 48.32270050048828,
-    "fairValueUpside": -19.460000097751617,
-    "peRatio": 63.16999816894531,
-    "evEbitda": 33.95534896850586,
-    "marketCap": 70930000000,
-    "marketCapFormatted": "70.93B",
-    "epsGrowth5y": -0.009749066084623337,
-    "changeOneDayPercent": 3.48,
-    "financialHealth": "GOOD",
-    "financialCashFlowHealth": "GREAT",
-    "financialGrowthHealth": "FAIR",
-    "financialProfitabilityHealth": "GOOD",
-    "analystRatings": "STRONG_BUY",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-21T09:38:51.000Z",
-    "sourceUpdatedTime": "2026-12-21T09:38:51.000Z",
-    "fetchedAt": "2026-12-21T16:57:21.912087+07:00"
+    "fetchedAt": "2026-12-21T17:08:23.275151+07:00"
   },
   {
     "id": "986147",
@@ -218,12 +188,12 @@
     "price": 6.78,
     "currency": "THB",
     "currencySymbol": "฿",
-    "fairValue": 5.491399765014648,
-    "fairValueUpside": -19.009999930858612,
+    "fairValue": 5.492800235748291,
+    "fairValueUpside": -18.98999959230423,
     "peRatio": 26.75,
     "evEbitda": 21.950761795043945,
-    "marketCap": 101250000000,
-    "marketCapFormatted": "101.25B",
+    "marketCap": 101550000000,
+    "marketCapFormatted": "101.55B",
     "epsGrowth5y": 0.2806616425514221,
     "changeOneDayPercent": 0.89,
     "financialHealth": "FAIR",
@@ -237,7 +207,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T09:38:51.000Z",
     "sourceUpdatedTime": "2026-12-21T09:38:51.000Z",
-    "fetchedAt": "2026-12-21T16:57:21.912087+07:00"
+    "fetchedAt": "2026-12-21T17:08:23.275151+07:00"
+  },
+  {
+    "id": "102561",
+    "symbol": "KCE",
+    "name": "KCE Electronics PCL",
+    "shortName": "KCE Electronics",
+    "link": "https://www.investing.com/equities/kce-elec",
+    "price": 59.5,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 48.33000183105469,
+    "fairValueUpside": -18.770000338554382,
+    "peRatio": 63.16999816894531,
+    "evEbitda": 33.95534896850586,
+    "marketCap": 70330000000,
+    "marketCapFormatted": "70.33B",
+    "epsGrowth5y": -0.009749066084623337,
+    "changeOneDayPercent": 3.48,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "GREAT",
+    "financialGrowthHealth": "FAIR",
+    "financialProfitabilityHealth": "GOOD",
+    "analystRatings": "STRONG_BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-21T09:38:51.000Z",
+    "sourceUpdatedTime": "2026-12-21T09:38:51.000Z",
+    "fetchedAt": "2026-12-21T17:08:23.275151+07:00"
   },
   {
     "id": "102714",
@@ -248,8 +248,8 @@
     "price": 1.43,
     "currency": "THB",
     "currencySymbol": "฿",
-    "fairValue": 1.2244999408721924,
-    "fairValueUpside": -13.760000467300415,
+    "fairValue": 1.2245999574661255,
+    "fairValueUpside": -14.360000193119049,
     "peRatio": 5.789999961853027,
     "evEbitda": 19.18386459350586,
     "marketCap": 25140000000,
@@ -267,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T09:38:51.000Z",
     "sourceUpdatedTime": "2026-12-21T09:38:51.000Z",
-    "fetchedAt": "2026-12-21T16:57:21.912087+07:00"
+    "fetchedAt": "2026-12-21T17:08:23.275151+07:00"
   },
   {
     "id": "102560",
@@ -297,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T09:38:51.000Z",
     "sourceUpdatedTime": "2026-12-21T09:38:51.000Z",
-    "fetchedAt": "2026-12-21T16:57:21.912087+07:00"
+    "fetchedAt": "2026-12-21T17:08:23.275151+07:00"
   },
   {
     "id": "102869",
@@ -309,11 +309,11 @@
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 3.8529999256134033,
-    "fairValueUpside": -11.630000174045563,
+    "fairValueUpside": -12.030000239610672,
     "peRatio": 14.979999542236328,
     "evEbitda": 16.291555404663086,
-    "marketCap": 64870000000,
-    "marketCapFormatted": "64.87B",
+    "marketCap": 65470000000,
+    "marketCapFormatted": "65.47B",
     "epsGrowth5y": 0.16825425624847412,
     "changeOneDayPercent": 0.0,
     "financialHealth": "FAIR",
@@ -327,7 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T09:38:51.000Z",
     "sourceUpdatedTime": "2026-12-21T09:38:51.000Z",
-    "fetchedAt": "2026-12-21T16:57:21.912087+07:00"
+    "fetchedAt": "2026-12-21T17:08:23.275151+07:00"
   },
   {
     "id": "102817",
@@ -357,7 +357,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T09:38:51.000Z",
     "sourceUpdatedTime": "2026-12-21T09:38:51.000Z",
-    "fetchedAt": "2026-12-21T16:57:21.912087+07:00"
+    "fetchedAt": "2026-12-21T17:08:23.275151+07:00"
   },
   {
     "id": "1008691",
@@ -387,6 +387,36 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T09:38:51.000Z",
     "sourceUpdatedTime": "2026-12-21T09:38:51.000Z",
-    "fetchedAt": "2026-12-21T16:57:21.912087+07:00"
+    "fetchedAt": "2026-12-21T17:08:23.275151+07:00"
+  },
+  {
+    "id": "986220",
+    "symbol": "TU",
+    "name": "Thai Union Group PCL",
+    "shortName": "Thai Union",
+    "link": "https://www.investing.com/equities/thai-union-group-pcl",
+    "price": 13.9,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 12.490799903869629,
+    "fairValueUpside": -10.14000028371811,
+    "peRatio": 11.270000457763672,
+    "evEbitda": 10.961318969726562,
+    "marketCap": 64700000000,
+    "marketCapFormatted": "64.70B",
+    "epsGrowth5y": -0.025386979803442955,
+    "changeOneDayPercent": -0.71,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "FAIR",
+    "financialGrowthHealth": "FAIR",
+    "financialProfitabilityHealth": "GOOD",
+    "analystRatings": "-",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-21T09:38:51.000Z",
+    "sourceUpdatedTime": "2026-12-21T09:38:51.000Z",
+    "fetchedAt": "2026-12-21T17:08:23.275151+07:00"
   }
 ]
