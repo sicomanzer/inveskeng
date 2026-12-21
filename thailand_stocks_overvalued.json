@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T09:38:51.000Z",
     "sourceUpdatedTime": "2026-12-21T09:38:51.000Z",
-    "fetchedAt": "2026-12-21T19:08:53.959856+07:00"
+    "fetchedAt": "2026-12-21T19:19:40.366408+07:00"
   },
   {
     "id": "1209591",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T09:38:51.000Z",
     "sourceUpdatedTime": "2026-12-21T09:38:51.000Z",
-    "fetchedAt": "2026-12-21T19:08:53.959856+07:00"
+    "fetchedAt": "2026-12-21T19:19:40.366408+07:00"
   },
   {
     "id": "102683",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T09:38:51.000Z",
     "sourceUpdatedTime": "2026-12-21T09:38:51.000Z",
-    "fetchedAt": "2026-12-21T19:08:53.959856+07:00"
+    "fetchedAt": "2026-12-21T19:19:40.366408+07:00"
   },
   {
     "id": "102567",
@@ -102,8 +102,8 @@
     "fairValueUpside": -20.04999965429306,
     "peRatio": 10.760000228881836,
     "evEbitda": null,
-    "marketCap": 91260000000,
-    "marketCapFormatted": "91.26B",
+    "marketCap": 91240000000,
+    "marketCapFormatted": "91.24B",
     "epsGrowth5y": 0.11424321681261063,
     "changeOneDayPercent": 1.9,
     "financialHealth": "GOOD",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T09:38:51.000Z",
     "sourceUpdatedTime": "2026-12-21T09:38:51.000Z",
-    "fetchedAt": "2026-12-21T19:08:53.959856+07:00"
+    "fetchedAt": "2026-12-21T19:19:40.366408+07:00"
   },
   {
     "id": "986147",
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T09:38:51.000Z",
     "sourceUpdatedTime": "2026-12-21T09:38:51.000Z",
-    "fetchedAt": "2026-12-21T19:08:53.959856+07:00"
+    "fetchedAt": "2026-12-21T19:19:40.366408+07:00"
   },
   {
     "id": "102561",
@@ -177,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T09:38:51.000Z",
     "sourceUpdatedTime": "2026-12-21T09:38:51.000Z",
-    "fetchedAt": "2026-12-21T19:08:53.959856+07:00"
+    "fetchedAt": "2026-12-21T19:19:40.366408+07:00"
   },
   {
     "id": "1130942",
@@ -207,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T09:38:51.000Z",
     "sourceUpdatedTime": "2026-12-21T09:38:51.000Z",
-    "fetchedAt": "2026-12-21T19:08:53.959856+07:00"
+    "fetchedAt": "2026-12-21T19:19:40.366408+07:00"
   },
   {
     "id": "102714",
@@ -237,7 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T09:38:51.000Z",
     "sourceUpdatedTime": "2026-12-21T09:38:51.000Z",
-    "fetchedAt": "2026-12-21T19:08:53.959856+07:00"
+    "fetchedAt": "2026-12-21T19:19:40.366408+07:00"
   },
   {
     "id": "102560",
@@ -267,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T09:38:51.000Z",
     "sourceUpdatedTime": "2026-12-21T09:38:51.000Z",
-    "fetchedAt": "2026-12-21T19:08:53.959856+07:00"
+    "fetchedAt": "2026-12-21T19:19:40.366408+07:00"
   },
   {
     "id": "102869",
@@ -297,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T09:38:51.000Z",
     "sourceUpdatedTime": "2026-12-21T09:38:51.000Z",
-    "fetchedAt": "2026-12-21T19:08:53.959856+07:00"
+    "fetchedAt": "2026-12-21T19:19:40.366408+07:00"
   },
   {
     "id": "102817",
@@ -327,7 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T09:38:51.000Z",
     "sourceUpdatedTime": "2026-12-21T09:38:51.000Z",
-    "fetchedAt": "2026-12-21T19:08:53.959856+07:00"
+    "fetchedAt": "2026-12-21T19:19:40.366408+07:00"
   },
   {
     "id": "1008691",
@@ -357,6 +357,36 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T09:38:51.000Z",
     "sourceUpdatedTime": "2026-12-21T09:38:51.000Z",
-    "fetchedAt": "2026-12-21T19:08:53.959856+07:00"
+    "fetchedAt": "2026-12-21T19:19:40.366408+07:00"
+  },
+  {
+    "id": "986220",
+    "symbol": "TU",
+    "name": "Thai Union Group PCL",
+    "shortName": "Thai Union",
+    "link": "https://www.investing.com/equities/thai-union-group-pcl",
+    "price": 13.9,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 12.490799903869629,
+    "fairValueUpside": -10.14000028371811,
+    "peRatio": 11.3100004196167,
+    "evEbitda": 10.961318969726562,
+    "marketCap": 62970000000,
+    "marketCapFormatted": "62.97B",
+    "epsGrowth5y": -0.025386979803442955,
+    "changeOneDayPercent": -0.71,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "FAIR",
+    "financialGrowthHealth": "FAIR",
+    "financialProfitabilityHealth": "GOOD",
+    "analystRatings": "-",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-21T09:38:51.000Z",
+    "sourceUpdatedTime": "2026-12-21T09:38:51.000Z",
+    "fetchedAt": "2026-12-21T19:19:40.366408+07:00"
   }
 ]
