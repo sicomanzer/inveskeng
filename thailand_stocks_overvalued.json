@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T03:58:31.215303+07:00"
+    "fetchedAt": "2026-12-22T04:09:36.015565+07:00"
   },
   {
     "id": "1209591",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T03:58:31.215303+07:00"
+    "fetchedAt": "2026-12-22T04:09:36.015565+07:00"
   },
   {
     "id": "102683",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T03:58:31.215303+07:00"
+    "fetchedAt": "2026-12-22T04:09:36.015565+07:00"
   },
   {
     "id": "102567",
@@ -117,37 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T03:58:31.215303+07:00"
-  },
-  {
-    "id": "986147",
-    "symbol": "BEM",
-    "name": "Bangkok Expressway and Metro PCL",
-    "shortName": "BEM",
-    "link": "https://www.investing.com/equities/bangkok-expressway-and-metro",
-    "price": 6.78,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 5.492800235748291,
-    "fairValueUpside": -18.98999959230423,
-    "peRatio": 26.829999923706055,
-    "evEbitda": 21.950761795043945,
-    "marketCap": 101550000000,
-    "marketCapFormatted": "101.55B",
-    "epsGrowth5y": 0.2806616425514221,
-    "changeOneDayPercent": 0.89,
-    "financialHealth": "FAIR",
-    "financialCashFlowHealth": "FAIR",
-    "financialGrowthHealth": "FAIR",
-    "financialProfitabilityHealth": "GREAT",
-    "analystRatings": "STRONG_BUY",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-21T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T03:58:31.215303+07:00"
+    "fetchedAt": "2026-12-22T04:09:36.015565+07:00"
   },
   {
     "id": "102561",
@@ -177,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T03:58:31.215303+07:00"
+    "fetchedAt": "2026-12-22T04:09:36.015565+07:00"
   },
   {
     "id": "1130942",
@@ -207,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T03:58:31.215303+07:00"
+    "fetchedAt": "2026-12-22T04:09:36.015565+07:00"
   },
   {
     "id": "102714",
@@ -237,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T03:58:31.215303+07:00"
+    "fetchedAt": "2026-12-22T04:09:36.015565+07:00"
   },
   {
     "id": "102560",
@@ -267,37 +237,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T03:58:31.215303+07:00"
+    "fetchedAt": "2026-12-22T04:09:36.015565+07:00"
   },
   {
-    "id": "102817",
-    "symbol": "GST",
-    "name": "Gulf Space Technology Public Company limited",
-    "shortName": "Gulf Space Tech Public",
-    "link": "https://www.investing.com/equities/thaicom",
-    "price": 8.7,
+    "id": "102869",
+    "symbol": "WHA",
+    "name": "WHA Corporation PCL",
+    "shortName": "WHA Corp",
+    "link": "https://www.investing.com/equities/wha-corporatio",
+    "price": 4.38,
     "currency": "THB",
     "currencySymbol": "฿",
-    "fairValue": 7.763999938964844,
-    "fairValueUpside": -10.760000348091125,
-    "peRatio": 15.4399995803833,
-    "evEbitda": 13.409849166870117,
-    "marketCap": 9620000000,
-    "marketCapFormatted": "9.62B",
-    "epsGrowth5y": 1.5204097032546997,
-    "changeOneDayPercent": 1.64,
-    "financialHealth": "GOOD",
+    "fairValue": 3.8531999588012695,
+    "fairValueUpside": -12.030000239610672,
+    "peRatio": 14.979999542236328,
+    "evEbitda": 16.291555404663086,
+    "marketCap": 65470000000,
+    "marketCapFormatted": "65.47B",
+    "epsGrowth5y": 0.16825425624847412,
+    "changeOneDayPercent": 0.0,
+    "financialHealth": "FAIR",
     "financialCashFlowHealth": "FAIR",
-    "financialGrowthHealth": "FAIR",
-    "financialProfitabilityHealth": "GOOD",
-    "analystRatings": "BUY",
+    "financialGrowthHealth": "WEAK",
+    "financialProfitabilityHealth": "GREAT",
+    "analystRatings": "STRONG_BUY",
     "flagCode": "TH",
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T03:58:31.215303+07:00"
+    "fetchedAt": "2026-12-22T04:09:36.015565+07:00"
   },
   {
     "id": "1008691",
@@ -327,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T03:58:31.215303+07:00"
+    "fetchedAt": "2026-12-22T04:09:36.015565+07:00"
   },
   {
     "id": "986220",
@@ -357,6 +327,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T03:58:31.215303+07:00"
+    "fetchedAt": "2026-12-22T04:09:36.015565+07:00"
   }
 ]
