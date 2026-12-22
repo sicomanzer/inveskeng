@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T09:34:42.526866+07:00"
+    "fetchedAt": "2026-12-22T09:44:43.831567+07:00"
   },
   {
     "id": "1169889",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T09:34:42.526866+07:00"
+    "fetchedAt": "2026-12-22T09:44:43.831567+07:00"
   },
   {
     "id": "41268",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T09:34:42.526866+07:00"
+    "fetchedAt": "2026-12-22T09:44:43.831567+07:00"
   },
   {
     "id": "1114321",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T09:34:42.526866+07:00"
+    "fetchedAt": "2026-12-22T09:44:43.831567+07:00"
   },
   {
     "id": "13994",
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T09:34:42.526866+07:00"
+    "fetchedAt": "2026-12-22T09:44:43.831567+07:00"
   },
   {
     "id": "261",
@@ -177,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T09:34:42.526866+07:00"
+    "fetchedAt": "2026-12-22T09:44:43.831567+07:00"
   },
   {
     "id": "13852",
@@ -207,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T09:34:42.526866+07:00"
+    "fetchedAt": "2026-12-22T09:44:43.831567+07:00"
   },
   {
     "id": "13848",
@@ -237,7 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T09:34:42.526866+07:00"
+    "fetchedAt": "2026-12-22T09:44:43.831567+07:00"
   },
   {
     "id": "8193",
@@ -267,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T09:34:42.526866+07:00"
+    "fetchedAt": "2026-12-22T09:44:43.831567+07:00"
   },
   {
     "id": "255",
@@ -297,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T09:34:42.526866+07:00"
+    "fetchedAt": "2026-12-22T09:44:43.831567+07:00"
   },
   {
     "id": "7881",
@@ -327,7 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T09:34:42.526866+07:00"
+    "fetchedAt": "2026-12-22T09:44:43.831567+07:00"
   },
   {
     "id": "20299",
@@ -357,7 +357,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T09:34:42.526866+07:00"
+    "fetchedAt": "2026-12-22T09:44:43.831567+07:00"
+  },
+  {
+    "id": "13866",
+    "symbol": "VTR",
+    "name": "Ventas Inc",
+    "shortName": "Ventas",
+    "link": "https://www.investing.com/equities/ventas-inc",
+    "price": 90.31,
+    "currency": "USD",
+    "currencySymbol": "$",
+    "fairValue": 70.22,
+    "fairValueUpside": -22.25,
+    "peRatio": 174.14,
+    "evEbitda": 24.19,
+    "marketCap": 48070000000,
+    "marketCapFormatted": "48.07 พันล้าน",
+    "epsGrowth5y": -0.19,
+    "changeOneDayPercent": 0.67,
+    "financialHealth": "ดี",
+    "financialCashFlowHealth": "ดี",
+    "financialGrowthHealth": "ดีมาก",
+    "financialProfitabilityHealth": "มูลค่าตามจริง",
+    "analystRatings": "ซื้อ",
+    "flagCode": "US",
+    "flagName": "United States",
+    "market": "US",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-21T20:59:59.000Z",
+    "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
+    "fetchedAt": "2026-12-22T09:44:43.831567+07:00"
   },
   {
     "id": "20164",
@@ -387,7 +417,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T09:34:42.526866+07:00"
+    "fetchedAt": "2026-12-22T09:44:43.831567+07:00"
   },
   {
     "id": "20486",
@@ -417,7 +447,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T09:34:42.526866+07:00"
+    "fetchedAt": "2026-12-22T09:44:43.831567+07:00"
   },
   {
     "id": "8158",
@@ -447,7 +477,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T09:34:42.526866+07:00"
+    "fetchedAt": "2026-12-22T09:44:43.831567+07:00"
   },
   {
     "id": "238",
@@ -477,7 +507,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T09:34:42.526866+07:00"
+    "fetchedAt": "2026-12-22T09:44:43.831567+07:00"
   },
   {
     "id": "7997",
@@ -507,7 +537,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T09:34:42.526866+07:00"
+    "fetchedAt": "2026-12-22T09:44:43.831567+07:00"
   },
   {
     "id": "8122",
@@ -537,7 +567,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T09:34:42.526866+07:00"
+    "fetchedAt": "2026-12-22T09:44:43.831567+07:00"
   },
   {
     "id": "8104",
@@ -567,7 +597,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T09:34:42.526866+07:00"
+    "fetchedAt": "2026-12-22T09:44:43.831567+07:00"
   },
   {
     "id": "6408",
@@ -597,7 +627,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T09:34:42.526866+07:00"
+    "fetchedAt": "2026-12-22T09:44:43.831567+07:00"
   },
   {
     "id": "1206256",
@@ -627,7 +657,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T09:34:42.526866+07:00"
+    "fetchedAt": "2026-12-22T09:44:43.831567+07:00"
   },
   {
     "id": "7976",
@@ -657,7 +687,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T09:34:42.526866+07:00"
+    "fetchedAt": "2026-12-22T09:44:43.831567+07:00"
   },
   {
     "id": "8942",
@@ -687,7 +717,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T09:34:42.526866+07:00"
+    "fetchedAt": "2026-12-22T09:44:43.831567+07:00"
   },
   {
     "id": "8147",
@@ -717,7 +747,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T09:34:42.526866+07:00"
+    "fetchedAt": "2026-12-22T09:44:43.831567+07:00"
   },
   {
     "id": "276",
@@ -747,7 +777,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T09:34:42.526866+07:00"
+    "fetchedAt": "2026-12-22T09:44:43.831567+07:00"
   },
   {
     "id": "8136",
@@ -777,7 +807,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T09:34:42.526866+07:00"
+    "fetchedAt": "2026-12-22T09:44:43.831567+07:00"
   },
   {
     "id": "39219",
@@ -807,7 +837,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T09:34:42.526866+07:00"
+    "fetchedAt": "2026-12-22T09:44:43.831567+07:00"
   },
   {
     "id": "958233",
@@ -837,66 +867,36 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T09:34:42.526866+07:00"
+    "fetchedAt": "2026-12-22T09:44:43.831567+07:00"
   },
   {
-    "id": "260",
-    "symbol": "CSCO",
-    "name": "Cisco Systems Inc",
-    "shortName": "Cisco",
-    "link": "https://www.investing.com/equities/cisco-sys-inc",
-    "price": 131.5,
+    "id": "1152784",
+    "symbol": "DDOG",
+    "name": "Datadog Inc",
+    "shortName": "Datadog",
+    "link": "https://www.investing.com/equities/datadog-inc",
+    "price": 204.14,
     "currency": "USD",
     "currencySymbol": "$",
-    "fairValue": 109.26,
-    "fairValueUpside": -16.91,
-    "peRatio": 35.25,
-    "evEbitda": 25.7,
-    "marketCap": 518430000000,
-    "marketCapFormatted": "518.43 พันล้าน",
-    "epsGrowth5y": 0.07,
-    "changeOneDayPercent": 0.4,
+    "fairValue": 169.24,
+    "fairValueUpside": -17.1,
+    "peRatio": 285.2,
+    "evEbitda": 407.63,
+    "marketCap": 73700000000,
+    "marketCapFormatted": "73.7 พันล้าน",
+    "epsGrowth5y": -5.0,
+    "changeOneDayPercent": 0.5,
     "financialHealth": "ดี",
-    "financialCashFlowHealth": "ดี",
-    "financialGrowthHealth": "มูลค่าตามจริง",
-    "financialProfitabilityHealth": "ดีเยี่ยม",
-    "analystRatings": "ซื้อ",
+    "financialCashFlowHealth": "ดีมาก",
+    "financialGrowthHealth": "ดีเยี่ยม",
+    "financialProfitabilityHealth": "มูลค่าตามจริง",
+    "analystRatings": "ซื้อทันที",
     "flagCode": "US",
     "flagName": "United States",
     "market": "US",
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-21T20:59:59.000Z",
     "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T09:34:42.526866+07:00"
-  },
-  {
-    "id": "6443",
-    "symbol": "COST",
-    "name": "Costco Wholesale Corp",
-    "shortName": "Costco",
-    "link": "https://www.investing.com/equities/costco-whsl-corp-new",
-    "price": 1030.56,
-    "currency": "USD",
-    "currencySymbol": "$",
-    "fairValue": 858.44,
-    "fairValueUpside": -16.7,
-    "peRatio": 47.25,
-    "evEbitda": 31.02,
-    "marketCap": 457330000000,
-    "marketCapFormatted": "457.33 พันล้าน",
-    "epsGrowth5y": 0.14,
-    "changeOneDayPercent": -1.0,
-    "financialHealth": "ดี",
-    "financialCashFlowHealth": "ดี",
-    "financialGrowthHealth": "ดีมาก",
-    "financialProfitabilityHealth": "ดีเยี่ยม",
-    "analystRatings": "ซื้อ",
-    "flagCode": "US",
-    "flagName": "United States",
-    "market": "US",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-21T20:59:59.000Z",
-    "sourceUpdatedTime": "2026-12-21T20:59:59.000Z",
-    "fetchedAt": "2026-12-22T09:34:42.526866+07:00"
+    "fetchedAt": "2026-12-22T09:44:43.831567+07:00"
   }
 ]
