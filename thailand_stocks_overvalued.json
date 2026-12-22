@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-22T10:49:59.000Z",
-    "fetchedAt": "2026-12-23T03:50:02.201508+07:00"
+    "fetchedAt": "2026-12-23T04:00:52.016980+07:00"
   },
   {
     "id": "1165537",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-22T10:49:59.000Z",
-    "fetchedAt": "2026-12-23T03:50:02.201508+07:00"
+    "fetchedAt": "2026-12-23T04:00:52.016980+07:00"
   },
   {
     "id": "102683",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-22T10:49:59.000Z",
-    "fetchedAt": "2026-12-23T03:50:02.201508+07:00"
+    "fetchedAt": "2026-12-23T04:00:52.016980+07:00"
   },
   {
     "id": "1130942",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-22T10:49:59.000Z",
-    "fetchedAt": "2026-12-23T03:50:02.201508+07:00"
+    "fetchedAt": "2026-12-23T04:00:52.016980+07:00"
   },
   {
     "id": "102567",
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-22T10:49:59.000Z",
-    "fetchedAt": "2026-12-23T03:50:02.201508+07:00"
+    "fetchedAt": "2026-12-23T04:00:52.016980+07:00"
   },
   {
     "id": "986147",
@@ -177,37 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-22T10:49:59.000Z",
-    "fetchedAt": "2026-12-23T03:50:02.201508+07:00"
-  },
-  {
-    "id": "102561",
-    "symbol": "KCE",
-    "name": "KCE Electronics PCL",
-    "shortName": "KCE Electronics",
-    "link": "https://www.investing.com/equities/kce-elec",
-    "price": 58.75,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 49.30950164794922,
-    "fairValueUpside": -16.06999933719635,
-    "peRatio": 62.11000061035156,
-    "evEbitda": 33.95534896850586,
-    "marketCap": 69450000000,
-    "marketCapFormatted": "69.45B",
-    "epsGrowth5y": -0.009749066084623337,
-    "changeOneDayPercent": -1.26,
-    "financialHealth": "GOOD",
-    "financialCashFlowHealth": "GREAT",
-    "financialGrowthHealth": "FAIR",
-    "financialProfitabilityHealth": "GOOD",
-    "analystRatings": "STRONG_BUY",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-22T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-12-22T10:49:59.000Z",
-    "fetchedAt": "2026-12-23T03:50:02.201508+07:00"
+    "fetchedAt": "2026-12-23T04:00:52.016980+07:00"
   },
   {
     "id": "102560",
@@ -237,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-22T10:49:59.000Z",
-    "fetchedAt": "2026-12-23T03:50:02.201508+07:00"
+    "fetchedAt": "2026-12-23T04:00:52.016980+07:00"
   },
   {
     "id": "102714",
@@ -267,7 +237,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-22T10:49:59.000Z",
-    "fetchedAt": "2026-12-23T03:50:02.201508+07:00"
+    "fetchedAt": "2026-12-23T04:00:52.016980+07:00"
+  },
+  {
+    "id": "102869",
+    "symbol": "WHA",
+    "name": "WHA Corporation PCL",
+    "shortName": "WHA Corp",
+    "link": "https://www.investing.com/equities/wha-corporatio",
+    "price": 4.4,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 3.8531999588012695,
+    "fairValueUpside": -12.430000305175781,
+    "peRatio": 15.050000190734863,
+    "evEbitda": 16.291555404663086,
+    "marketCap": 65770000000,
+    "marketCapFormatted": "65.77B",
+    "epsGrowth5y": 0.16825425624847412,
+    "changeOneDayPercent": 0.46,
+    "financialHealth": "FAIR",
+    "financialCashFlowHealth": "FAIR",
+    "financialGrowthHealth": "WEAK",
+    "financialProfitabilityHealth": "GREAT",
+    "analystRatings": "STRONG_BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-22T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-22T10:49:59.000Z",
+    "fetchedAt": "2026-12-23T04:00:52.016980+07:00"
   },
   {
     "id": "986220",
@@ -297,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-22T10:49:59.000Z",
-    "fetchedAt": "2026-12-23T03:50:02.201508+07:00"
+    "fetchedAt": "2026-12-23T04:00:52.016980+07:00"
   },
   {
     "id": "1008691",
@@ -327,7 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-22T10:49:59.000Z",
-    "fetchedAt": "2026-12-23T03:50:02.201508+07:00"
+    "fetchedAt": "2026-12-23T04:00:52.016980+07:00"
   },
   {
     "id": "102817",
@@ -357,6 +357,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-22T10:49:59.000Z",
-    "fetchedAt": "2026-12-23T03:50:02.201508+07:00"
+    "fetchedAt": "2026-12-23T04:00:52.016980+07:00"
   }
 ]
