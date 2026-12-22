@@ -27,7 +27,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T09:08:20.905053+07:00"
+    "fetchedAt": "2026-12-22T09:18:36.078093+07:00"
   },
   {
     "id": "102547",
@@ -57,7 +57,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T09:08:20.905053+07:00"
+    "fetchedAt": "2026-12-22T09:18:36.078093+07:00"
   },
   {
     "id": "102518",
@@ -87,7 +87,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T09:08:20.905053+07:00"
+    "fetchedAt": "2026-12-22T09:18:36.078093+07:00"
   },
   {
     "id": "102498",
@@ -117,7 +117,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T09:08:20.905053+07:00"
+    "fetchedAt": "2026-12-22T09:18:36.078093+07:00"
   },
   {
     "id": "102466",
@@ -147,7 +147,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T09:08:20.905053+07:00"
+    "fetchedAt": "2026-12-22T09:18:36.078093+07:00"
   },
   {
     "id": "1052357",
@@ -177,7 +177,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T09:08:20.905053+07:00"
+    "fetchedAt": "2026-12-22T09:18:36.078093+07:00"
   },
   {
     "id": "1173246",
@@ -207,7 +207,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T09:08:20.905053+07:00"
+    "fetchedAt": "2026-12-22T09:18:36.078093+07:00"
   },
   {
     "id": "1043086",
@@ -237,7 +237,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T09:08:20.905053+07:00"
+    "fetchedAt": "2026-12-22T09:18:36.078093+07:00"
   },
   {
     "id": "1056157",
@@ -267,7 +267,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T09:08:20.905053+07:00"
+    "fetchedAt": "2026-12-22T09:18:36.078093+07:00"
   },
   {
     "id": "1115209",
@@ -297,7 +297,37 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T09:08:20.905053+07:00"
+    "fetchedAt": "2026-12-22T09:18:36.078093+07:00"
+  },
+  {
+    "id": "1198524",
+    "symbol": "MOSHI",
+    "name": "Moshi Moshi Retail Corporation PCL",
+    "shortName": "Moshi Moshi Retail",
+    "link": "https://www.investing.com/equities/moshi-moshi-retail",
+    "price": 33.1,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 49.11,
+    "fairValueUpside": 48.36,
+    "peRatio": null,
+    "evEbitda": 14.18,
+    "marketCap": 10920000000,
+    "marketCapFormatted": "10.92 พันล้าน",
+    "epsGrowth5y": 0.37,
+    "changeOneDayPercent": -1.49,
+    "financialHealth": "ดีมาก",
+    "financialCashFlowHealth": "ดีมาก",
+    "financialGrowthHealth": "ดีมาก",
+    "financialProfitabilityHealth": "ดีเยี่ยม",
+    "analystRatings": "ซื้อทันที",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "undervalued",
+    "lastUpdateTime": "2026-12-21T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
+    "fetchedAt": "2026-12-22T09:18:36.078093+07:00"
   },
   {
     "id": "102829",
@@ -327,7 +357,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T09:08:20.905053+07:00"
+    "fetchedAt": "2026-12-22T09:18:36.078093+07:00"
   },
   {
     "id": "102430",
@@ -357,7 +387,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T09:08:20.905053+07:00"
+    "fetchedAt": "2026-12-22T09:18:36.078093+07:00"
   },
   {
     "id": "1167326",
@@ -387,7 +417,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T09:08:20.905053+07:00"
+    "fetchedAt": "2026-12-22T09:18:36.078093+07:00"
   },
   {
     "id": "943699",
@@ -417,7 +447,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T09:08:20.905053+07:00"
+    "fetchedAt": "2026-12-22T09:18:36.078093+07:00"
   },
   {
     "id": "102674",
@@ -447,7 +477,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T09:08:20.905053+07:00"
+    "fetchedAt": "2026-12-22T09:18:36.078093+07:00"
   },
   {
     "id": "102790",
@@ -477,7 +507,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T09:08:20.905053+07:00"
+    "fetchedAt": "2026-12-22T09:18:36.078093+07:00"
   },
   {
     "id": "986211",
@@ -507,7 +537,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T09:08:20.905053+07:00"
+    "fetchedAt": "2026-12-22T09:18:36.078093+07:00"
   },
   {
     "id": "102743",
@@ -537,7 +567,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T09:08:20.905053+07:00"
+    "fetchedAt": "2026-12-22T09:18:36.078093+07:00"
   },
   {
     "id": "986274",
@@ -567,7 +597,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T09:08:20.905053+07:00"
+    "fetchedAt": "2026-12-22T09:18:36.078093+07:00"
   },
   {
     "id": "1177382",
@@ -597,7 +627,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T09:08:20.905053+07:00"
+    "fetchedAt": "2026-12-22T09:18:36.078093+07:00"
   },
   {
     "id": "1153457",
@@ -627,7 +657,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T09:08:20.905053+07:00"
+    "fetchedAt": "2026-12-22T09:18:36.078093+07:00"
   },
   {
     "id": "102740",
@@ -657,7 +687,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T09:08:20.905053+07:00"
+    "fetchedAt": "2026-12-22T09:18:36.078093+07:00"
   },
   {
     "id": "1213360",
@@ -687,37 +717,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T09:08:20.905053+07:00"
-  },
-  {
-    "id": "102602",
-    "symbol": "MBK",
-    "name": "MBK PCL",
-    "shortName": "MBK PCL",
-    "link": "https://www.investing.com/equities/mbk",
-    "price": 20.05,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 28.5,
-    "fairValueUpside": 42.16,
-    "peRatio": 6.76,
-    "evEbitda": 5.3,
-    "marketCap": 28020000000,
-    "marketCapFormatted": "28.02 พันล้าน",
-    "epsGrowth5y": 0.63,
-    "changeOneDayPercent": -1.23,
-    "financialHealth": "ดีมาก",
-    "financialCashFlowHealth": "ดีมาก",
-    "financialGrowthHealth": "ดีมาก",
-    "financialProfitabilityHealth": "ดีเยี่ยม",
-    "analystRatings": "ซื้อทันที",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "undervalued",
-    "lastUpdateTime": "2026-12-21T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T09:08:20.905053+07:00"
+    "fetchedAt": "2026-12-22T09:18:36.078093+07:00"
   },
   {
     "id": "102457",
@@ -747,7 +747,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T09:08:20.905053+07:00"
+    "fetchedAt": "2026-12-22T09:18:36.078093+07:00"
   },
   {
     "id": "102726",
@@ -777,7 +777,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T09:08:20.905053+07:00"
+    "fetchedAt": "2026-12-22T09:18:36.078093+07:00"
   },
   {
     "id": "986203",
@@ -807,7 +807,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T09:08:20.905053+07:00"
+    "fetchedAt": "2026-12-22T09:18:36.078093+07:00"
   },
   {
     "id": "102398",
@@ -837,7 +837,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T09:08:20.905053+07:00"
+    "fetchedAt": "2026-12-22T09:18:36.078093+07:00"
   },
   {
     "id": "102753",
@@ -867,7 +867,7 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T09:08:20.905053+07:00"
+    "fetchedAt": "2026-12-22T09:18:36.078093+07:00"
   },
   {
     "id": "1187007",
@@ -897,6 +897,6 @@
     "valuationType": "undervalued",
     "lastUpdateTime": "2026-12-21T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-21T10:49:59.000Z",
-    "fetchedAt": "2026-12-22T09:08:20.905053+07:00"
+    "fetchedAt": "2026-12-22T09:18:36.078093+07:00"
   }
 ]
