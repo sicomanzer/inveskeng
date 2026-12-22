@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T09:37:10.000Z",
     "sourceUpdatedTime": "2026-12-22T09:37:10.000Z",
-    "fetchedAt": "2026-12-22T19:37:18.903906+07:00"
+    "fetchedAt": "2026-12-22T19:48:06.773012+07:00"
   },
   {
     "id": "1165537",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T09:37:10.000Z",
     "sourceUpdatedTime": "2026-12-22T09:37:10.000Z",
-    "fetchedAt": "2026-12-22T19:37:18.903906+07:00"
+    "fetchedAt": "2026-12-22T19:48:06.773012+07:00"
   },
   {
     "id": "102683",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T09:37:10.000Z",
     "sourceUpdatedTime": "2026-12-22T09:37:10.000Z",
-    "fetchedAt": "2026-12-22T19:37:18.903906+07:00"
+    "fetchedAt": "2026-12-22T19:48:06.773012+07:00"
   },
   {
     "id": "1130942",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T09:37:10.000Z",
     "sourceUpdatedTime": "2026-12-22T09:37:10.000Z",
-    "fetchedAt": "2026-12-22T19:37:18.903906+07:00"
+    "fetchedAt": "2026-12-22T19:48:06.773012+07:00"
   },
   {
     "id": "102567",
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T09:37:10.000Z",
     "sourceUpdatedTime": "2026-12-22T09:37:10.000Z",
-    "fetchedAt": "2026-12-22T19:37:18.903906+07:00"
+    "fetchedAt": "2026-12-22T19:48:06.773012+07:00"
   },
   {
     "id": "986147",
@@ -177,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T09:37:10.000Z",
     "sourceUpdatedTime": "2026-12-22T09:37:10.000Z",
-    "fetchedAt": "2026-12-22T19:37:18.903906+07:00"
+    "fetchedAt": "2026-12-22T19:48:06.773012+07:00"
   },
   {
     "id": "102561",
@@ -207,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T09:37:10.000Z",
     "sourceUpdatedTime": "2026-12-22T09:37:10.000Z",
-    "fetchedAt": "2026-12-22T19:37:18.903906+07:00"
+    "fetchedAt": "2026-12-22T19:48:06.773012+07:00"
   },
   {
     "id": "102560",
@@ -237,7 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T09:37:10.000Z",
     "sourceUpdatedTime": "2026-12-22T09:37:10.000Z",
-    "fetchedAt": "2026-12-22T19:37:18.903906+07:00"
+    "fetchedAt": "2026-12-22T19:48:06.773012+07:00"
   },
   {
     "id": "102714",
@@ -267,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T09:37:10.000Z",
     "sourceUpdatedTime": "2026-12-22T09:37:10.000Z",
-    "fetchedAt": "2026-12-22T19:37:18.903906+07:00"
+    "fetchedAt": "2026-12-22T19:48:06.773012+07:00"
   },
   {
     "id": "102869",
@@ -297,7 +297,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T09:37:10.000Z",
     "sourceUpdatedTime": "2026-12-22T09:37:10.000Z",
-    "fetchedAt": "2026-12-22T19:37:18.903906+07:00"
+    "fetchedAt": "2026-12-22T19:48:06.773012+07:00"
+  },
+  {
+    "id": "986220",
+    "symbol": "TU",
+    "name": "Thai Union Group PCL",
+    "shortName": "Thai Union",
+    "link": "https://www.investing.com/equities/thai-union-group-pcl",
+    "price": 14.2,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 12.49470043182373,
+    "fairValueUpside": -12.00999990105629,
+    "peRatio": 11.5600004196167,
+    "evEbitda": 10.961318969726562,
+    "marketCap": 62770000000,
+    "marketCapFormatted": "62.77B",
+    "epsGrowth5y": -0.025386979803442955,
+    "changeOneDayPercent": 2.16,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "FAIR",
+    "financialGrowthHealth": "FAIR",
+    "financialProfitabilityHealth": "GOOD",
+    "analystRatings": "-",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-22T09:37:10.000Z",
+    "sourceUpdatedTime": "2026-12-22T09:37:10.000Z",
+    "fetchedAt": "2026-12-22T19:48:06.773012+07:00"
   },
   {
     "id": "1008691",
@@ -327,7 +357,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T09:37:10.000Z",
     "sourceUpdatedTime": "2026-12-22T09:37:10.000Z",
-    "fetchedAt": "2026-12-22T19:37:18.903906+07:00"
+    "fetchedAt": "2026-12-22T19:48:06.773012+07:00"
   },
   {
     "id": "102817",
@@ -357,6 +387,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T09:37:10.000Z",
     "sourceUpdatedTime": "2026-12-22T09:37:10.000Z",
-    "fetchedAt": "2026-12-22T19:37:18.903906+07:00"
+    "fetchedAt": "2026-12-22T19:48:06.773012+07:00"
   }
 ]
