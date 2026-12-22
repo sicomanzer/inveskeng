@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-22T10:49:59.000Z",
-    "fetchedAt": "2026-12-23T05:39:53.980079+07:00"
+    "fetchedAt": "2026-12-23T05:50:43.167451+07:00"
   },
   {
     "id": "1165537",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-22T10:49:59.000Z",
-    "fetchedAt": "2026-12-23T05:39:53.980079+07:00"
+    "fetchedAt": "2026-12-23T05:50:43.167451+07:00"
   },
   {
     "id": "102683",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-22T10:49:59.000Z",
-    "fetchedAt": "2026-12-23T05:39:53.980079+07:00"
+    "fetchedAt": "2026-12-23T05:50:43.167451+07:00"
   },
   {
     "id": "1130942",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-22T10:49:59.000Z",
-    "fetchedAt": "2026-12-23T05:39:53.980079+07:00"
+    "fetchedAt": "2026-12-23T05:50:43.167451+07:00"
   },
   {
     "id": "102567",
@@ -132,8 +132,8 @@
     "fairValueUpside": -20.79000025987625,
     "peRatio": 10.720000267028809,
     "evEbitda": null,
-    "marketCap": 90900000000,
-    "marketCapFormatted": "90.90B",
+    "marketCap": 92940000000,
+    "marketCapFormatted": "92.94B",
     "epsGrowth5y": 0.11424321681261063,
     "changeOneDayPercent": 0.93,
     "financialHealth": "GOOD",
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-22T10:49:59.000Z",
-    "fetchedAt": "2026-12-23T05:39:53.980079+07:00"
+    "fetchedAt": "2026-12-23T05:50:43.167451+07:00"
   },
   {
     "id": "986147",
@@ -177,37 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-22T10:49:59.000Z",
-    "fetchedAt": "2026-12-23T05:39:53.980079+07:00"
-  },
-  {
-    "id": "102561",
-    "symbol": "KCE",
-    "name": "KCE Electronics PCL",
-    "shortName": "KCE Electronics",
-    "link": "https://www.investing.com/equities/kce-elec",
-    "price": 58.75,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 49.30950164794922,
-    "fairValueUpside": -16.06999933719635,
-    "peRatio": 62.11000061035156,
-    "evEbitda": 33.95534896850586,
-    "marketCap": 69450000000,
-    "marketCapFormatted": "69.45B",
-    "epsGrowth5y": -0.009749066084623337,
-    "changeOneDayPercent": -1.26,
-    "financialHealth": "GOOD",
-    "financialCashFlowHealth": "GREAT",
-    "financialGrowthHealth": "FAIR",
-    "financialProfitabilityHealth": "GOOD",
-    "analystRatings": "STRONG_BUY",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-22T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-12-22T10:49:59.000Z",
-    "fetchedAt": "2026-12-23T05:39:53.980079+07:00"
+    "fetchedAt": "2026-12-23T05:50:43.167451+07:00"
   },
   {
     "id": "102560",
@@ -237,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-22T10:49:59.000Z",
-    "fetchedAt": "2026-12-23T05:39:53.980079+07:00"
+    "fetchedAt": "2026-12-23T05:50:43.167451+07:00"
   },
   {
     "id": "102714",
@@ -267,7 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-22T10:49:59.000Z",
-    "fetchedAt": "2026-12-23T05:39:53.980079+07:00"
+    "fetchedAt": "2026-12-23T05:50:43.167451+07:00"
   },
   {
     "id": "102869",
@@ -297,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-22T10:49:59.000Z",
-    "fetchedAt": "2026-12-23T05:39:53.980079+07:00"
+    "fetchedAt": "2026-12-23T05:50:43.167451+07:00"
   },
   {
     "id": "986220",
@@ -327,7 +297,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-22T10:49:59.000Z",
-    "fetchedAt": "2026-12-23T05:39:53.980079+07:00"
+    "fetchedAt": "2026-12-23T05:50:43.167451+07:00"
+  },
+  {
+    "id": "1008691",
+    "symbol": "WHAUP",
+    "name": "Wha Utilities and Power PCL",
+    "shortName": "Wha Utilities",
+    "link": "https://www.investing.com/equities/wha-utilities-and-power-pcl",
+    "price": 6.4,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 5.656300067901611,
+    "fairValueUpside": -11.620000004768372,
+    "peRatio": 17.25,
+    "evEbitda": 14.094317436218262,
+    "marketCap": 24480000000,
+    "marketCapFormatted": "24.48B",
+    "epsGrowth5y": 0.31616318225860596,
+    "changeOneDayPercent": 1.59,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "GOOD",
+    "financialGrowthHealth": "GREAT",
+    "financialProfitabilityHealth": "GOOD",
+    "analystRatings": "STRONG_BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-22T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-22T10:49:59.000Z",
+    "fetchedAt": "2026-12-23T05:50:43.167451+07:00"
   },
   {
     "id": "102817",
@@ -342,8 +342,8 @@
     "fairValueUpside": -11.36000007390976,
     "peRatio": 15.550000190734863,
     "evEbitda": 13.409849166870117,
-    "marketCap": 9580000000,
-    "marketCapFormatted": "9.58B",
+    "marketCap": 9600000000,
+    "marketCapFormatted": "9.60B",
     "epsGrowth5y": 1.5204097032546997,
     "changeOneDayPercent": 0.69,
     "financialHealth": "GOOD",
@@ -357,6 +357,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-22T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-22T10:49:59.000Z",
-    "fetchedAt": "2026-12-23T05:39:53.980079+07:00"
+    "fetchedAt": "2026-12-23T05:50:43.167451+07:00"
   }
 ]
