@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-23T05:29:57.000Z",
     "sourceUpdatedTime": "2026-12-23T05:29:57.000Z",
-    "fetchedAt": "2026-12-23T13:13:17.714343+07:00"
+    "fetchedAt": "2026-12-23T13:24:06.991267+07:00"
   },
   {
     "id": "1165537",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-23T05:29:57.000Z",
     "sourceUpdatedTime": "2026-12-23T05:29:57.000Z",
-    "fetchedAt": "2026-12-23T13:13:17.714343+07:00"
+    "fetchedAt": "2026-12-23T13:24:06.991267+07:00"
   },
   {
     "id": "1130942",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-23T05:29:57.000Z",
     "sourceUpdatedTime": "2026-12-23T05:29:57.000Z",
-    "fetchedAt": "2026-12-23T13:13:17.714343+07:00"
+    "fetchedAt": "2026-12-23T13:24:06.991267+07:00"
   },
   {
     "id": "102567",
@@ -99,11 +99,11 @@
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 85.54570007324219,
-    "fairValueUpside": -21.160000562667847,
+    "fairValueUpside": -20.79000025987625,
     "peRatio": 10.960000038146973,
     "evEbitda": null,
-    "marketCap": 93370000000,
-    "marketCapFormatted": "93.37B",
+    "marketCap": 92940000000,
+    "marketCapFormatted": "92.94B",
     "epsGrowth5y": 0.11424321681261063,
     "changeOneDayPercent": 0.0,
     "financialHealth": "GOOD",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-23T05:29:57.000Z",
     "sourceUpdatedTime": "2026-12-23T05:29:57.000Z",
-    "fetchedAt": "2026-12-23T13:13:17.714343+07:00"
+    "fetchedAt": "2026-12-23T13:24:06.991267+07:00"
   },
   {
     "id": "102683",
@@ -130,10 +130,10 @@
     "currencySymbol": "฿",
     "fairValue": 27.201200485229492,
     "fairValueUpside": -20.70000022649765,
-    "peRatio": 13.210000038146973,
+    "peRatio": 13.25,
     "evEbitda": 32.050193786621094,
-    "marketCap": 74380000000,
-    "marketCapFormatted": "74.38B",
+    "marketCap": 74600000000,
+    "marketCapFormatted": "74.60B",
     "epsGrowth5y": -0.0839277133345604,
     "changeOneDayPercent": -0.87,
     "financialHealth": "GOOD",
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-23T05:29:57.000Z",
     "sourceUpdatedTime": "2026-12-23T05:29:57.000Z",
-    "fetchedAt": "2026-12-23T13:13:17.714343+07:00"
+    "fetchedAt": "2026-12-23T13:24:06.991267+07:00"
   },
   {
     "id": "986147",
@@ -177,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-23T05:29:57.000Z",
     "sourceUpdatedTime": "2026-12-23T05:29:57.000Z",
-    "fetchedAt": "2026-12-23T13:13:17.714343+07:00"
+    "fetchedAt": "2026-12-23T13:24:06.991267+07:00"
   },
   {
     "id": "102561",
@@ -207,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-23T05:29:57.000Z",
     "sourceUpdatedTime": "2026-12-23T05:29:57.000Z",
-    "fetchedAt": "2026-12-23T13:13:17.714343+07:00"
+    "fetchedAt": "2026-12-23T13:24:06.991267+07:00"
   },
   {
     "id": "102560",
@@ -219,7 +219,7 @@
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 212.03790283203125,
-    "fairValueUpside": -14.499999582767487,
+    "fairValueUpside": -14.839999377727509,
     "peRatio": 11.520000457763672,
     "evEbitda": null,
     "marketCap": 585410000000,
@@ -237,7 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-23T05:29:57.000Z",
     "sourceUpdatedTime": "2026-12-23T05:29:57.000Z",
-    "fetchedAt": "2026-12-23T13:13:17.714343+07:00"
+    "fetchedAt": "2026-12-23T13:24:06.991267+07:00"
   },
   {
     "id": "102714",
@@ -267,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-23T05:29:57.000Z",
     "sourceUpdatedTime": "2026-12-23T05:29:57.000Z",
-    "fetchedAt": "2026-12-23T13:13:17.714343+07:00"
+    "fetchedAt": "2026-12-23T13:24:06.991267+07:00"
   },
   {
     "id": "986220",
@@ -279,11 +279,11 @@
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 12.498100280761719,
-    "fairValueUpside": -11.990000307559967,
-    "peRatio": 11.600000381469727,
+    "fairValueUpside": -11.670000106096268,
+    "peRatio": 11.520000457763672,
     "evEbitda": 10.961318969726562,
-    "marketCap": 66100000000,
-    "marketCapFormatted": "66.10B",
+    "marketCap": 65870000000,
+    "marketCapFormatted": "65.87B",
     "epsGrowth5y": -0.025386979803442955,
     "changeOneDayPercent": -0.35,
     "financialHealth": "GOOD",
@@ -297,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-23T05:29:57.000Z",
     "sourceUpdatedTime": "2026-12-23T05:29:57.000Z",
-    "fetchedAt": "2026-12-23T13:13:17.714343+07:00"
+    "fetchedAt": "2026-12-23T13:24:06.991267+07:00"
   },
   {
     "id": "102869",
@@ -327,7 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-23T05:29:57.000Z",
     "sourceUpdatedTime": "2026-12-23T05:29:57.000Z",
-    "fetchedAt": "2026-12-23T13:13:17.714343+07:00"
+    "fetchedAt": "2026-12-23T13:24:06.991267+07:00"
   },
   {
     "id": "102817",
@@ -357,6 +357,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-23T05:29:57.000Z",
     "sourceUpdatedTime": "2026-12-23T05:29:57.000Z",
-    "fetchedAt": "2026-12-23T13:13:17.714343+07:00"
+    "fetchedAt": "2026-12-23T13:24:06.991267+07:00"
   }
 ]
