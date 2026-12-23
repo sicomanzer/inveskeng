@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-23T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-23T10:49:59.000Z",
-    "fetchedAt": "2026-12-24T01:44:54.998578+07:00"
+    "fetchedAt": "2026-12-24T01:55:45.153224+07:00"
   },
   {
     "id": "1165537",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-23T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-23T10:49:59.000Z",
-    "fetchedAt": "2026-12-24T01:44:54.998578+07:00"
+    "fetchedAt": "2026-12-24T01:55:45.153224+07:00"
   },
   {
     "id": "1130942",
@@ -87,37 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-23T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-23T10:49:59.000Z",
-    "fetchedAt": "2026-12-24T01:44:54.998578+07:00"
-  },
-  {
-    "id": "102683",
-    "symbol": "RATCH",
-    "name": "RATCH Group Public Company Limited",
-    "shortName": "Ratch Group",
-    "link": "https://www.investing.com/equities/ratchaburi",
-    "price": 34.3,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 27.20319938659668,
-    "fairValueUpside": -20.69000005722046,
-    "peRatio": 13.25,
-    "evEbitda": 32.050193786621094,
-    "marketCap": 74600000000,
-    "marketCapFormatted": "74.60B",
-    "epsGrowth5y": -0.0839277133345604,
-    "changeOneDayPercent": -0.87,
-    "financialHealth": "GOOD",
-    "financialCashFlowHealth": "GOOD",
-    "financialGrowthHealth": "FAIR",
-    "financialProfitabilityHealth": "FAIR",
-    "analystRatings": "BUY",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-23T10:49:59.000Z",
-    "sourceUpdatedTime": "2026-12-23T10:49:59.000Z",
-    "fetchedAt": "2026-12-24T01:44:54.998578+07:00"
+    "fetchedAt": "2026-12-24T01:55:45.153224+07:00"
   },
   {
     "id": "986147",
@@ -147,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-23T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-23T10:49:59.000Z",
-    "fetchedAt": "2026-12-24T01:44:54.998578+07:00"
+    "fetchedAt": "2026-12-24T01:55:45.153224+07:00"
   },
   {
     "id": "102567",
@@ -177,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-23T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-23T10:49:59.000Z",
-    "fetchedAt": "2026-12-24T01:44:54.998578+07:00"
+    "fetchedAt": "2026-12-24T01:55:45.153224+07:00"
   },
   {
     "id": "102561",
@@ -207,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-23T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-23T10:49:59.000Z",
-    "fetchedAt": "2026-12-24T01:44:54.998578+07:00"
+    "fetchedAt": "2026-12-24T01:55:45.153224+07:00"
   },
   {
     "id": "102714",
@@ -237,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-23T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-23T10:49:59.000Z",
-    "fetchedAt": "2026-12-24T01:44:54.998578+07:00"
+    "fetchedAt": "2026-12-24T01:55:45.153224+07:00"
   },
   {
     "id": "102560",
@@ -267,7 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-23T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-23T10:49:59.000Z",
-    "fetchedAt": "2026-12-24T01:44:54.998578+07:00"
+    "fetchedAt": "2026-12-24T01:55:45.153224+07:00"
   },
   {
     "id": "986220",
@@ -297,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-23T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-23T10:49:59.000Z",
-    "fetchedAt": "2026-12-24T01:44:54.998578+07:00"
+    "fetchedAt": "2026-12-24T01:55:45.153224+07:00"
   },
   {
     "id": "102817",
@@ -327,6 +297,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-23T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-23T10:49:59.000Z",
-    "fetchedAt": "2026-12-24T01:44:54.998578+07:00"
+    "fetchedAt": "2026-12-24T01:55:45.153224+07:00"
   }
 ]
