@@ -2,8 +2,8 @@
   {
     "id": "1209591",
     "symbol": "Aaaa",
-    "name": "Aaaaaaaaaaaaa",
-    "shortName": "Aaaaaaaaaaaa",
+    "name": "Aaaaaaaaaaa",
+    "shortName": "Aaaaaaaaaaa",
     "link": "#",
     "price": 7.0,
     "currency": "THB",
@@ -27,13 +27,13 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-24T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-24T10:49:59.000Z",
-    "fetchedAt": "2026-12-25T00:56:47.770890+07:00"
+    "fetchedAt": "2026-12-25T01:06:48.931568+07:00"
   },
   {
     "id": "1165537",
-    "symbol": "A   ",
-    "name": "A   Aaaa Aaaaaa Aaa",
-    "shortName": "A   Aaaa Aaa",
+    "symbol": "Aaaa",
+    "name": "Aaaa  A",
+    "shortName": "Aaaa  A",
     "link": "#",
     "price": 9.06,
     "currency": "THB",
@@ -57,13 +57,13 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-24T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-24T10:49:59.000Z",
-    "fetchedAt": "2026-12-25T00:56:47.770890+07:00"
+    "fetchedAt": "2026-12-25T01:06:48.931568+07:00"
   },
   {
     "id": "102683",
     "symbol": "Aaaa",
-    "name": "Aaaaaaaa Aaaaaaa",
-    "shortName": "Aaaaaaaa Aaa",
+    "name": "Aaaaaaaa",
+    "shortName": "Aaaaaaaa",
     "link": "#",
     "price": 34.3,
     "currency": "THB",
@@ -87,13 +87,13 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-24T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-24T10:49:59.000Z",
-    "fetchedAt": "2026-12-25T00:56:47.770890+07:00"
+    "fetchedAt": "2026-12-25T01:06:48.931568+07:00"
   },
   {
     "id": "986147",
     "symbol": "Aaaa",
-    "name": "Aaaaaaaa",
-    "shortName": "Aaaaaaaa",
+    "name": "Aaaaa A Aaa Aa Aaa",
+    "shortName": "Aaaaa A Aaa ",
     "link": "#",
     "price": 6.86,
     "currency": "THB",
@@ -117,13 +117,13 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-24T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-24T10:49:59.000Z",
-    "fetchedAt": "2026-12-25T00:56:47.770890+07:00"
+    "fetchedAt": "2026-12-25T01:06:48.931568+07:00"
   },
   {
     "id": "102567",
     "symbol": "Aaaa",
-    "name": "Aaaa Aaaaaaaaaa",
-    "shortName": "Aaaa Aaaaaaa",
+    "name": "Aaaaaaaa Aa Aaaaa A",
+    "shortName": "Aaaaaaaa Aa ",
     "link": "#",
     "price": 108.0,
     "currency": "THB",
@@ -147,13 +147,13 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-24T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-24T10:49:59.000Z",
-    "fetchedAt": "2026-12-25T00:56:47.770890+07:00"
+    "fetchedAt": "2026-12-25T01:06:48.931568+07:00"
   },
   {
     "id": "1130942",
-    "symbol": "Aa A",
-    "name": "Aa Aaa Aaaaaaa",
-    "shortName": "Aa Aaa Aaaaa",
+    "symbol": "A   ",
+    "name": "A   Aaaaaaaaaaaaaa",
+    "shortName": "A   Aaaaaaaa",
     "link": "#",
     "price": 13.2,
     "currency": "THB",
@@ -177,13 +177,43 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-24T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-24T10:49:59.000Z",
-    "fetchedAt": "2026-12-25T00:56:47.770890+07:00"
+    "fetchedAt": "2026-12-25T01:06:48.931568+07:00"
+  },
+  {
+    "id": "102561",
+    "symbol": "Aaaa",
+    "name": "Aaaa Aa",
+    "shortName": "Aaaa Aa",
+    "link": "#",
+    "price": 59.0,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 49.32389831542969,
+    "fairValueUpside": -16.4000004529953,
+    "peRatio": 62.369998931884766,
+    "evEbitda": 33.95534896850586,
+    "marketCap": 69740000000,
+    "marketCapFormatted": "69.74B",
+    "epsGrowth5y": -0.009749066084623337,
+    "changeOneDayPercent": -0.42,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "GREAT",
+    "financialGrowthHealth": "FAIR",
+    "financialProfitabilityHealth": "GOOD",
+    "analystRatings": "STRONG_BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-24T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-24T10:49:59.000Z",
+    "fetchedAt": "2026-12-25T01:06:48.931568+07:00"
   },
   {
     "id": "102714",
-    "symbol": "Aa A",
-    "name": "Aa Aa Aa Aaa",
-    "shortName": "Aa Aa Aa Aaa",
+    "symbol": "Aaaa",
+    "name": "Aaaaaaa",
+    "shortName": "Aaaaaaa",
     "link": "#",
     "price": 1.44,
     "currency": "THB",
@@ -207,13 +237,13 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-24T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-24T10:49:59.000Z",
-    "fetchedAt": "2026-12-25T00:56:47.770890+07:00"
+    "fetchedAt": "2026-12-25T01:06:48.931568+07:00"
   },
   {
     "id": "102560",
     "symbol": "A Aa",
-    "name": "A Aa  Aaaa",
-    "shortName": "A Aa  Aaaa",
+    "name": "A Aaaa Aaaaaa Aaa",
+    "shortName": "A Aaaa Aaaaa",
     "link": "#",
     "price": 251.0,
     "currency": "THB",
@@ -237,13 +267,13 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-24T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-24T10:49:59.000Z",
-    "fetchedAt": "2026-12-25T00:56:47.770890+07:00"
+    "fetchedAt": "2026-12-25T01:06:48.931568+07:00"
   },
   {
     "id": "102869",
-    "symbol": "A Aa",
-    "name": "A Aaaaaa",
-    "shortName": "A Aaaaaa",
+    "symbol": "Aaaa",
+    "name": "Aaaaaa Aa Aaaa  A",
+    "shortName": "Aaaaaa Aa Aa",
     "link": "#",
     "price": 4.42,
     "currency": "THB",
@@ -267,13 +297,13 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-24T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-24T10:49:59.000Z",
-    "fetchedAt": "2026-12-25T00:56:47.770890+07:00"
+    "fetchedAt": "2026-12-25T01:06:48.931568+07:00"
   },
   {
     "id": "986220",
     "symbol": "Aaaa",
-    "name": "Aaaaaa",
-    "shortName": "Aaaaaa",
+    "name": "Aaaaaaaaa Aa Aa",
+    "shortName": "Aaaaaaaaa Aa",
     "link": "#",
     "price": 14.3,
     "currency": "THB",
@@ -297,6 +327,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-24T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-24T10:49:59.000Z",
-    "fetchedAt": "2026-12-25T00:56:47.770890+07:00"
+    "fetchedAt": "2026-12-25T01:06:48.931568+07:00"
   }
 ]
