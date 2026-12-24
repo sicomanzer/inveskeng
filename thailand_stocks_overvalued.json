@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-24T05:29:59.000Z",
     "sourceUpdatedTime": "2026-12-24T05:29:59.000Z",
-    "fetchedAt": "2026-12-24T13:21:48.351219+07:00"
+    "fetchedAt": "2026-12-24T13:33:00.711636+07:00"
   },
   {
     "id": "1165537",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-24T05:29:59.000Z",
     "sourceUpdatedTime": "2026-12-24T05:29:59.000Z",
-    "fetchedAt": "2026-12-24T13:21:48.351219+07:00"
+    "fetchedAt": "2026-12-24T13:33:00.711636+07:00"
   },
   {
     "id": "1130942",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-24T05:29:59.000Z",
     "sourceUpdatedTime": "2026-12-24T05:29:59.000Z",
-    "fetchedAt": "2026-12-24T13:21:48.351219+07:00"
+    "fetchedAt": "2026-12-24T13:33:00.711636+07:00"
   },
   {
     "id": "102683",
@@ -100,7 +100,7 @@
     "currencySymbol": "฿",
     "fairValue": 27.20319938659668,
     "fairValueUpside": -20.229999721050262,
-    "peRatio": 13.210000038146973,
+    "peRatio": 13.170000076293945,
     "evEbitda": 32.050193786621094,
     "marketCap": 74170000000,
     "marketCapFormatted": "74.17B",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-24T05:29:59.000Z",
     "sourceUpdatedTime": "2026-12-24T05:29:59.000Z",
-    "fetchedAt": "2026-12-24T13:21:48.351219+07:00"
+    "fetchedAt": "2026-12-24T13:33:00.711636+07:00"
   },
   {
     "id": "986147",
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-24T05:29:59.000Z",
     "sourceUpdatedTime": "2026-12-24T05:29:59.000Z",
-    "fetchedAt": "2026-12-24T13:21:48.351219+07:00"
+    "fetchedAt": "2026-12-24T13:33:00.711636+07:00"
   },
   {
     "id": "102567",
@@ -177,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-24T05:29:59.000Z",
     "sourceUpdatedTime": "2026-12-24T05:29:59.000Z",
-    "fetchedAt": "2026-12-24T13:21:48.351219+07:00"
+    "fetchedAt": "2026-12-24T13:33:00.711636+07:00"
   },
   {
     "id": "102561",
@@ -207,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-24T05:29:59.000Z",
     "sourceUpdatedTime": "2026-12-24T05:29:59.000Z",
-    "fetchedAt": "2026-12-24T13:21:48.351219+07:00"
+    "fetchedAt": "2026-12-24T13:33:00.711636+07:00"
   },
   {
     "id": "102714",
@@ -220,7 +220,7 @@
     "currencySymbol": "฿",
     "fairValue": 1.2246999740600586,
     "fairValueUpside": -14.949999749660492,
-    "peRatio": 5.789999961853027,
+    "peRatio": 5.829999923706055,
     "evEbitda": 19.18386459350586,
     "marketCap": 25310000000,
     "marketCapFormatted": "25.31B",
@@ -237,37 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-24T05:29:59.000Z",
     "sourceUpdatedTime": "2026-12-24T05:29:59.000Z",
-    "fetchedAt": "2026-12-24T13:21:48.351219+07:00"
-  },
-  {
-    "id": "102560",
-    "symbol": "KBANK",
-    "name": "Kasikornbank PCL",
-    "shortName": "Kasikornbank",
-    "link": "https://www.investing.com/equities/kasikornbank",
-    "price": 250.0,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 215.66709899902344,
-    "fairValueUpside": -13.729999959468842,
-    "peRatio": 11.609999656677246,
-    "evEbitda": null,
-    "marketCap": 587760000000,
-    "marketCapFormatted": "587.76B",
-    "epsGrowth5y": 0.0825149193406105,
-    "changeOneDayPercent": 0.81,
-    "financialHealth": "GOOD",
-    "financialCashFlowHealth": "FAIR",
-    "financialGrowthHealth": "GOOD",
-    "financialProfitabilityHealth": "GOOD",
-    "analystRatings": "STRONG_BUY",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-24T05:29:59.000Z",
-    "sourceUpdatedTime": "2026-12-24T05:29:59.000Z",
-    "fetchedAt": "2026-12-24T13:21:48.351219+07:00"
+    "fetchedAt": "2026-12-24T13:33:00.711636+07:00"
   },
   {
     "id": "102869",
@@ -280,7 +250,7 @@
     "currencySymbol": "฿",
     "fairValue": 3.853800058364868,
     "fairValueUpside": -12.809999287128448,
-    "peRatio": 15.050000190734863,
+    "peRatio": 15.119999885559082,
     "evEbitda": 16.291555404663086,
     "marketCap": 66070000000,
     "marketCapFormatted": "66.07B",
@@ -297,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-24T05:29:59.000Z",
     "sourceUpdatedTime": "2026-12-24T05:29:59.000Z",
-    "fetchedAt": "2026-12-24T13:21:48.351219+07:00"
+    "fetchedAt": "2026-12-24T13:33:00.711636+07:00"
   },
   {
     "id": "986220",
@@ -327,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-24T05:29:59.000Z",
     "sourceUpdatedTime": "2026-12-24T05:29:59.000Z",
-    "fetchedAt": "2026-12-24T13:21:48.351219+07:00"
+    "fetchedAt": "2026-12-24T13:33:00.711636+07:00"
   },
   {
     "id": "102817",
@@ -340,7 +310,7 @@
     "currencySymbol": "฿",
     "fairValue": 7.766300201416016,
     "fairValueUpside": -10.939999669790268,
-    "peRatio": 15.520000457763672,
+    "peRatio": 15.479999542236328,
     "evEbitda": 13.409849166870117,
     "marketCap": 9560000000,
     "marketCapFormatted": "9.56B",
@@ -357,6 +327,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-24T05:29:59.000Z",
     "sourceUpdatedTime": "2026-12-24T05:29:59.000Z",
-    "fetchedAt": "2026-12-24T13:21:48.351219+07:00"
+    "fetchedAt": "2026-12-24T13:33:00.711636+07:00"
   }
 ]
