@@ -25,9 +25,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-24T05:10:34.000Z",
-    "sourceUpdatedTime": "2026-12-24T05:10:34.000Z",
-    "fetchedAt": "2026-12-24T12:25:43.764015+07:00"
+    "lastUpdateTime": "2026-12-24T05:21:20.000Z",
+    "sourceUpdatedTime": "2026-12-24T05:21:20.000Z",
+    "fetchedAt": "2026-12-24T12:36:29.282279+07:00"
   },
   {
     "id": "1165537",
@@ -55,9 +55,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-24T05:10:34.000Z",
-    "sourceUpdatedTime": "2026-12-24T05:10:34.000Z",
-    "fetchedAt": "2026-12-24T12:25:43.764015+07:00"
+    "lastUpdateTime": "2026-12-24T05:21:20.000Z",
+    "sourceUpdatedTime": "2026-12-24T05:21:20.000Z",
+    "fetchedAt": "2026-12-24T12:36:29.282279+07:00"
   },
   {
     "id": "1130942",
@@ -85,9 +85,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-24T05:10:34.000Z",
-    "sourceUpdatedTime": "2026-12-24T05:10:34.000Z",
-    "fetchedAt": "2026-12-24T12:25:43.764015+07:00"
+    "lastUpdateTime": "2026-12-24T05:21:20.000Z",
+    "sourceUpdatedTime": "2026-12-24T05:21:20.000Z",
+    "fetchedAt": "2026-12-24T12:36:29.282279+07:00"
   },
   {
     "id": "102683",
@@ -95,7 +95,7 @@
     "name": "RATCH Group Public Company Limited",
     "shortName": "Ratch Group",
     "link": "https://www.investing.com/equities/ratchaburi",
-    "price": 34.2,
+    "price": 34.1,
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 27.20319938659668,
@@ -105,7 +105,7 @@
     "marketCap": 74380000000,
     "marketCapFormatted": "74.38B",
     "epsGrowth5y": -0.0839277133345604,
-    "changeOneDayPercent": -0.29,
+    "changeOneDayPercent": -0.58,
     "financialHealth": "GOOD",
     "financialCashFlowHealth": "GOOD",
     "financialGrowthHealth": "FAIR",
@@ -115,9 +115,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-24T05:10:34.000Z",
-    "sourceUpdatedTime": "2026-12-24T05:10:34.000Z",
-    "fetchedAt": "2026-12-24T12:25:43.764015+07:00"
+    "lastUpdateTime": "2026-12-24T05:21:20.000Z",
+    "sourceUpdatedTime": "2026-12-24T05:21:20.000Z",
+    "fetchedAt": "2026-12-24T12:36:29.282279+07:00"
   },
   {
     "id": "986147",
@@ -145,9 +145,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-24T05:10:34.000Z",
-    "sourceUpdatedTime": "2026-12-24T05:10:34.000Z",
-    "fetchedAt": "2026-12-24T12:25:43.764015+07:00"
+    "lastUpdateTime": "2026-12-24T05:21:20.000Z",
+    "sourceUpdatedTime": "2026-12-24T05:21:20.000Z",
+    "fetchedAt": "2026-12-24T12:36:29.282279+07:00"
   },
   {
     "id": "102567",
@@ -175,39 +175,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-24T05:10:34.000Z",
-    "sourceUpdatedTime": "2026-12-24T05:10:34.000Z",
-    "fetchedAt": "2026-12-24T12:25:43.764015+07:00"
-  },
-  {
-    "id": "102561",
-    "symbol": "KCE",
-    "name": "KCE Electronics PCL",
-    "shortName": "KCE Electronics",
-    "link": "https://www.investing.com/equities/kce-elec",
-    "price": 59.25,
-    "currency": "THB",
-    "currencySymbol": "฿",
-    "fairValue": 49.31669998168945,
-    "fairValueUpside": -16.769999265670776,
-    "peRatio": 62.63999938964844,
-    "evEbitda": 33.95534896850586,
-    "marketCap": 70040000000,
-    "marketCapFormatted": "70.04B",
-    "epsGrowth5y": -0.009749066084623337,
-    "changeOneDayPercent": 0.0,
-    "financialHealth": "GOOD",
-    "financialCashFlowHealth": "GREAT",
-    "financialGrowthHealth": "FAIR",
-    "financialProfitabilityHealth": "GOOD",
-    "analystRatings": "STRONG_BUY",
-    "flagCode": "TH",
-    "flagName": "Thailand",
-    "market": "SET",
-    "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-24T05:10:34.000Z",
-    "sourceUpdatedTime": "2026-12-24T05:10:34.000Z",
-    "fetchedAt": "2026-12-24T12:25:43.764015+07:00"
+    "lastUpdateTime": "2026-12-24T05:21:20.000Z",
+    "sourceUpdatedTime": "2026-12-24T05:21:20.000Z",
+    "fetchedAt": "2026-12-24T12:36:29.282279+07:00"
   },
   {
     "id": "102714",
@@ -235,9 +205,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-24T05:10:34.000Z",
-    "sourceUpdatedTime": "2026-12-24T05:10:34.000Z",
-    "fetchedAt": "2026-12-24T12:25:43.764015+07:00"
+    "lastUpdateTime": "2026-12-24T05:21:20.000Z",
+    "sourceUpdatedTime": "2026-12-24T05:21:20.000Z",
+    "fetchedAt": "2026-12-24T12:36:29.282279+07:00"
   },
   {
     "id": "102560",
@@ -265,9 +235,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-24T05:10:34.000Z",
-    "sourceUpdatedTime": "2026-12-24T05:10:34.000Z",
-    "fetchedAt": "2026-12-24T12:25:43.764015+07:00"
+    "lastUpdateTime": "2026-12-24T05:21:20.000Z",
+    "sourceUpdatedTime": "2026-12-24T05:21:20.000Z",
+    "fetchedAt": "2026-12-24T12:36:29.282279+07:00"
   },
   {
     "id": "986220",
@@ -275,7 +245,7 @@
     "name": "Thai Union Group PCL",
     "shortName": "Thai Union",
     "link": "https://www.investing.com/equities/thai-union-group-pcl",
-    "price": 14.3,
+    "price": 14.25,
     "currency": "THB",
     "currencySymbol": "฿",
     "fairValue": 12.486300468444824,
@@ -285,7 +255,7 @@
     "marketCap": 66560000000,
     "marketCapFormatted": "66.56B",
     "epsGrowth5y": -0.025386979803442955,
-    "changeOneDayPercent": 0.7,
+    "changeOneDayPercent": 0.35,
     "financialHealth": "GOOD",
     "financialCashFlowHealth": "FAIR",
     "financialGrowthHealth": "FAIR",
@@ -295,9 +265,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-24T05:10:34.000Z",
-    "sourceUpdatedTime": "2026-12-24T05:10:34.000Z",
-    "fetchedAt": "2026-12-24T12:25:43.764015+07:00"
+    "lastUpdateTime": "2026-12-24T05:21:20.000Z",
+    "sourceUpdatedTime": "2026-12-24T05:21:20.000Z",
+    "fetchedAt": "2026-12-24T12:36:29.282279+07:00"
   },
   {
     "id": "102869",
@@ -325,9 +295,9 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-24T05:10:34.000Z",
-    "sourceUpdatedTime": "2026-12-24T05:10:34.000Z",
-    "fetchedAt": "2026-12-24T12:25:43.764015+07:00"
+    "lastUpdateTime": "2026-12-24T05:21:20.000Z",
+    "sourceUpdatedTime": "2026-12-24T05:21:20.000Z",
+    "fetchedAt": "2026-12-24T12:36:29.282279+07:00"
   },
   {
     "id": "102817",
@@ -355,8 +325,8 @@
     "flagName": "Thailand",
     "market": "SET",
     "valuationType": "overvalued",
-    "lastUpdateTime": "2026-12-24T05:10:34.000Z",
-    "sourceUpdatedTime": "2026-12-24T05:10:34.000Z",
-    "fetchedAt": "2026-12-24T12:25:43.764015+07:00"
+    "lastUpdateTime": "2026-12-24T05:21:20.000Z",
+    "sourceUpdatedTime": "2026-12-24T05:21:20.000Z",
+    "fetchedAt": "2026-12-24T12:36:29.282279+07:00"
   }
 ]
