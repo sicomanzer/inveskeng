@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-28T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-28T10:49:59.000Z",
-    "fetchedAt": "2026-12-29T07:58:13.544124+07:00"
+    "fetchedAt": "2026-12-29T08:09:33.395841+07:00"
   },
   {
     "id": "1209591",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-28T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-28T10:49:59.000Z",
-    "fetchedAt": "2026-12-29T07:58:13.544124+07:00"
+    "fetchedAt": "2026-12-29T08:09:33.395841+07:00"
   },
   {
     "id": "102683",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-28T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-28T10:49:59.000Z",
-    "fetchedAt": "2026-12-29T07:58:13.544124+07:00"
+    "fetchedAt": "2026-12-29T08:09:33.395841+07:00"
   },
   {
     "id": "1130942",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-28T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-28T10:49:59.000Z",
-    "fetchedAt": "2026-12-29T07:58:13.544124+07:00"
+    "fetchedAt": "2026-12-29T08:09:33.395841+07:00"
   },
   {
     "id": "102567",
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-28T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-28T10:49:59.000Z",
-    "fetchedAt": "2026-12-29T07:58:13.544124+07:00"
+    "fetchedAt": "2026-12-29T08:09:33.395841+07:00"
   },
   {
     "id": "986147",
@@ -177,7 +177,37 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-28T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-28T10:49:59.000Z",
-    "fetchedAt": "2026-12-29T07:58:13.544124+07:00"
+    "fetchedAt": "2026-12-29T08:09:33.395841+07:00"
+  },
+  {
+    "id": "102451",
+    "symbol": "CCET",
+    "name": "Cal-Comp Electronics Thailand PCL",
+    "shortName": "Cal-Comp Electronics",
+    "link": "https://www.investing.com/equities/cal-comp-elec",
+    "price": 6.18,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 5.091100215911865,
+    "fairValueUpside": -17.62000024318695,
+    "peRatio": 27.309999465942383,
+    "evEbitda": 15.340465545654297,
+    "marketCap": 64580000000,
+    "marketCapFormatted": "64.58B",
+    "epsGrowth5y": 0.5412642359733582,
+    "changeOneDayPercent": -0.32,
+    "financialHealth": "FAIR",
+    "financialCashFlowHealth": "WEAK",
+    "financialGrowthHealth": "FAIR",
+    "financialProfitabilityHealth": "GOOD",
+    "analystRatings": "NEUTRAL",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-28T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-28T10:49:59.000Z",
+    "fetchedAt": "2026-12-29T08:09:33.395841+07:00"
   },
   {
     "id": "102561",
@@ -207,7 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-28T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-28T10:49:59.000Z",
-    "fetchedAt": "2026-12-29T07:58:13.544124+07:00"
+    "fetchedAt": "2026-12-29T08:09:33.395841+07:00"
   },
   {
     "id": "102714",
@@ -237,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-28T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-28T10:49:59.000Z",
-    "fetchedAt": "2026-12-29T07:58:13.544124+07:00"
+    "fetchedAt": "2026-12-29T08:09:33.395841+07:00"
   },
   {
     "id": "986220",
@@ -267,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-28T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-28T10:49:59.000Z",
-    "fetchedAt": "2026-12-29T07:58:13.544124+07:00"
+    "fetchedAt": "2026-12-29T08:09:33.395841+07:00"
   },
   {
     "id": "102560",
@@ -297,7 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-28T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-28T10:49:59.000Z",
-    "fetchedAt": "2026-12-29T07:58:13.544124+07:00"
+    "fetchedAt": "2026-12-29T08:09:33.395841+07:00"
   },
   {
     "id": "102869",
@@ -327,6 +357,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-28T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-28T10:49:59.000Z",
-    "fetchedAt": "2026-12-29T07:58:13.544124+07:00"
+    "fetchedAt": "2026-12-29T08:09:33.395841+07:00"
   }
 ]
