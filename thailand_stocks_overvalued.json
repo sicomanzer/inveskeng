@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-29T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-29T10:49:59.000Z",
-    "fetchedAt": "2026-12-29T23:22:10.538230+07:00"
+    "fetchedAt": "2026-12-29T23:32:24.966760+07:00"
   },
   {
     "id": "1165537",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-29T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-29T10:49:59.000Z",
-    "fetchedAt": "2026-12-29T23:22:10.538230+07:00"
+    "fetchedAt": "2026-12-29T23:32:24.966760+07:00"
   },
   {
     "id": "102683",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-29T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-29T10:49:59.000Z",
-    "fetchedAt": "2026-12-29T23:22:10.538230+07:00"
+    "fetchedAt": "2026-12-29T23:32:24.966760+07:00"
   },
   {
     "id": "102567",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-29T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-29T10:49:59.000Z",
-    "fetchedAt": "2026-12-29T23:22:10.538230+07:00"
+    "fetchedAt": "2026-12-29T23:32:24.966760+07:00"
   },
   {
     "id": "1130942",
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-29T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-29T10:49:59.000Z",
-    "fetchedAt": "2026-12-29T23:22:10.538230+07:00"
+    "fetchedAt": "2026-12-29T23:32:24.966760+07:00"
   },
   {
     "id": "986147",
@@ -177,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-29T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-29T10:49:59.000Z",
-    "fetchedAt": "2026-12-29T23:22:10.538230+07:00"
+    "fetchedAt": "2026-12-29T23:32:24.966760+07:00"
   },
   {
     "id": "102451",
@@ -207,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-29T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-29T10:49:59.000Z",
-    "fetchedAt": "2026-12-29T23:22:10.538230+07:00"
+    "fetchedAt": "2026-12-29T23:32:24.966760+07:00"
   },
   {
     "id": "102561",
@@ -237,7 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-29T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-29T10:49:59.000Z",
-    "fetchedAt": "2026-12-29T23:22:10.538230+07:00"
+    "fetchedAt": "2026-12-29T23:32:24.966760+07:00"
   },
   {
     "id": "102714",
@@ -267,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-29T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-29T10:49:59.000Z",
-    "fetchedAt": "2026-12-29T23:22:10.538230+07:00"
+    "fetchedAt": "2026-12-29T23:32:24.966760+07:00"
   },
   {
     "id": "102560",
@@ -297,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-29T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-29T10:49:59.000Z",
-    "fetchedAt": "2026-12-29T23:22:10.538230+07:00"
+    "fetchedAt": "2026-12-29T23:32:24.966760+07:00"
   },
   {
     "id": "986220",
@@ -327,7 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-29T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-29T10:49:59.000Z",
-    "fetchedAt": "2026-12-29T23:22:10.538230+07:00"
+    "fetchedAt": "2026-12-29T23:32:24.966760+07:00"
   },
   {
     "id": "102869",
@@ -357,6 +357,36 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-29T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-29T10:49:59.000Z",
-    "fetchedAt": "2026-12-29T23:22:10.538230+07:00"
+    "fetchedAt": "2026-12-29T23:32:24.966760+07:00"
+  },
+  {
+    "id": "102672",
+    "symbol": "PTT",
+    "name": "PTT PCL",
+    "shortName": "PTT PCL",
+    "link": "https://www.investing.com/equities/ptt",
+    "price": 38.8,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 34.622100830078125,
+    "fairValueUpside": -10.769999772310257,
+    "peRatio": 7.639999866485596,
+    "evEbitda": 4.542063236236572,
+    "marketCap": 1100000000000,
+    "marketCapFormatted": "1100.00B",
+    "epsGrowth5y": 0.19910715520381927,
+    "changeOneDayPercent": 1.57,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "GOOD",
+    "financialGrowthHealth": "GOOD",
+    "financialProfitabilityHealth": "GOOD",
+    "analystRatings": "STRONG_BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-29T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-29T10:49:59.000Z",
+    "fetchedAt": "2026-12-29T23:32:24.966760+07:00"
   }
 ]
