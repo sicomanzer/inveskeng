@@ -1,9 +1,9 @@
 [
   {
     "id": "1209591",
-    "symbol": "Aa  ",
-    "name": "Aa   Aaa",
-    "shortName": "Aa   Aaa",
+    "symbol": "Aaaa",
+    "name": "Aaaaaaaaa Aaa",
+    "shortName": "Aaaaaaaaa Aa",
     "link": "#",
     "price": 6.64,
     "currency": "THB",
@@ -27,13 +27,13 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-30T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-30T10:49:59.000Z",
-    "fetchedAt": "2026-12-31T17:40:54.200727+07:00"
+    "fetchedAt": "2026-12-31T17:50:54.036791+07:00"
   },
   {
     "id": "1165537",
-    "symbol": "Aa  ",
-    "name": "Aa  Aa",
-    "shortName": "Aa  Aa",
+    "symbol": "Aaaa",
+    "name": "Aaaaaa A Aaaaaa A",
+    "shortName": "Aaaaaa A Aaa",
     "link": "#",
     "price": 9.04,
     "currency": "THB",
@@ -57,13 +57,13 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-30T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-30T10:49:59.000Z",
-    "fetchedAt": "2026-12-31T17:40:54.200727+07:00"
+    "fetchedAt": "2026-12-31T17:50:54.036791+07:00"
   },
   {
     "id": "102683",
-    "symbol": "Aaaa",
-    "name": "Aaaaaaaaa",
-    "shortName": "Aaaaaaaaa",
+    "symbol": "Aaa ",
+    "name": "Aaa Aaa",
+    "shortName": "Aaa Aaa",
     "link": "#",
     "price": 34.7,
     "currency": "THB",
@@ -87,13 +87,13 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-30T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-30T10:49:59.000Z",
-    "fetchedAt": "2026-12-31T17:40:54.200727+07:00"
+    "fetchedAt": "2026-12-31T17:50:54.036791+07:00"
   },
   {
     "id": "102567",
     "symbol": "Aaaa",
-    "name": "Aaaa Aaaaaaa Aa",
-    "shortName": "Aaaa Aaaaaaa",
+    "name": "Aaaaaaaa Aaa",
+    "shortName": "Aaaaaaaa Aaa",
     "link": "#",
     "price": 111.5,
     "currency": "THB",
@@ -102,8 +102,8 @@
     "fairValueUpside": -20.010000467300415,
     "peRatio": 11.09000015258789,
     "evEbitda": null,
-    "marketCap": 94090000000,
-    "marketCapFormatted": "94.09B",
+    "marketCap": 94070000000,
+    "marketCapFormatted": "94.07B",
     "epsGrowth5y": 0.11424321681261063,
     "changeOneDayPercent": 0.9,
     "financialHealth": "GOOD",
@@ -117,13 +117,13 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-30T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-30T10:49:59.000Z",
-    "fetchedAt": "2026-12-31T17:40:54.200727+07:00"
+    "fetchedAt": "2026-12-31T17:50:54.036791+07:00"
   },
   {
     "id": "1130942",
     "symbol": "Aaaa",
-    "name": "Aaaaaaaaaaaa",
-    "shortName": "Aaaaaaaaaaaa",
+    "name": "Aaaaaaaaaaa Aa Aaaa",
+    "shortName": "Aaaaaaaaaaa ",
     "link": "#",
     "price": 13.5,
     "currency": "THB",
@@ -147,13 +147,13 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-30T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-30T10:49:59.000Z",
-    "fetchedAt": "2026-12-31T17:40:54.200727+07:00"
+    "fetchedAt": "2026-12-31T17:50:54.036791+07:00"
   },
   {
     "id": "102561",
     "symbol": "Aaaa",
-    "name": "Aaaaaaa",
-    "shortName": "Aaaaaaa",
+    "name": "Aaaaaaaaaaaaaaaaaaaa",
+    "shortName": "Aaaaaaaaaaaa",
     "link": "#",
     "price": 61.25,
     "currency": "THB",
@@ -177,12 +177,42 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-30T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-30T10:49:59.000Z",
-    "fetchedAt": "2026-12-31T17:40:54.200727+07:00"
+    "fetchedAt": "2026-12-31T17:50:54.036791+07:00"
+  },
+  {
+    "id": "986147",
+    "symbol": "Aaaa",
+    "name": "Aaaaaa",
+    "shortName": "Aaaaaa",
+    "link": "#",
+    "price": 6.78,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 5.560100078582764,
+    "fairValueUpside": -17.990000545978546,
+    "peRatio": 26.829999923706055,
+    "evEbitda": 22.049848556518555,
+    "marketCap": 101550000000,
+    "marketCapFormatted": "101.55B",
+    "epsGrowth5y": 0.2806616425514221,
+    "changeOneDayPercent": -1.74,
+    "financialHealth": "FAIR",
+    "financialCashFlowHealth": "FAIR",
+    "financialGrowthHealth": "FAIR",
+    "financialProfitabilityHealth": "GREAT",
+    "analystRatings": "STRONG_BUY",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-30T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-30T10:49:59.000Z",
+    "fetchedAt": "2026-12-31T17:50:54.036791+07:00"
   },
   {
     "id": "102451",
     "symbol": "Aaaa",
-    "name": "Aaaaaaaaaaaaa",
+    "name": "Aaaaaaaaaaaaaa",
     "shortName": "Aaaaaaaaaaaa",
     "link": "#",
     "price": 6.2,
@@ -192,8 +222,8 @@
     "fairValueUpside": -17.839999496936798,
     "peRatio": 27.399999618530273,
     "evEbitda": 15.340465545654297,
-    "marketCap": 52230000000,
-    "marketCapFormatted": "52.23B",
+    "marketCap": 52200000000,
+    "marketCapFormatted": "52.20B",
     "epsGrowth5y": 0.5412642359733582,
     "changeOneDayPercent": -1.59,
     "financialHealth": "FAIR",
@@ -207,13 +237,13 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-30T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-30T10:49:59.000Z",
-    "fetchedAt": "2026-12-31T17:40:54.200727+07:00"
+    "fetchedAt": "2026-12-31T17:50:54.036791+07:00"
   },
   {
     "id": "102560",
-    "symbol": "Aaaa",
-    "name": "Aaaaaaaaaa",
-    "shortName": "Aaaaaaaaaa",
+    "symbol": "Aa A",
+    "name": "Aa Aaa Aaaaa Aaaa",
+    "shortName": "Aa Aaa Aaaaa",
     "link": "#",
     "price": 255.0,
     "currency": "THB",
@@ -237,13 +267,13 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-30T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-30T10:49:59.000Z",
-    "fetchedAt": "2026-12-31T17:40:54.200727+07:00"
+    "fetchedAt": "2026-12-31T17:50:54.036791+07:00"
   },
   {
     "id": "102714",
     "symbol": "Aaaa",
-    "name": "Aaaaa",
-    "shortName": "Aaaaa",
+    "name": "Aaaa Aaaaaaaaaaaaaa",
+    "shortName": "Aaaa Aaaaaaa",
     "link": "#",
     "price": 1.44,
     "currency": "THB",
@@ -267,13 +297,13 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-30T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-30T10:49:59.000Z",
-    "fetchedAt": "2026-12-31T17:40:54.200727+07:00"
+    "fetchedAt": "2026-12-31T17:50:54.036791+07:00"
   },
   {
     "id": "102869",
-    "symbol": "A A ",
-    "name": "A A Aaaaaa Aaaa  A",
-    "shortName": "A A Aaaaaa A",
+    "symbol": "Aa A",
+    "name": "Aa Aa A Aa A  A A",
+    "shortName": "Aa Aa A Aa A",
     "link": "#",
     "price": 4.5,
     "currency": "THB",
@@ -297,13 +327,13 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-30T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-30T10:49:59.000Z",
-    "fetchedAt": "2026-12-31T17:40:54.200727+07:00"
+    "fetchedAt": "2026-12-31T17:50:54.036791+07:00"
   },
   {
     "id": "102817",
     "symbol": "Aaaa",
-    "name": "Aaaaaa Aaa",
-    "shortName": "Aaaaaa Aaa",
+    "name": "Aaaaaa A Aa A Aa A",
+    "shortName": "Aaaaaa A Aa ",
     "link": "#",
     "price": 8.98,
     "currency": "THB",
@@ -312,8 +342,8 @@
     "fairValueUpside": -12.849999964237213,
     "peRatio": 15.9399995803833,
     "evEbitda": 13.953717231750488,
-    "marketCap": 9530000000,
-    "marketCapFormatted": "9.53B",
+    "marketCap": 9520000000,
+    "marketCapFormatted": "9.52B",
     "epsGrowth5y": 1.5204097032546997,
     "changeOneDayPercent": 3.46,
     "financialHealth": "GOOD",
@@ -327,13 +357,13 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-30T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-30T10:49:59.000Z",
-    "fetchedAt": "2026-12-31T17:40:54.200727+07:00"
+    "fetchedAt": "2026-12-31T17:50:54.036791+07:00"
   },
   {
     "id": "986220",
-    "symbol": "Aaa ",
-    "name": "Aaa Aaa",
-    "shortName": "Aaa Aaa",
+    "symbol": "A Aa",
+    "name": "A Aa Aaaaaaaa",
+    "shortName": "A Aa Aaaaaaa",
     "link": "#",
     "price": 14.65,
     "currency": "THB",
@@ -342,8 +372,8 @@
     "fairValueUpside": -10.109999775886536,
     "peRatio": 11.920000076293945,
     "evEbitda": 11.202692031860352,
-    "marketCap": 67770000000,
-    "marketCapFormatted": "67.77B",
+    "marketCap": 67730000000,
+    "marketCapFormatted": "67.73B",
     "epsGrowth5y": -0.025386979803442955,
     "changeOneDayPercent": 0.0,
     "financialHealth": "GOOD",
@@ -357,6 +387,6 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-30T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-30T10:49:59.000Z",
-    "fetchedAt": "2026-12-31T17:40:54.200727+07:00"
+    "fetchedAt": "2026-12-31T17:50:54.036791+07:00"
   }
 ]
