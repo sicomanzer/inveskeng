@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-31T20:17:25.394731+07:00",
+ "asOf": "2027-01-01T02:25:36.967915+07:00",
  "sourceAsOf": "2026-12-29T23:29:19.646976+07:00",
  "partial": true,
  "criteria": {
@@ -27,16 +27,8 @@
    "pegRatio": 0.08,
    "currency": "THB",
    "dpsLastYear": 2.8,
-   "dpsPrevFY": 2.3,
+   "dpsPrevFY": 1.4,
    "divPayments": [
-    {
-     "date": "2020-03-04",
-     "amount": 1.1
-    },
-    {
-     "date": "2020-09-30",
-     "amount": 0.18
-    },
     {
      "date": "2021-03-04",
      "amount": 0.82
@@ -95,17 +87,17 @@
     "2021": 2.02
    },
    "yieldYearsUsed": [
-    "2021",
     "2022",
     "2023",
     "2024",
-    "2025"
+    "2025",
+    "2026"
    ],
    "dividendsAsOf": "2026-12-30T10:11:22.304356+00:00",
    "price": 38.7,
    "changePercent": -0.26,
    "divYield": 7.24,
-   "avgYield5y": 5.8
+   "avgYield5y": 6.18
   },
   {
    "symbol": "KTB",
@@ -121,12 +113,8 @@
    "pegRatio": -13.95,
    "currency": "THB",
    "dpsLastYear": 2.72,
-   "dpsPrevFY": 2.67,
+   "dpsPrevFY": 0.48,
    "divPayments": [
-    {
-     "date": "2020-04-08",
-     "amount": 0.753
-    },
     {
      "date": "2021-04-21",
      "amount": 0.275
@@ -169,17 +157,17 @@
     "2021": 0.275
    },
    "yieldYearsUsed": [
-    "2021",
     "2022",
     "2023",
     "2024",
-    "2025"
+    "2025",
+    "2026"
    ],
    "dividendsAsOf": "2026-12-30T10:11:22.304356+00:00",
    "price": 44.5,
    "changePercent": 0.0,
    "divYield": 6.11,
-   "avgYield5y": 3.86
+   "avgYield5y": 4.66
   },
   {
    "symbol": "PTTEP",
@@ -195,16 +183,8 @@
    "pegRatio": 0.37,
    "currency": "THB",
    "dpsLastYear": 9.15,
-   "dpsPrevFY": 8.75,
+   "dpsPrevFY": 4.5,
    "divPayments": [
-    {
-     "date": "2020-02-13",
-     "amount": 3.75
-    },
-    {
-     "date": "2020-08-13",
-     "amount": 1.5
-    },
     {
      "date": "2021-03-01",
      "amount": 2.75
@@ -263,17 +243,17 @@
     "2021": 4.75
    },
    "yieldYearsUsed": [
-    "2021",
     "2022",
     "2023",
     "2024",
-    "2025"
+    "2025",
+    "2026"
    ],
    "dividendsAsOf": "2026-12-30T10:11:22.304356+00:00",
    "price": 145.0,
    "changePercent": 0.0,
    "divYield": 6.31,
-   "avgYield5y": 6.14
+   "avgYield5y": 6.59
   },
   {
    "symbol": "SCB",
@@ -289,7 +269,7 @@
    "pegRatio": -0.88,
    "currency": "THB",
    "dpsLastYear": 11.28,
-   "dpsPrevFY": 11.28,
+   "dpsPrevFY": 2.0,
    "divPayments": [
     {
      "date": "2022-10-12",
@@ -339,13 +319,14 @@
     "2022",
     "2023",
     "2024",
-    "2025"
+    "2025",
+    "2026"
    ],
    "dividendsAsOf": "2026-12-30T10:11:22.304356+00:00",
    "price": 157.5,
    "changePercent": 0.0,
    "divYield": 7.16,
-   "avgYield5y": 6.14
+   "avgYield5y": 6.34
   },
   {
    "symbol": "BBL",
@@ -361,12 +342,8 @@
    "pegRatio": -0.43,
    "currency": "THB",
    "dpsLastYear": 10.0,
-   "dpsPrevFY": 10.0,
+   "dpsPrevFY": 2.0,
    "divPayments": [
-    {
-     "date": "2020-04-21",
-     "amount": 5.0
-    },
     {
      "date": "2021-04-21",
      "amount": 2.5
@@ -425,17 +402,17 @@
     "2021": 3.5
    },
    "yieldYearsUsed": [
-    "2021",
     "2022",
     "2023",
     "2024",
-    "2025"
+    "2025",
+    "2026"
    ],
    "dividendsAsOf": "2026-12-30T10:11:22.304356+00:00",
    "price": 193.5,
    "changePercent": 0.78,
    "divYield": 5.17,
-   "avgYield5y": 3.69
+   "avgYield5y": 4.14
   },
   {
    "symbol": "TISCO",
@@ -451,12 +428,8 @@
    "pegRatio": 4.57,
    "currency": "THB",
    "dpsLastYear": 7.75,
-   "dpsPrevFY": 7.75,
+   "dpsPrevFY": 2.0,
    "divPayments": [
-    {
-     "date": "2020-04-27",
-     "amount": 7.75
-    },
     {
      "date": "2021-04-28",
      "amount": 6.3
@@ -507,17 +480,17 @@
     "2021": 6.3
    },
    "yieldYearsUsed": [
-    "2021",
     "2022",
     "2023",
     "2024",
-    "2025"
+    "2025",
+    "2026"
    ],
    "dividendsAsOf": "2026-12-30T10:11:22.304356+00:00",
    "price": 126.5,
    "changePercent": 0.0,
    "divYield": 6.13,
-   "avgYield5y": 7.68
+   "avgYield5y": 7.6
   },
   {
    "symbol": "KKP",
@@ -533,12 +506,8 @@
    "pegRatio": 0.25,
    "currency": "THB",
    "dpsLastYear": 7.45,
-   "dpsPrevFY": 5.7,
+   "dpsPrevFY": 3.25,
    "divPayments": [
-    {
-     "date": "2020-04-10",
-     "amount": 2.75
-    },
     {
      "date": "2021-04-29",
      "amount": 2.25
@@ -597,17 +566,17 @@
     "2021": 3.0
    },
    "yieldYearsUsed": [
-    "2021",
     "2022",
     "2023",
     "2024",
-    "2025"
+    "2025",
+    "2026"
    ],
    "dividendsAsOf": "2026-12-30T10:11:22.304356+00:00",
    "price": 111.5,
    "changePercent": 0.9,
    "divYield": 6.68,
-   "avgYield5y": 5.56
+   "avgYield5y": 5.89
   },
   {
    "symbol": "TU",
@@ -623,16 +592,8 @@
    "pegRatio": 2.56,
    "currency": "THB",
    "dpsLastYear": 0.75,
-   "dpsPrevFY": 0.7,
+   "dpsPrevFY": 0.4,
    "divPayments": [
-    {
-     "date": "2020-03-02",
-     "amount": 0.22
-    },
-    {
-     "date": "2020-08-25",
-     "amount": 0.32
-    },
     {
      "date": "2021-03-08",
      "amount": 0.4
@@ -691,17 +652,17 @@
     "2021": 0.85
    },
    "yieldYearsUsed": [
-    "2021",
     "2022",
     "2023",
     "2024",
-    "2025"
+    "2025",
+    "2026"
    ],
    "dividendsAsOf": "2026-12-30T10:11:22.304356+00:00",
    "price": 14.65,
    "changePercent": 0.0,
    "divYield": 5.12,
-   "avgYield5y": 4.86
+   "avgYield5y": 5.02
   },
   {
    "symbol": "TFG",
@@ -717,20 +678,8 @@
    "pegRatio": -1.01,
    "currency": "THB",
    "dpsLastYear": 0.71,
-   "dpsPrevFY": 0.71,
+   "dpsPrevFY": 0.325,
    "divPayments": [
-    {
-     "date": "2020-03-10",
-     "amount": 0.055
-    },
-    {
-     "date": "2020-04-07",
-     "amount": 0.145
-    },
-    {
-     "date": "2020-08-25",
-     "amount": 0.03
-    },
     {
      "date": "2021-03-10",
      "amount": 0.055
@@ -805,17 +754,17 @@
     "2021": 0.105
    },
    "yieldYearsUsed": [
-    "2021",
     "2022",
     "2023",
     "2024",
-    "2025"
+    "2025",
+    "2026"
    ],
    "dividendsAsOf": "2026-12-30T10:11:22.304356+00:00",
    "price": 9.98,
    "changePercent": 1.22,
    "divYield": 7.11,
-   "avgYield5y": 5.96
+   "avgYield5y": 6.95
   },
   {
    "symbol": "BCP",
@@ -831,12 +780,8 @@
    "pegRatio": 0.0,
    "currency": "THB",
    "dpsLastYear": 4.05,
-   "dpsPrevFY": 1.05,
+   "dpsPrevFY": 3.0,
    "divPayments": [
-    {
-     "date": "2020-03-04",
-     "amount": 0.3
-    },
     {
      "date": "2021-03-03",
      "amount": 0.4
@@ -891,17 +836,17 @@
     "2021": 1.4
    },
    "yieldYearsUsed": [
-    "2021",
     "2022",
     "2023",
     "2024",
-    "2025"
+    "2025",
+    "2026"
    ],
    "dividendsAsOf": "2026-12-30T10:11:22.304356+00:00",
    "price": 38.5,
    "changePercent": -0.26,
    "divYield": 10.52,
-   "avgYield5y": 4.74
+   "avgYield5y": 5.73
   },
   {
    "symbol": "CPNREITu",
@@ -941,12 +886,8 @@
    "pegRatio": -0.47,
    "currency": "THB",
    "dpsLastYear": 11.0,
-   "dpsPrevFY": 11.0,
+   "dpsPrevFY": 4.0,
    "divPayments": [
-    {
-     "date": "2020-03-04",
-     "amount": 4.0
-    },
     {
      "date": "2021-02-24",
      "amount": 9.0
@@ -993,17 +934,17 @@
     "2021": 9.0
    },
    "yieldYearsUsed": [
-    "2021",
     "2022",
     "2023",
     "2024",
-    "2025"
+    "2025",
+    "2026"
    ],
    "dividendsAsOf": "2026-12-30T10:11:22.304356+00:00",
    "price": 154.5,
    "changePercent": 0.32,
    "divYield": 7.12,
-   "avgYield5y": 6.54
+   "avgYield5y": 6.81
   },
   {
    "symbol": "LH",
@@ -1019,16 +960,8 @@
    "pegRatio": -0.32,
    "currency": "THB",
    "dpsLastYear": 0.2,
-   "dpsPrevFY": 0.25,
+   "dpsPrevFY": 0.08,
    "divPayments": [
-    {
-     "date": "2020-05-07",
-     "amount": 0.4
-    },
-    {
-     "date": "2020-08-27",
-     "amount": 0.2
-    },
     {
      "date": "2021-05-06",
      "amount": 0.3
@@ -1087,17 +1020,17 @@
     "2021": 0.55
    },
    "yieldYearsUsed": [
-    "2021",
     "2022",
     "2023",
     "2024",
-    "2025"
+    "2025",
+    "2026"
    ],
    "dividendsAsOf": "2026-12-30T10:11:22.304356+00:00",
    "price": 3.72,
    "changePercent": -0.53,
    "divYield": 5.38,
-   "avgYield5y": 6.98
+   "avgYield5y": 6.8
   },
   {
    "symbol": "BKIH",
@@ -1113,7 +1046,7 @@
    "pegRatio": 0.28,
    "currency": "THB",
    "dpsLastYear": 24.25,
-   "dpsPrevFY": 22.75,
+   "dpsPrevFY": 9.0,
    "divPayments": [
     {
      "date": "2024-10-17",
@@ -1159,13 +1092,14 @@
    },
    "yieldYearsUsed": [
     "2024",
-    "2025"
+    "2025",
+    "2026"
    ],
    "dividendsAsOf": "2026-12-30T10:11:22.304356+00:00",
    "price": 404.0,
    "changePercent": 1.25,
    "divYield": 6.0,
-   "avgYield5y": 4.76
+   "avgYield5y": 5.17
   },
   {
    "symbol": "TTW",
@@ -1181,16 +1115,8 @@
    "pegRatio": -1.92,
    "currency": "THB",
    "dpsLastYear": 0.6,
-   "dpsPrevFY": 0.6,
+   "dpsPrevFY": 0.3,
    "divPayments": [
-    {
-     "date": "2020-03-09",
-     "amount": 0.3
-    },
-    {
-     "date": "2020-09-02",
-     "amount": 0.3
-    },
     {
      "date": "2021-03-08",
      "amount": 0.3
@@ -1249,17 +1175,17 @@
     "2021": 0.6
    },
    "yieldYearsUsed": [
-    "2021",
     "2022",
     "2023",
     "2024",
-    "2025"
+    "2025",
+    "2026"
    ],
    "dividendsAsOf": "2026-12-30T10:11:22.304356+00:00",
    "price": 10.15,
    "changePercent": 0.5,
    "divYield": 5.91,
-   "avgYield5y": 6.34
+   "avgYield5y": 6.47
   },
   {
    "symbol": "RCL",
@@ -1275,7 +1201,7 @@
    "pegRatio": -0.39,
    "currency": "THB",
    "dpsLastYear": 2.5,
-   "dpsPrevFY": 2.5,
+   "dpsPrevFY": 1.0,
    "divPayments": [
     {
      "date": "2021-03-24",
@@ -1355,17 +1281,17 @@
     "2021": 3.5
    },
    "yieldYearsUsed": [
-    "2021",
     "2022",
     "2023",
     "2024",
-    "2025"
+    "2025",
+    "2026"
    ],
    "dividendsAsOf": "2026-12-30T10:11:22.304356+00:00",
    "price": 42.7,
    "changePercent": 2.4,
    "divYield": 5.85,
-   "avgYield5y": 11.56
+   "avgYield5y": 11.31
   },
   {
    "symbol": "SPALI",
@@ -1381,16 +1307,8 @@
    "pegRatio": -0.93,
    "currency": "THB",
    "dpsLastYear": 1.25,
-   "dpsPrevFY": 1.25,
+   "dpsPrevFY": 0.55,
    "divPayments": [
-    {
-     "date": "2020-04-23",
-     "amount": 0.6
-    },
-    {
-     "date": "2020-08-25",
-     "amount": 0.5
-    },
     {
      "date": "2021-04-29",
      "amount": 0.5
@@ -1449,17 +1367,17 @@
     "2021": 1.0
    },
    "yieldYearsUsed": [
-    "2021",
     "2022",
     "2023",
     "2024",
-    "2025"
+    "2025",
+    "2026"
    ],
    "dividendsAsOf": "2026-12-30T10:11:22.304356+00:00",
    "price": 15.35,
    "changePercent": -0.97,
    "divYield": 8.14,
-   "avgYield5y": 6.76
+   "avgYield5y": 7.51
   },
   {
    "symbol": "STA",
@@ -1477,14 +1395,6 @@
    "dpsLastYear": 1.0,
    "dpsPrevFY": 0.5,
    "divPayments": [
-    {
-     "date": "2020-04-29",
-     "amount": 0.35
-    },
-    {
-     "date": "2020-11-26",
-     "amount": 0.5
-    },
     {
      "date": "2021-04-12",
      "amount": 1.75
@@ -1539,17 +1449,17 @@
     "2021": 5.25
    },
    "yieldYearsUsed": [
-    "2021",
     "2022",
     "2023",
     "2024",
-    "2025"
+    "2025",
+    "2026"
    ],
    "dividendsAsOf": "2026-12-26T03:56:01.040608+00:00",
    "price": 18.95,
    "changePercent": 1.34,
    "divYield": 5.28,
-   "avgYield5y": 8.94
+   "avgYield5y": 6.61
   },
   {
    "symbol": "AP",
@@ -1565,12 +1475,8 @@
    "pegRatio": 1.69,
    "currency": "THB",
    "dpsLastYear": 0.52,
-   "dpsPrevFY": 0.52,
+   "dpsPrevFY": null,
    "divPayments": [
-    {
-     "date": "2020-05-12",
-     "amount": 0.4
-    },
     {
      "date": "2021-05-11",
      "amount": 0.45
@@ -1605,17 +1511,17 @@
     "2021": 0.45
    },
    "yieldYearsUsed": [
-    "2021",
     "2022",
     "2023",
     "2024",
-    "2025"
+    "2025",
+    "2026"
    ],
    "dividendsAsOf": "2026-12-30T10:11:22.304356+00:00",
    "price": 8.38,
    "changePercent": -0.24,
    "divYield": 6.21,
-   "avgYield5y": 6.08
+   "avgYield5y": 6.38
   },
   {
    "symbol": "TVO",
@@ -1631,12 +1537,8 @@
    "pegRatio": 0.63,
    "currency": "THB",
    "dpsLastYear": 2.07,
-   "dpsPrevFY": 1.97,
+   "dpsPrevFY": 0.9,
    "divPayments": [
-    {
-     "date": "2020-03-13",
-     "amount": 0.6818
-    },
     {
      "date": "2021-03-12",
      "amount": 0.7273
@@ -1695,17 +1597,17 @@
     "2021": 1.909091
    },
    "yieldYearsUsed": [
-    "2021",
     "2022",
     "2023",
     "2024",
-    "2025"
+    "2025",
+    "2026"
    ],
    "dividendsAsOf": "2026-12-30T10:11:22.304356+00:00",
    "price": 28.8,
    "changePercent": 0.0,
    "divYield": 7.19,
-   "avgYield5y": 5.82
+   "avgYield5y": 5.9
   },
   {
    "symbol": "SIRI",
@@ -1721,12 +1623,8 @@
    "pegRatio": 0.6,
    "currency": "THB",
    "dpsLastYear": 0.13,
-   "dpsPrevFY": 0.13,
+   "dpsPrevFY": 0.05,
    "divPayments": [
-    {
-     "date": "2020-03-13",
-     "amount": 0.06
-    },
     {
      "date": "2021-03-15",
      "amount": 0.04
@@ -1781,17 +1679,17 @@
     "2021": 0.04
    },
    "yieldYearsUsed": [
-    "2021",
     "2022",
     "2023",
     "2024",
-    "2025"
+    "2025",
+    "2026"
    ],
    "dividendsAsOf": "2026-12-30T10:11:22.304356+00:00",
    "price": 1.44,
    "changePercent": -0.69,
    "divYield": 9.03,
-   "avgYield5y": 7.99
+   "avgYield5y": 9.14
   },
   {
    "symbol": "TVO_n",
@@ -1831,12 +1729,8 @@
    "pegRatio": -1.71,
    "currency": "THB",
    "dpsLastYear": 0.75,
-   "dpsPrevFY": 0.5,
+   "dpsPrevFY": 0.25,
    "divPayments": [
-    {
-     "date": "2020-11-27",
-     "amount": 0.625
-    },
     {
      "date": "2021-04-12",
      "amount": 2.0
@@ -1891,17 +1785,17 @@
     "2021": 6.0
    },
    "yieldYearsUsed": [
-    "2021",
     "2022",
     "2023",
     "2024",
-    "2025"
+    "2025",
+    "2026"
    ],
    "dividendsAsOf": "2026-12-30T10:11:22.304356+00:00",
    "price": 8.72,
    "changePercent": -0.23,
    "divYield": 8.6,
-   "avgYield5y": 9.12
+   "avgYield5y": 6.87
   },
   {
    "symbol": "ICHI",
@@ -1917,12 +1811,8 @@
    "pegRatio": 3.21,
    "currency": "THB",
    "dpsLastYear": 1.0,
-   "dpsPrevFY": 1.1,
+   "dpsPrevFY": 0.45,
    "divPayments": [
-    {
-     "date": "2020-05-05",
-     "amount": 0.35
-    },
     {
      "date": "2021-05-06",
      "amount": 0.5
@@ -1973,17 +1863,17 @@
     "2021": 0.5
    },
    "yieldYearsUsed": [
-    "2021",
     "2022",
     "2023",
     "2024",
-    "2025"
+    "2025",
+    "2026"
    ],
    "dividendsAsOf": "2026-12-30T10:11:22.304356+00:00",
    "price": 16.35,
    "changePercent": -0.91,
    "divYield": 6.12,
-   "avgYield5y": 6.35
+   "avgYield5y": 6.57
   },
   {
    "symbol": "BAM",
@@ -1999,12 +1889,8 @@
    "pegRatio": -0.4,
    "currency": "THB",
    "dpsLastYear": 0.5,
-   "dpsPrevFY": 0.5,
+   "dpsPrevFY": null,
    "divPayments": [
-    {
-     "date": "2020-04-08",
-     "amount": 1.05
-    },
     {
      "date": "2021-05-06",
      "amount": 0.5125
@@ -2039,17 +1925,17 @@
     "2021": 0.5125
    },
    "yieldYearsUsed": [
-    "2021",
     "2022",
     "2023",
     "2024",
-    "2025"
+    "2025",
+    "2026"
    ],
    "dividendsAsOf": "2026-12-30T10:11:22.304356+00:00",
    "price": 6.42,
    "changePercent": 0.31,
    "divYield": 7.79,
-   "avgYield5y": 4.64
+   "avgYield5y": 5.72
   },
   {
    "symbol": "PRM",
@@ -2065,16 +1951,8 @@
    "pegRatio": 3.22,
    "currency": "THB",
    "dpsLastYear": 0.7,
-   "dpsPrevFY": 0.5,
+   "dpsPrevFY": 0.45,
    "divPayments": [
-    {
-     "date": "2020-04-30",
-     "amount": 0.14
-    },
-    {
-     "date": "2020-11-26",
-     "amount": 0.07
-    },
     {
      "date": "2021-04-30",
      "amount": 0.18
@@ -2137,17 +2015,17 @@
     "2021": 0.26
    },
    "yieldYearsUsed": [
-    "2021",
     "2022",
     "2023",
     "2024",
-    "2025"
+    "2025",
+    "2026"
    ],
    "dividendsAsOf": "2026-12-30T10:11:22.304356+00:00",
    "price": 9.04,
    "changePercent": -0.22,
    "divYield": 7.74,
-   "avgYield5y": 5.51
+   "avgYield5y": 6.2
   },
   {
    "symbol": "IMPACTu",
@@ -2187,12 +2065,8 @@
    "pegRatio": 1.31,
    "currency": "THB",
    "dpsLastYear": 27.0,
-   "dpsPrevFY": 20.0,
+   "dpsPrevFY": 27.0,
    "divPayments": [
-    {
-     "date": "2020-07-13",
-     "amount": 8.25
-    },
     {
      "date": "2021-07-12",
      "amount": 5.5
@@ -2235,17 +2109,17 @@
     "2021": 5.5
    },
    "yieldYearsUsed": [
-    "2021",
     "2022",
     "2023",
     "2024",
-    "2025"
+    "2025",
+    "2026"
    ],
    "dividendsAsOf": "2026-12-30T10:11:22.304356+00:00",
    "price": 235.0,
    "changePercent": 0.0,
    "divYield": 11.49,
-   "avgYield5y": 7.65
+   "avgYield5y": 9.32
   },
   {
    "symbol": "AYUD",
@@ -2261,16 +2135,8 @@
    "pegRatio": -6.77,
    "currency": "THB",
    "dpsLastYear": 2.57,
-   "dpsPrevFY": 2.32,
+   "dpsPrevFY": 0.9,
    "divPayments": [
-    {
-     "date": "2020-03-09",
-     "amount": 0.75
-    },
-    {
-     "date": "2020-08-27",
-     "amount": 0.75
-    },
     {
      "date": "2021-03-11",
      "amount": 0.77
@@ -2329,17 +2195,17 @@
     "2021": 1.54
    },
    "yieldYearsUsed": [
-    "2021",
     "2022",
     "2023",
     "2024",
-    "2025"
+    "2025",
+    "2026"
    ],
    "dividendsAsOf": "2026-12-30T10:11:22.304356+00:00",
    "price": 42.2,
    "changePercent": -0.47,
    "divYield": 6.09,
-   "avgYield5y": 7.28
+   "avgYield5y": 7.73
   },
   {
    "symbol": "TIPH",
@@ -2355,7 +2221,7 @@
    "pegRatio": -6.25,
    "currency": "THB",
    "dpsLastYear": 1.5,
-   "dpsPrevFY": 1.5,
+   "dpsPrevFY": 0.5,
    "divPayments": [
     {
      "date": "2022-06-14",
@@ -2409,13 +2275,14 @@
     "2022",
     "2023",
     "2024",
-    "2025"
+    "2025",
+    "2026"
    ],
    "dividendsAsOf": "2026-12-29T17:00:02.722562+00:00",
    "price": 24.6,
    "changePercent": -0.61,
    "divYield": 6.1,
-   "avgYield5y": 5.79
+   "avgYield5y": 5.85
   }
  ]
 }
