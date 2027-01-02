@@ -27,7 +27,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-30T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-30T10:49:59.000Z",
-    "fetchedAt": "2027-01-02T16:51:20.645113+07:00"
+    "fetchedAt": "2027-01-02T17:02:34.361788+07:00"
   },
   {
     "id": "1165537",
@@ -57,7 +57,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-30T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-30T10:49:59.000Z",
-    "fetchedAt": "2027-01-02T16:51:20.645113+07:00"
+    "fetchedAt": "2027-01-02T17:02:34.361788+07:00"
   },
   {
     "id": "102683",
@@ -87,7 +87,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-30T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-30T10:49:59.000Z",
-    "fetchedAt": "2027-01-02T16:51:20.645113+07:00"
+    "fetchedAt": "2027-01-02T17:02:34.361788+07:00"
   },
   {
     "id": "102567",
@@ -117,7 +117,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-30T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-30T10:49:59.000Z",
-    "fetchedAt": "2027-01-02T16:51:20.645113+07:00"
+    "fetchedAt": "2027-01-02T17:02:34.361788+07:00"
   },
   {
     "id": "1130942",
@@ -147,7 +147,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-30T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-30T10:49:59.000Z",
-    "fetchedAt": "2027-01-02T16:51:20.645113+07:00"
+    "fetchedAt": "2027-01-02T17:02:34.361788+07:00"
   },
   {
     "id": "102561",
@@ -177,7 +177,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-30T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-30T10:49:59.000Z",
-    "fetchedAt": "2027-01-02T16:51:20.645113+07:00"
+    "fetchedAt": "2027-01-02T17:02:34.361788+07:00"
   },
   {
     "id": "986147",
@@ -207,7 +207,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-30T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-30T10:49:59.000Z",
-    "fetchedAt": "2027-01-02T16:51:20.645113+07:00"
+    "fetchedAt": "2027-01-02T17:02:34.361788+07:00"
   },
   {
     "id": "102451",
@@ -237,7 +237,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-30T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-30T10:49:59.000Z",
-    "fetchedAt": "2027-01-02T16:51:20.645113+07:00"
+    "fetchedAt": "2027-01-02T17:02:34.361788+07:00"
   },
   {
     "id": "102560",
@@ -267,7 +267,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-30T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-30T10:49:59.000Z",
-    "fetchedAt": "2027-01-02T16:51:20.645113+07:00"
+    "fetchedAt": "2027-01-02T17:02:34.361788+07:00"
   },
   {
     "id": "102714",
@@ -297,7 +297,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-30T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-30T10:49:59.000Z",
-    "fetchedAt": "2027-01-02T16:51:20.645113+07:00"
+    "fetchedAt": "2027-01-02T17:02:34.361788+07:00"
   },
   {
     "id": "102869",
@@ -327,7 +327,7 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-30T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-30T10:49:59.000Z",
-    "fetchedAt": "2027-01-02T16:51:20.645113+07:00"
+    "fetchedAt": "2027-01-02T17:02:34.361788+07:00"
   },
   {
     "id": "102817",
@@ -357,6 +357,36 @@
     "valuationType": "overvalued",
     "lastUpdateTime": "2026-12-30T10:49:59.000Z",
     "sourceUpdatedTime": "2026-12-30T10:49:59.000Z",
-    "fetchedAt": "2027-01-02T16:51:20.645113+07:00"
+    "fetchedAt": "2027-01-02T17:02:34.361788+07:00"
+  },
+  {
+    "id": "986220",
+    "symbol": "TU",
+    "name": "Thai Union Group PCL",
+    "shortName": "Thai Union",
+    "link": "https://www.investing.com/equities/thai-union-group-pcl",
+    "price": 14.65,
+    "currency": "THB",
+    "currencySymbol": "฿",
+    "fairValue": 13.170900344848633,
+    "fairValueUpside": -10.100000351667404,
+    "peRatio": 11.920000076293945,
+    "evEbitda": 11.202692031860352,
+    "marketCap": 67330000000,
+    "marketCapFormatted": "67.33B",
+    "epsGrowth5y": -0.025386979803442955,
+    "changeOneDayPercent": 0.0,
+    "financialHealth": "GOOD",
+    "financialCashFlowHealth": "FAIR",
+    "financialGrowthHealth": "FAIR",
+    "financialProfitabilityHealth": "GOOD",
+    "analystRatings": "-",
+    "flagCode": "TH",
+    "flagName": "Thailand",
+    "market": "SET",
+    "valuationType": "overvalued",
+    "lastUpdateTime": "2026-12-30T10:49:59.000Z",
+    "sourceUpdatedTime": "2026-12-30T10:49:59.000Z",
+    "fetchedAt": "2027-01-02T17:02:34.361788+07:00"
   }
 ]
